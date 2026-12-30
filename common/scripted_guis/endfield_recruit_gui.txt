@@ -1,0 +1,134 @@
+scripted_gui = {
+	endfield_recruit_gui = {
+		context_type = player_context
+		window_name = "endfield_recruit_gui"
+		visible = { has_country_flag = endfield_recruit_gui_visible }
+		dirty = endfield_recruit_gui_dirty
+		effects = {
+			endfield_recruit_gui_close_btn_click = {
+				clr_country_flag = endfield_recruit_gui_visible
+			}
+			endfield_recruit_filter_all_btn_click = {
+				set_variable = { endfield_recruit_filter = 0 }
+				ENDFIELD_recruit_gui_refresh = yes
+			}
+			endfield_recruit_filter_government_btn_click = {
+				set_variable = { endfield_recruit_filter = 1 }
+				ENDFIELD_recruit_gui_refresh = yes
+			}
+			endfield_recruit_filter_army_btn_click = {
+				set_variable = { endfield_recruit_filter = 2 }
+				ENDFIELD_recruit_gui_refresh = yes
+			}
+			endfield_recruit_filter_navy_btn_click = {
+				set_variable = { endfield_recruit_filter = 3 }
+				ENDFIELD_recruit_gui_refresh = yes
+			}
+			endfield_recruit_filter_air_btn_click = {
+				set_variable = { endfield_recruit_filter = 4 }
+				ENDFIELD_recruit_gui_refresh = yes
+			}
+			endfield_recruit_filter_high_btn_click = {
+				set_variable = { endfield_recruit_filter = 5 }
+				ENDFIELD_recruit_gui_refresh = yes
+			}
+			endfield_recruit_filter_theorist_btn_click = {
+				set_variable = { endfield_recruit_filter = 6 }
+				ENDFIELD_recruit_gui_refresh = yes
+			}
+			endfield_recruit_filter_company_btn_click = {
+				set_variable = { endfield_recruit_filter = 7 }
+				if = {
+					limit = { check_variable = { endfield_recruit_selected_index < 36 } }
+					set_variable = { endfield_recruit_selected_index = 36 }
+				}
+				ENDFIELD_recruit_gui_refresh = yes
+			}
+			endfield_recruit_help_btn_click = {
+				set_variable = { endfield_recruit_help_clicked = 1 }
+			}
+			endfield_recruit_admin_portrait_btn_click = {
+				ENDFIELD_roster_switch_admin_portrait = yes
+			}
+			endfield_recruit_entry_portrait_btn_click = {
+				set_variable = { endfield_recruit_selected_index = v }
+				ENDFIELD_recruit_gui_refresh = yes
+			}
+			endfield_recruit_entry_recruit_btn_click = {
+				set_variable = { endfield_recruit_clicked_index = v }
+				set_variable = { endfield_recruit_selected_index = v }
+				ENDFIELD_recruit_gui_dispatch = yes
+			}
+		}
+		triggers = {
+			endfield_recruit_admin_portrait_btn_click_enabled = {
+				any_character = { has_character_flag = endfield_endmin }
+			}
+			endfield_recruit_entry_recruit_btn_click_enabled = {
+				OR = {
+					NOT = {
+						is_in_array = {
+							array = endfield_recruit_gui_recruited_array
+							value = v
+						}
+					}
+					AND = {
+						check_variable = { v < 36 }
+						NOT = {
+							is_in_array = {
+								array = endfield_recruit_gui_adv_unlocked_array
+								value = v
+							}
+						}
+						NOT = { has_political_power < 50 }
+					}
+					AND = {
+						check_variable = { v > 35 }
+						NOT = {
+							is_in_array = {
+								array = endfield_recruit_gui_maxed_array
+								value = v
+							}
+						}
+						NOT = { has_political_power < 200 }
+					}
+				}
+			}
+		}
+		dynamic_lists = {
+			endfield_recruit_grid = {
+				array = endfield_recruit_gui_array
+				entry_container = endfield_recruit_entry
+			}
+		}
+		properties = {
+			endfield_recruit_entry_portrait_btn = {
+				image = "GFX_endfield_recruit_portrait_[?v]"
+			}
+			endfield_recruit_tab_active_0 = {
+				frame = endfield_tab_0_frame
+			}
+			endfield_recruit_tab_active_1 = {
+				frame = endfield_tab_1_frame
+			}
+			endfield_recruit_tab_active_2 = {
+				frame = endfield_tab_2_frame
+			}
+			endfield_recruit_tab_active_3 = {
+				frame = endfield_tab_3_frame
+			}
+			endfield_recruit_tab_active_4 = {
+				frame = endfield_tab_4_frame
+			}
+			endfield_recruit_tab_active_5 = {
+				frame = endfield_tab_5_frame
+			}
+			endfield_recruit_tab_active_6 = {
+				frame = endfield_tab_6_frame
+			}
+			endfield_recruit_tab_active_7 = {
+				frame = endfield_tab_7_frame
+			}
+		}
+	}
+}

@@ -1,0 +1,1524 @@
+endfield_roster_category = {
+
+	# ===== 政府顾问 =====
+
+	# 0 PP：招募 佩丽卡 为将领
+	endfield_recruit_perlica = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_perlica }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_perlica_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_perlica_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 佩丽卡 的顾问资质
+	endfield_unlock_advisor_perlica = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_perlica_recruited any_character = { has_character_flag = endfield_perlica } }
+			NOT = { has_country_flag = endfield_perlica_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_perlica }
+			NOT = { has_country_flag = endfield_perlica_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_perlica_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 只要佩丽卡不在本国、但仍在某个国家名下，就会出现这个决议。
+	endfield_recall_perlica = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 0
+		visible = {
+			is_ai = no
+			has_country_flag = endfield_perlica_recruited
+			NOT = {
+				any_character = { has_character_flag = endfield_perlica }
+			}
+			any_country = {
+				any_character = { has_character_flag = endfield_perlica }
+			}
+		}
+		available = {
+			has_country_flag = endfield_perlica_recruited
+			any_country = {
+				any_character = { has_character_flag = endfield_perlica }
+			}
+		}
+		complete_effect = {
+			ENDFIELD_perlica_recall_character = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 梨诺 为将领
+	endfield_recruit_liino = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_liino }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_liino_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_liino_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 梨诺 的顾问资质
+	endfield_unlock_advisor_liino = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_liino_recruited any_character = { has_character_flag = endfield_liino } }
+			NOT = { has_country_flag = endfield_liino_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_liino }
+			NOT = { has_country_flag = endfield_liino_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_liino_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 洛茜 为将领
+	endfield_recruit_wulfa = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_wulfa }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_wulfa_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_wulfa_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 洛茜 的顾问资质
+	endfield_unlock_advisor_wulfa = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_wulfa_recruited any_character = { has_character_flag = endfield_wulfa } }
+			NOT = { has_country_flag = endfield_wulfa_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_wulfa }
+			NOT = { has_country_flag = endfield_wulfa_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_wulfa_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 祀 为将领
+	endfield_recruit_jsspsi = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_jsspsi }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_jsspsi_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_jsspsi_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 祀 的顾问资质
+	endfield_unlock_advisor_jsspsi = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_jsspsi_recruited any_character = { has_character_flag = endfield_jsspsi } }
+			NOT = { has_country_flag = endfield_jsspsi_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_jsspsi }
+			NOT = { has_country_flag = endfield_jsspsi_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_jsspsi_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 米米诺 为将领
+	endfield_recruit_mimino = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_mimino }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_mimino_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_mimino_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 米米诺 的顾问资质
+	endfield_unlock_advisor_mimino = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_mimino_recruited any_character = { has_character_flag = endfield_mimino } }
+			NOT = { has_country_flag = endfield_mimino_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_mimino }
+			NOT = { has_country_flag = endfield_mimino_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_mimino_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 赛希 为将领
+	endfield_recruit_seraph = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_seraph }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_seraph_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_seraph_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 赛希 的顾问资质
+	endfield_unlock_advisor_seraph = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_seraph_recruited any_character = { has_character_flag = endfield_seraph } }
+			NOT = { has_country_flag = endfield_seraph_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_seraph }
+			NOT = { has_country_flag = endfield_seraph_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_seraph_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ===== 陆军顾问 =====
+
+	# 0 PP：招募 余烬 为将领
+	endfield_recruit_azrila = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_azrila }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_azrila_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_azrila_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 余烬 的顾问资质
+	endfield_unlock_advisor_azrila = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_azrila_recruited any_character = { has_character_flag = endfield_azrila } }
+			NOT = { has_country_flag = endfield_azrila_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_azrila }
+			NOT = { has_country_flag = endfield_azrila_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_azrila_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 别礼 为将领
+	endfield_recruit_lastrite = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_lastrite }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_lastrite_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_lastrite_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 别礼 的顾问资质
+	endfield_unlock_advisor_lastrite = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_lastrite_recruited any_character = { has_character_flag = endfield_lastrite } }
+			NOT = { has_country_flag = endfield_lastrite_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_lastrite }
+			NOT = { has_country_flag = endfield_lastrite_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_lastrite_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 弭弗 为将领
+	endfield_recruit_mifu = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_mifu }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_mifu_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_mifu_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 弭弗 的顾问资质
+	endfield_unlock_advisor_mifu = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_mifu_recruited any_character = { has_character_flag = endfield_mifu } }
+			NOT = { has_country_flag = endfield_mifu_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_mifu }
+			NOT = { has_country_flag = endfield_mifu_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_mifu_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 明河 为将领
+	endfield_recruit_minghe = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_minghe }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_minghe_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_minghe_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 明河 的顾问资质
+	endfield_unlock_advisor_minghe = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_minghe_recruited any_character = { has_character_flag = endfield_minghe } }
+			NOT = { has_country_flag = endfield_minghe_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_minghe }
+			NOT = { has_country_flag = endfield_minghe_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_minghe_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 莱万汀 为将领
+	endfield_recruit_laevat = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_laevat }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_laevat_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_laevat_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 莱万汀 的顾问资质
+	endfield_unlock_advisor_laevat = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_laevat_recruited any_character = { has_character_flag = endfield_laevat } }
+			NOT = { has_country_flag = endfield_laevat_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_laevat }
+			NOT = { has_country_flag = endfield_laevat_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_laevat_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 黎风 为将领
+	endfield_recruit_lifeng = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_lifeng }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_lifeng_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_lifeng_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 黎风 的顾问资质
+	endfield_unlock_advisor_lifeng = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_lifeng_recruited any_character = { has_character_flag = endfield_lifeng } }
+			NOT = { has_country_flag = endfield_lifeng_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_lifeng }
+			NOT = { has_country_flag = endfield_lifeng_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_lifeng_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ===== 海军顾问 =====
+
+	# 0 PP：招募 噗切娜 为将领
+	endfield_recruit_purrche = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_purrche }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_purrche_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_purrche_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 噗切娜 的顾问资质
+	endfield_unlock_advisor_purrche = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_purrche_recruited any_character = { has_character_flag = endfield_purrche } }
+			NOT = { has_country_flag = endfield_purrche_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_purrche }
+			NOT = { has_country_flag = endfield_purrche_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_purrche_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 小刻 为将领
+	endfield_recruit_sweetpie = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_sweetpie }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_sweetpie_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_sweetpie_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 小刻 的顾问资质
+	endfield_unlock_advisor_sweetpie = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_sweetpie_recruited any_character = { has_character_flag = endfield_sweetpie } }
+			NOT = { has_country_flag = endfield_sweetpie_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_sweetpie }
+			NOT = { has_country_flag = endfield_sweetpie_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_sweetpie_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 昼雪 为将领
+	endfield_recruit_aurora = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_aurora }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_aurora_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_aurora_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 昼雪 的顾问资质
+	endfield_unlock_advisor_aurora = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_aurora_recruited any_character = { has_character_flag = endfield_aurora } }
+			NOT = { has_country_flag = endfield_aurora_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_aurora }
+			NOT = { has_country_flag = endfield_aurora_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_aurora_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 萤石 为将领
+	endfield_recruit_bounda = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_bounda }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_bounda_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_bounda_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 萤石 的顾问资质
+	endfield_unlock_advisor_bounda = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_bounda_recruited any_character = { has_character_flag = endfield_bounda } }
+			NOT = { has_country_flag = endfield_bounda_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_bounda }
+			NOT = { has_country_flag = endfield_bounda_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_bounda_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 诀 为将领
+	endfield_recruit_lizhiyan = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_lizhiyan }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_lizhiyan_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_lizhiyan_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 诀 的顾问资质
+	endfield_unlock_advisor_lizhiyan = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_lizhiyan_recruited any_character = { has_character_flag = endfield_lizhiyan } }
+			NOT = { has_country_flag = endfield_lizhiyan_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_lizhiyan }
+			NOT = { has_country_flag = endfield_lizhiyan_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_lizhiyan_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 阿列什 为将领
+	endfield_recruit_deepfin = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_deepfin }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_deepfin_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_deepfin_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 阿列什 的顾问资质
+	endfield_unlock_advisor_deepfin = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_deepfin_recruited any_character = { has_character_flag = endfield_deepfin } }
+			NOT = { has_country_flag = endfield_deepfin_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_deepfin }
+			NOT = { has_country_flag = endfield_deepfin_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_deepfin_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ===== 空军顾问 =====
+
+	# 0 PP：招募 埃特拉 为将领
+	endfield_recruit_whiten = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_whiten }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_whiten_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_whiten_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 埃特拉 的顾问资质
+	endfield_unlock_advisor_whiten = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_whiten_recruited any_character = { has_character_flag = endfield_whiten } }
+			NOT = { has_country_flag = endfield_whiten_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_whiten }
+			NOT = { has_country_flag = endfield_whiten_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_whiten_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 提弗洛斯 为将领
+	endfield_recruit_typhoea = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_typhoea }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_typhoea_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_typhoea_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 提弗洛斯 的顾问资质
+	endfield_unlock_advisor_typhoea = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_typhoea_recruited any_character = { has_character_flag = endfield_typhoea } }
+			NOT = { has_country_flag = endfield_typhoea_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_typhoea }
+			NOT = { has_country_flag = endfield_typhoea_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_typhoea_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 汤汤 为将领
+	endfield_recruit_tangtang = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_tangtang }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_tangtang_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_tangtang_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 汤汤 的顾问资质
+	endfield_unlock_advisor_tangtang = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_tangtang_recruited any_character = { has_character_flag = endfield_tangtang } }
+			NOT = { has_country_flag = endfield_tangtang_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_tangtang }
+			NOT = { has_country_flag = endfield_tangtang_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_tangtang_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 洁尔佩塔 为将领
+	endfield_recruit_aglina = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_aglina }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_aglina_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_aglina_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 洁尔佩塔 的顾问资质
+	endfield_unlock_advisor_aglina = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_aglina_recruited any_character = { has_character_flag = endfield_aglina } }
+			NOT = { has_country_flag = endfield_aglina_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_aglina }
+			NOT = { has_country_flag = endfield_aglina_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_aglina_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 狼卫 为将领
+	endfield_recruit_wolfgd = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_wolfgd }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_wolfgd_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_wolfgd_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 狼卫 的顾问资质
+	endfield_unlock_advisor_wolfgd = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_wolfgd_recruited any_character = { has_character_flag = endfield_wolfgd } }
+			NOT = { has_country_flag = endfield_wolfgd_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_wolfgd }
+			NOT = { has_country_flag = endfield_wolfgd_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_wolfgd_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 艾维文娜 为将领
+	endfield_recruit_avywen = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_avywen }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_avywen_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_avywen_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 艾维文娜 的顾问资质
+	endfield_unlock_advisor_avywen = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_avywen_recruited any_character = { has_character_flag = endfield_avywen } }
+			NOT = { has_country_flag = endfield_avywen_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_avywen }
+			NOT = { has_country_flag = endfield_avywen_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_avywen_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ===== 总司令 =====
+
+	# 0 PP：招募 卡缪 为将领
+	endfield_recruit_camille = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_camille }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_camille_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_camille_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 卡缪 的顾问资质
+	endfield_unlock_advisor_camille = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_camille_recruited any_character = { has_character_flag = endfield_camille } }
+			NOT = { has_country_flag = endfield_camille_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_camille }
+			NOT = { has_country_flag = endfield_camille_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_camille_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 庄方宜 为将领
+	endfield_recruit_zhuangfy = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_zhuangfy }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_zhuangfy_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_zhuangfy_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 庄方宜 的顾问资质
+	endfield_unlock_advisor_zhuangfy = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_zhuangfy_recruited any_character = { has_character_flag = endfield_zhuangfy } }
+			NOT = { has_country_flag = endfield_zhuangfy_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_zhuangfy }
+			NOT = { has_country_flag = endfield_zhuangfy_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_zhuangfy_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 秋栗 为将领
+	endfield_recruit_karin = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_karin }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_karin_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_karin_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 秋栗 的顾问资质
+	endfield_unlock_advisor_karin = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_karin_recruited any_character = { has_character_flag = endfield_karin } }
+			NOT = { has_country_flag = endfield_karin_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_karin }
+			NOT = { has_country_flag = endfield_karin_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_karin_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 管理员 为将领
+	endfield_recruit_endmin = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_endmin }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_endmin_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_endmin_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 管理员 的顾问资质
+	endfield_unlock_advisor_endmin = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_endmin_recruited any_character = { has_character_flag = endfield_endmin } }
+			NOT = { has_country_flag = endfield_endmin_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_endmin }
+			NOT = { has_country_flag = endfield_endmin_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_endmin_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 陈千语 为将领
+	endfield_recruit_chen = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_chen }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_chen_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_chen_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 陈千语 的顾问资质
+	endfield_unlock_advisor_chen = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_chen_recruited any_character = { has_character_flag = endfield_chen } }
+			NOT = { has_country_flag = endfield_chen_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_chen }
+			NOT = { has_country_flag = endfield_chen_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_chen_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 骏卫 为将领
+	endfield_recruit_pograni = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_pograni }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_pograni_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_pograni_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 骏卫 的顾问资质
+	endfield_unlock_advisor_pograni = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_pograni_recruited any_character = { has_character_flag = endfield_pograni } }
+			NOT = { has_country_flag = endfield_pograni_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_pograni }
+			NOT = { has_country_flag = endfield_pograni_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_pograni_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ===== 理论家 =====
+
+	# 0 PP：招募 伊冯 为将领
+	endfield_recruit_yvonne = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_yvonne }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_yvonne_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_yvonne_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 伊冯 的顾问资质
+	endfield_unlock_advisor_yvonne = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_yvonne_recruited any_character = { has_character_flag = endfield_yvonne } }
+			NOT = { has_country_flag = endfield_yvonne_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_yvonne }
+			NOT = { has_country_flag = endfield_yvonne_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_yvonne_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 卡契尔 为将领
+	endfield_recruit_meurs = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_meurs }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_meurs_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_meurs_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 卡契尔 的顾问资质
+	endfield_unlock_advisor_meurs = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_meurs_recruited any_character = { has_character_flag = endfield_meurs } }
+			NOT = { has_country_flag = endfield_meurs_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_meurs }
+			NOT = { has_country_flag = endfield_meurs_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_meurs_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 大潘 为将领
+	endfield_recruit_dapan = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_dapan }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_dapan_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_dapan_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 大潘 的顾问资质
+	endfield_unlock_advisor_dapan = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_dapan_recruited any_character = { has_character_flag = endfield_dapan } }
+			NOT = { has_country_flag = endfield_dapan_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_dapan }
+			NOT = { has_country_flag = endfield_dapan_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_dapan_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 安塔尔 为将领
+	endfield_recruit_antal = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_antal }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_antal_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_antal_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 安塔尔 的顾问资质
+	endfield_unlock_advisor_antal = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_antal_recruited any_character = { has_character_flag = endfield_antal } }
+			NOT = { has_country_flag = endfield_antal_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_antal }
+			NOT = { has_country_flag = endfield_antal_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_antal_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 弧光 为将领
+	endfield_recruit_ikut = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_ikut }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_ikut_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_ikut_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 弧光 的顾问资质
+	endfield_unlock_advisor_ikut = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_ikut_recruited any_character = { has_character_flag = endfield_ikut } }
+			NOT = { has_country_flag = endfield_ikut_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_ikut }
+			NOT = { has_country_flag = endfield_ikut_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_ikut_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 艾尔黛拉 为将领
+	endfield_recruit_ardelia = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_ardelia }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_ardelia_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_ardelia_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 艾尔黛拉 的顾问资质
+	endfield_unlock_advisor_ardelia = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_ardelia_recruited any_character = { has_character_flag = endfield_ardelia } }
+			NOT = { has_country_flag = endfield_ardelia_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_ardelia }
+			NOT = { has_country_flag = endfield_ardelia_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_ardelia_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# ===== 通用决议 =====
+
+		# 0 PP：内战召回名册中的全部干员
+	endfield_roster_recall_all = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 0
+		visible = {
+			is_ai = no
+			has_country_flag = endfield_roster_recruited
+			has_civil_war = yes
+			any_country = {
+				any_character = { has_character_flag = endfield_roster_operator }
+			}
+		}
+		available = {
+			has_country_flag = endfield_roster_recruited
+			any_country = {
+				any_character = { has_character_flag = endfield_roster_operator }
+			}
+		}
+		complete_effect = {
+			ENDFIELD_roster_recall_all = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+		# 0 PP：在管理员男/女两套立绘之间切换
+	endfield_switch_admin_portrait = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 0
+		visible = {
+			is_ai = no
+			any_character = { has_character_flag = endfield_endmin }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_endmin }
+		}
+		complete_effect = {
+			ENDFIELD_roster_switch_admin_portrait = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+}

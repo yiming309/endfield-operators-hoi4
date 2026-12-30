@@ -1,0 +1,43 @@
+on_actions = {
+
+	# 每日：佩丽卡 + 其他 35 名干员（将领/元帅特质保险、内阁经验、档位升级）+ 招募窗口实时刷新
+	on_daily = {
+		effect = {
+			ENDFIELD_perlica_country_daily = yes
+			ENDFIELD_roster_country_daily = yes
+			if = {
+				limit = { has_country_flag = endfield_recruit_gui_visible }
+				ENDFIELD_recruit_gui_refresh = yes
+			}
+		}
+	}
+
+	# 将领升级到 3 / 5 级时立即刷新将领/元帅特质档位
+	on_unit_leader_level_up = {
+		effect = {
+			if = {
+				limit = { has_character_flag = endfield_perlica }
+				ENDFIELD_perlica_ensure_general_traits = yes
+			}
+			if = {
+				limit = { has_character_flag = endfield_roster_operator }
+				ENDFIELD_roster_ensure_general_traits = yes
+			}
+		}
+	}
+
+	# 原版晋升创建元帅角色后，只补回可能丢失的将领/元帅特质
+	on_army_leader_promoted = {
+		effect = {
+			if = {
+				limit = { has_character_flag = endfield_perlica }
+				ENDFIELD_perlica_ensure_general_traits = yes
+			}
+			if = {
+				limit = { has_character_flag = endfield_roster_operator }
+				ENDFIELD_roster_ensure_general_traits = yes
+			}
+		}
+	}
+
+}

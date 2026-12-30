@@ -1,0 +1,13 @@
+endfield_recruit_gui_category = {
+	endfield_open_recruit_gui = {
+		icon = GFX_decision_icon_endfield_gui
+		cost = 0
+		visible = {
+			is_ai = no
+		}
+		complete_effect = {
+			ENDFIELD_recruit_gui_open = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

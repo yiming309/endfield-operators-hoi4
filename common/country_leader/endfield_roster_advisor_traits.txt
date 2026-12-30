@@ -1,0 +1,1364 @@
+leader_traits = {
+
+	# 米米诺 内阁定位：工人卫队（政府顾问）
+	endfield_mimino_advisor_t1 = {
+		random = no
+		sprite = 21
+		production_speed_arms_factory_factor = 0.15
+		production_speed_dockyard_factor = 0.15
+		conversion_cost_civ_to_mil_factor = -0.15
+		production_factory_efficiency_gain_factor = 0.15
+		production_speed_fuel_silo_factor = 0.15
+		ai_will_do = { factor = 1 }
+	}
+	endfield_mimino_advisor_t3 = {
+		random = no
+		sprite = 21
+		production_speed_arms_factory_factor = 0.2
+		production_speed_dockyard_factor = 0.2
+		conversion_cost_civ_to_mil_factor = -0.2
+		production_factory_efficiency_gain_factor = 0.2
+		production_speed_fuel_silo_factor = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_mimino_advisor_t5 = {
+		random = no
+		sprite = 21
+		production_speed_arms_factory_factor = 0.3
+		production_speed_dockyard_factor = 0.3
+		conversion_cost_civ_to_mil_factor = -0.3
+		production_factory_efficiency_gain_factor = 0.3
+		production_speed_fuel_silo_factor = 0.3
+		ai_will_do = { factor = 1 }
+	}
+
+	# 祀 内阁定位：岁兽代理（政府顾问）
+	endfield_jsspsi_advisor_t1 = {
+		random = no
+		sprite = 23
+		research_speed_factor = 0.15
+		decryption_power = 30
+		local_resources_factor = 0.15
+		trade_opinion_factor = 0.15
+		political_power_factor = 0.15
+		ai_will_do = { factor = 1 }
+	}
+	endfield_jsspsi_advisor_t3 = {
+		random = no
+		sprite = 23
+		research_speed_factor = 0.2
+		decryption_power = 60
+		local_resources_factor = 0.2
+		trade_opinion_factor = 0.2
+		political_power_factor = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_jsspsi_advisor_t5 = {
+		random = no
+		sprite = 23
+		research_speed_factor = 0.3
+		decryption_power = 90
+		local_resources_factor = 0.3
+		trade_opinion_factor = 0.3
+		political_power_factor = 0.3
+		ai_will_do = { factor = 1 }
+	}
+
+	# 梨诺 内阁定位：晨星偶像（政府顾问）
+	endfield_liino_advisor_t1 = {
+		random = no
+		sprite = 24
+		stability_factor = 0.15
+		war_support_factor = 0.15
+		political_power_factor = 0.15
+		opinion_gain_monthly_factor = 0.15
+		trade_opinion_factor = 0.15
+		ai_will_do = { factor = 1 }
+	}
+	endfield_liino_advisor_t3 = {
+		random = no
+		sprite = 24
+		stability_factor = 0.2
+		war_support_factor = 0.2
+		political_power_factor = 0.2
+		opinion_gain_monthly_factor = 0.2
+		trade_opinion_factor = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_liino_advisor_t5 = {
+		random = no
+		sprite = 24
+		stability_factor = 0.3
+		war_support_factor = 0.3
+		political_power_factor = 0.3
+		opinion_gain_monthly_factor = 0.3
+		trade_opinion_factor = 0.3
+		ai_will_do = { factor = 1 }
+	}
+
+	# 洛茜 内阁定位：狼群领袖（政府顾问）
+	endfield_wulfa_advisor_t1 = {
+		random = no
+		sprite = 30
+		stability_factor = 0.15
+		war_support_factor = 0.15
+		send_volunteer_size = 4
+		army_morale_factor = 0.15
+		political_power_factor = 0.15
+		ai_will_do = { factor = 1 }
+	}
+	endfield_wulfa_advisor_t3 = {
+		random = no
+		sprite = 30
+		stability_factor = 0.2
+		war_support_factor = 0.2
+		send_volunteer_size = 8
+		army_morale_factor = 0.2
+		political_power_factor = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_wulfa_advisor_t5 = {
+		random = no
+		sprite = 30
+		stability_factor = 0.3
+		war_support_factor = 0.3
+		send_volunteer_size = 12
+		army_morale_factor = 0.3
+		political_power_factor = 0.3
+		ai_will_do = { factor = 1 }
+	}
+
+	# 赛希 内阁定位：信息工程（政府顾问）
+	endfield_seraph_advisor_t1 = {
+		random = no
+		sprite = 46
+		research_speed_factor = 0.15
+		decryption_power = 30
+		production_speed_supply_node_factor = 0.15
+		coordination_bonus = 0.15
+		political_power_factor = 0.15
+		ai_will_do = { factor = 1 }
+	}
+	endfield_seraph_advisor_t3 = {
+		random = no
+		sprite = 46
+		research_speed_factor = 0.2
+		decryption_power = 60
+		production_speed_supply_node_factor = 0.2
+		coordination_bonus = 0.2
+		political_power_factor = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_seraph_advisor_t5 = {
+		random = no
+		sprite = 46
+		research_speed_factor = 0.3
+		decryption_power = 90
+		production_speed_supply_node_factor = 0.3
+		coordination_bonus = 0.3
+		political_power_factor = 0.3
+		ai_will_do = { factor = 1 }
+	}
+
+	# 明河 内阁定位：靖天剑骑（陆军顾问）
+	endfield_minghe_advisor_t1 = {
+		random = no
+		sprite = 22
+		breakthrough_factor = 0.09
+		army_speed_factor = 0.07
+		planning_speed = 0.18
+		army_infantry_attack_factor = 0.15
+		army_infantry_defence_factor = 0.15
+		army_armor_attack_factor = 0.15
+		army_armor_defence_factor = 0.17
+		command_cap_increase = 40
+		experience_gain_army = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_minghe_advisor_t3 = {
+		random = no
+		sprite = 22
+		breakthrough_factor = 0.1
+		army_speed_factor = 0.1
+		planning_speed = 0.18
+		max_planning_factor = 0.15
+		army_infantry_attack_factor = 0.2
+		army_infantry_defence_factor = 0.2
+		army_armor_attack_factor = 0.2
+		army_armor_defence_factor = 0.22
+		command_cap_increase = 40
+		experience_gain_army = 0.3
+		ai_will_do = { factor = 1 }
+	}
+	endfield_minghe_advisor_t5 = {
+		random = no
+		sprite = 22
+		breakthrough_factor = 0.13
+		army_speed_factor = 0.12
+		planning_speed = 0.2
+		max_planning_factor = 0.15
+		coordination_bonus = 0.09
+		army_infantry_attack_factor = 0.25
+		army_infantry_defence_factor = 0.25
+		army_armor_attack_factor = 0.25
+		army_armor_defence_factor = 0.28
+		command_cap_increase = 40
+		experience_gain_army = 0.4
+		ai_will_do = { factor = 1 }
+	}
+
+	# 弭弗 内阁定位：武陵巡卫（陆军顾问）
+	endfield_mifu_advisor_t1 = {
+		random = no
+		sprite = 28
+		max_dig_in = 4
+		dig_in_speed_factor = 0.16
+		recon_factor = 0.15
+		army_infantry_attack_factor = 0.15
+		army_infantry_defence_factor = 0.15
+		mechanized_attack_factor = 0.12
+		mechanized_defence_factor = 0.15
+		command_cap_increase = 40
+		experience_gain_army = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_mifu_advisor_t3 = {
+		random = no
+		sprite = 28
+		max_dig_in = 5
+		dig_in_speed_factor = 0.22
+		recon_factor = 0.18
+		resistance_target_on_our_occupied_states = 0.16
+		out_of_supply_factor = -0.15
+		army_infantry_attack_factor = 0.2
+		army_infantry_defence_factor = 0.2
+		mechanized_attack_factor = 0.16
+		mechanized_defence_factor = 0.2
+		command_cap_increase = 40
+		experience_gain_army = 0.3
+		ai_will_do = { factor = 1 }
+	}
+	endfield_mifu_advisor_t5 = {
+		random = no
+		sprite = 28
+		max_dig_in = 6
+		dig_in_speed_factor = 0.25
+		recon_factor = 0.23
+		resistance_target_on_our_occupied_states = 0.16
+		out_of_supply_factor = -0.15
+		army_org_factor = 0.15
+		army_infantry_attack_factor = 0.25
+		army_infantry_defence_factor = 0.25
+		mechanized_attack_factor = 0.2
+		mechanized_defence_factor = 0.25
+		command_cap_increase = 40
+		experience_gain_army = 0.4
+		ai_will_do = { factor = 1 }
+	}
+
+	# 别礼 内阁定位：霜钢佣兵（陆军顾问）
+	endfield_lastrite_advisor_t1 = {
+		random = no
+		sprite = 33
+		breakthrough_factor = 0.09
+		army_strength_factor = 0.14
+		army_org_factor = 0.09
+		org_loss_when_moving = -0.1
+		army_armor_attack_factor = 0.15
+		army_armor_defence_factor = 0.17
+		motorized_attack_factor = 0.12
+		motorized_defence_factor = 0.15
+		command_cap_increase = 40
+		experience_gain_army = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lastrite_advisor_t3 = {
+		random = no
+		sprite = 33
+		breakthrough_factor = 0.1
+		army_strength_factor = 0.16
+		army_org_factor = 0.12
+		org_loss_when_moving = -0.12
+		army_armor_attack_factor = 0.2
+		army_armor_defence_factor = 0.22
+		motorized_attack_factor = 0.16
+		motorized_defence_factor = 0.2
+		command_cap_increase = 40
+		experience_gain_army = 0.3
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lastrite_advisor_t5 = {
+		random = no
+		sprite = 33
+		breakthrough_factor = 0.13
+		army_strength_factor = 0.16
+		army_org_factor = 0.15
+		org_loss_when_moving = -0.15
+		cas_damage_reduction = 0.15
+		army_armor_attack_factor = 0.25
+		army_armor_defence_factor = 0.28
+		motorized_attack_factor = 0.2
+		motorized_defence_factor = 0.25
+		command_cap_increase = 40
+		experience_gain_army = 0.4
+		ai_will_do = { factor = 1 }
+	}
+
+	# 莱万汀 内阁定位：独行炎刃（陆军顾问）
+	endfield_laevat_advisor_t1 = {
+		random = no
+		sprite = 36
+		army_morale_factor = 0.12
+		army_speed_factor = 0.07
+		max_planning_factor = 0.15
+		army_artillery_attack_factor = 0.15
+		army_artillery_defence_factor = 0.18
+		army_infantry_attack_factor = 0.15
+		army_infantry_defence_factor = 0.15
+		command_cap_increase = 40
+		experience_gain_army = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_laevat_advisor_t3 = {
+		random = no
+		sprite = 36
+		army_morale_factor = 0.12
+		army_speed_factor = 0.1
+		max_planning_factor = 0.15
+		planning_speed = 0.17
+		army_artillery_attack_factor = 0.2
+		army_artillery_defence_factor = 0.2
+		army_infantry_attack_factor = 0.2
+		army_infantry_defence_factor = 0.2
+		command_cap_increase = 40
+		experience_gain_army = 0.3
+		ai_will_do = { factor = 1 }
+	}
+	endfield_laevat_advisor_t5 = {
+		random = no
+		sprite = 36
+		army_morale_factor = 0.12
+		army_speed_factor = 0.12
+		max_planning_factor = 0.15
+		planning_speed = 0.2
+		breakthrough_factor = 0.13
+		army_artillery_attack_factor = 0.25
+		army_artillery_defence_factor = 0.25
+		army_infantry_attack_factor = 0.25
+		army_infantry_defence_factor = 0.25
+		command_cap_increase = 40
+		experience_gain_army = 0.4
+		ai_will_do = { factor = 1 }
+	}
+
+	# 黎风 内阁定位：长枪学徒（陆军顾问）
+	endfield_lifeng_advisor_t1 = {
+		random = no
+		sprite = 37
+		army_morale_factor = 0.12
+		land_reinforce_rate = 0.03
+		no_supply_grace = 72
+		planning_speed = 0.18
+		motorized_attack_factor = 0.12
+		motorized_defence_factor = 0.15
+		mechanized_attack_factor = 0.12
+		mechanized_defence_factor = 0.15
+		command_cap_increase = 40
+		experience_gain_army = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lifeng_advisor_t3 = {
+		random = no
+		sprite = 37
+		army_morale_factor = 0.12
+		land_reinforce_rate = 0.05
+		no_supply_grace = 96
+		planning_speed = 0.18
+		army_org_factor = 0.12
+		motorized_attack_factor = 0.16
+		motorized_defence_factor = 0.2
+		mechanized_attack_factor = 0.16
+		mechanized_defence_factor = 0.2
+		command_cap_increase = 40
+		experience_gain_army = 0.3
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lifeng_advisor_t5 = {
+		random = no
+		sprite = 37
+		army_morale_factor = 0.12
+		land_reinforce_rate = 0.08
+		no_supply_grace = 120
+		planning_speed = 0.2
+		army_org_factor = 0.15
+		motorized_attack_factor = 0.2
+		motorized_defence_factor = 0.25
+		mechanized_attack_factor = 0.2
+		mechanized_defence_factor = 0.25
+		command_cap_increase = 40
+		experience_gain_army = 0.4
+		ai_will_do = { factor = 1 }
+	}
+
+	# 余烬 内阁定位：钢誓盾卫（陆军顾问）
+	endfield_azrila_advisor_t1 = {
+		random = no
+		sprite = 39
+		army_org_factor = 0.09
+		attrition = -0.15
+		army_morale_factor = 0.12
+		mechanized_attack_factor = 0.12
+		mechanized_defence_factor = 0.15
+		army_armor_attack_factor = 0.15
+		army_armor_defence_factor = 0.17
+		command_cap_increase = 40
+		experience_gain_army = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_azrila_advisor_t3 = {
+		random = no
+		sprite = 39
+		army_org_factor = 0.12
+		attrition = -0.21
+		army_morale_factor = 0.12
+		max_dig_in = 5
+		mechanized_attack_factor = 0.16
+		mechanized_defence_factor = 0.2
+		army_armor_attack_factor = 0.2
+		army_armor_defence_factor = 0.22
+		command_cap_increase = 40
+		experience_gain_army = 0.3
+		ai_will_do = { factor = 1 }
+	}
+	endfield_azrila_advisor_t5 = {
+		random = no
+		sprite = 39
+		army_org_factor = 0.15
+		attrition = -0.28
+		army_morale_factor = 0.12
+		max_dig_in = 6
+		breakthrough_factor = 0.13
+		mechanized_attack_factor = 0.2
+		mechanized_defence_factor = 0.25
+		army_armor_attack_factor = 0.25
+		army_armor_defence_factor = 0.28
+		command_cap_increase = 40
+		experience_gain_army = 0.4
+		ai_will_do = { factor = 1 }
+	}
+
+	# 小刻 内阁定位：荒野旅者（海军顾问）
+	endfield_sweetpie_advisor_t1 = {
+		random = no
+		sprite = 20
+		convoy_raiding_efficiency_factor = 0.1
+		naval_speed_factor = 0.09
+		navy_fuel_consumption_factor = -0.15
+		naval_retreat_speed = 0.13
+		command_cap_increase = 40
+		experience_gain_navy = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_sweetpie_advisor_t3 = {
+		random = no
+		sprite = 20
+		convoy_raiding_efficiency_factor = 0.15
+		naval_speed_factor = 0.12
+		navy_fuel_consumption_factor = -0.18
+		naval_retreat_speed = 0.15
+		spotting_chance = 0.2
+		command_cap_increase = 40
+		experience_gain_navy = 0.3
+		ai_will_do = { factor = 1 }
+	}
+	endfield_sweetpie_advisor_t5 = {
+		random = no
+		sprite = 20
+		convoy_raiding_efficiency_factor = 0.25
+		naval_speed_factor = 0.15
+		navy_fuel_consumption_factor = -0.2
+		naval_retreat_speed = 0.15
+		spotting_chance = 0.2
+		screening_without_screens = 0.3
+		command_cap_increase = 40
+		experience_gain_navy = 0.4
+		ai_will_do = { factor = 1 }
+	}
+
+	# 诀 内阁定位：鹰龙队长（海军顾问）
+	endfield_lizhiyan_advisor_t1 = {
+		random = no
+		sprite = 27
+		navy_capital_ship_attack_factor = 0.11
+		navy_screen_attack_factor = 0.1
+		naval_hit_chance = 0.1
+		ships_at_battle_start = 0.15
+		navy_org_factor = 0.05
+		command_cap_increase = 40
+		experience_gain_navy = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lizhiyan_advisor_t3 = {
+		random = no
+		sprite = 27
+		navy_capital_ship_attack_factor = 0.16
+		navy_screen_attack_factor = 0.13
+		naval_hit_chance = 0.13
+		ships_at_battle_start = 0.15
+		navy_org_factor = 0.09
+		critical_receive_chance = -0.08
+		command_cap_increase = 40
+		experience_gain_navy = 0.3
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lizhiyan_advisor_t5 = {
+		random = no
+		sprite = 27
+		navy_capital_ship_attack_factor = 0.2
+		navy_screen_attack_factor = 0.18
+		naval_hit_chance = 0.13
+		ships_at_battle_start = 0.15
+		navy_org_factor = 0.1
+		critical_receive_chance = -0.1
+		navy_screen_defence_factor = 0.2
+		command_cap_increase = 40
+		experience_gain_navy = 0.4
+		ai_will_do = { factor = 1 }
+	}
+
+	# 噗切娜 内阁定位：醚侧联络（海军顾问）
+	endfield_purrche_advisor_t1 = {
+		random = no
+		sprite = 41
+		convoy_escort_efficiency = 0.1
+		navy_org_factor = 0.05
+		repair_speed_factor = 0.2
+		navy_fuel_consumption_factor = -0.15
+		screening_efficiency = 0.15
+		command_cap_increase = 40
+		experience_gain_navy = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_purrche_advisor_t3 = {
+		random = no
+		sprite = 41
+		convoy_escort_efficiency = 0.15
+		navy_org_factor = 0.09
+		repair_speed_factor = 0.3
+		navy_fuel_consumption_factor = -0.18
+		screening_efficiency = 0.2
+		naval_speed_factor = 0.12
+		command_cap_increase = 40
+		experience_gain_navy = 0.3
+		ai_will_do = { factor = 1 }
+	}
+	endfield_purrche_advisor_t5 = {
+		random = no
+		sprite = 41
+		convoy_escort_efficiency = 0.15
+		navy_org_factor = 0.1
+		repair_speed_factor = 0.3
+		navy_fuel_consumption_factor = -0.2
+		screening_efficiency = 0.2
+		naval_speed_factor = 0.15
+		convoy_retreat_speed = 0.2
+		command_cap_increase = 40
+		experience_gain_navy = 0.4
+		ai_will_do = { factor = 1 }
+	}
+
+	# 阿列什 内阁定位：边境钓者（海军顾问）
+	endfield_deepfin_advisor_t1 = {
+		random = no
+		sprite = 42
+		naval_speed_factor = 0.09
+		navy_max_range_factor = 0.15
+		navy_fuel_consumption_factor = -0.15
+		spotting_chance = 0.14
+		command_cap_increase = 40
+		experience_gain_navy = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_deepfin_advisor_t3 = {
+		random = no
+		sprite = 42
+		naval_speed_factor = 0.12
+		navy_max_range_factor = 0.19
+		navy_fuel_consumption_factor = -0.18
+		spotting_chance = 0.2
+		convoy_raiding_efficiency_factor = 0.15
+		command_cap_increase = 40
+		experience_gain_navy = 0.3
+		ai_will_do = { factor = 1 }
+	}
+	endfield_deepfin_advisor_t5 = {
+		random = no
+		sprite = 42
+		naval_speed_factor = 0.15
+		navy_max_range_factor = 0.22
+		navy_fuel_consumption_factor = -0.2
+		spotting_chance = 0.2
+		convoy_raiding_efficiency_factor = 0.25
+		naval_retreat_speed = 0.15
+		command_cap_increase = 40
+		experience_gain_navy = 0.4
+		ai_will_do = { factor = 1 }
+	}
+
+	# 昼雪 内阁定位：极地搜救（海军顾问）
+	endfield_aurora_advisor_t1 = {
+		random = no
+		sprite = 44
+		convoy_escort_efficiency = 0.1
+		navy_submarine_detection_factor = 0.15
+		repair_speed_factor = 0.2
+		convoy_retreat_speed = 0.06
+		command_cap_increase = 40
+		experience_gain_navy = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_aurora_advisor_t3 = {
+		random = no
+		sprite = 44
+		convoy_escort_efficiency = 0.15
+		navy_submarine_detection_factor = 0.2
+		repair_speed_factor = 0.3
+		convoy_retreat_speed = 0.12
+		screening_efficiency = 0.2
+		command_cap_increase = 40
+		experience_gain_navy = 0.3
+		ai_will_do = { factor = 1 }
+	}
+	endfield_aurora_advisor_t5 = {
+		random = no
+		sprite = 44
+		convoy_escort_efficiency = 0.15
+		navy_submarine_detection_factor = 0.25
+		repair_speed_factor = 0.3
+		convoy_retreat_speed = 0.2
+		screening_efficiency = 0.2
+		naval_speed_factor = 0.15
+		command_cap_increase = 40
+		experience_gain_navy = 0.4
+		ai_will_do = { factor = 1 }
+	}
+
+	# 萤石 内阁定位：前线侦察（海军顾问）
+	endfield_bounda_advisor_t1 = {
+		random = no
+		sprite = 51
+		convoy_raiding_efficiency_factor = 0.1
+		naval_invasion_penalty = -0.1
+		amphibious_invasion_defence = 0.06
+		special_forces_attack_factor = 0.12
+		screening_without_screens = 0.25
+		command_cap_increase = 40
+		experience_gain_navy = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_bounda_advisor_t3 = {
+		random = no
+		sprite = 51
+		convoy_raiding_efficiency_factor = 0.15
+		naval_invasion_penalty = -0.1
+		amphibious_invasion_defence = 0.1
+		special_forces_attack_factor = 0.15
+		screening_without_screens = 0.25
+		naval_invasion_capacity = 0.08
+		command_cap_increase = 40
+		experience_gain_navy = 0.3
+		ai_will_do = { factor = 1 }
+	}
+	endfield_bounda_advisor_t5 = {
+		random = no
+		sprite = 51
+		convoy_raiding_efficiency_factor = 0.25
+		naval_invasion_penalty = -0.2
+		amphibious_invasion_defence = 0.2
+		special_forces_attack_factor = 0.18
+		screening_without_screens = 0.3
+		naval_invasion_capacity = 0.14
+		invasion_preparation = -0.2
+		command_cap_increase = 40
+		experience_gain_navy = 0.4
+		ai_will_do = { factor = 1 }
+	}
+
+	# 提弗洛斯 内阁定位：荒野猎手（空军顾问）
+	endfield_typhoea_advisor_t1 = {
+		random = no
+		sprite = 25
+		air_weather_penalty = -0.15
+		air_night_penalty = -0.15
+		air_accidents_factor = -0.15
+		air_agility_factor = 0.09
+		command_cap_increase = 40
+		experience_gain_air = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_typhoea_advisor_t3 = {
+		random = no
+		sprite = 25
+		air_weather_penalty = -0.2
+		air_night_penalty = -0.2
+		air_accidents_factor = -0.2
+		air_agility_factor = 0.12
+		air_mission_efficiency = 0.28
+		command_cap_increase = 40
+		experience_gain_air = 0.3
+		ai_will_do = { factor = 1 }
+	}
+	endfield_typhoea_advisor_t5 = {
+		random = no
+		sprite = 25
+		air_weather_penalty = -0.25
+		air_night_penalty = -0.25
+		air_accidents_factor = -0.25
+		air_agility_factor = 0.13
+		air_mission_efficiency = 0.35
+		air_intercept_efficiency = 0.18
+		command_cap_increase = 40
+		experience_gain_air = 0.4
+		ai_will_do = { factor = 1 }
+	}
+
+	# 汤汤 内阁定位：青波大当家（空军顾问）
+	endfield_tangtang_advisor_t1 = {
+		random = no
+		sprite = 31
+		air_cas_efficiency = 0.12
+		air_attack_factor = 0.1
+		naval_strike_attack_factor = 0.09
+		air_mission_efficiency = 0.21
+		command_cap_increase = 40
+		experience_gain_air = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_tangtang_advisor_t3 = {
+		random = no
+		sprite = 31
+		air_cas_efficiency = 0.16
+		air_attack_factor = 0.13
+		naval_strike_attack_factor = 0.12
+		air_mission_efficiency = 0.28
+		air_range_factor = 0.15
+		command_cap_increase = 40
+		experience_gain_air = 0.3
+		ai_will_do = { factor = 1 }
+	}
+	endfield_tangtang_advisor_t5 = {
+		random = no
+		sprite = 31
+		air_cas_efficiency = 0.2
+		air_attack_factor = 0.17
+		naval_strike_attack_factor = 0.15
+		air_mission_efficiency = 0.35
+		air_range_factor = 0.2
+		air_agility_factor = 0.13
+		command_cap_increase = 40
+		experience_gain_air = 0.4
+		ai_will_do = { factor = 1 }
+	}
+
+	# 洁尔佩塔 内阁定位：重力信使（空军顾问）
+	endfield_aglina_advisor_t1 = {
+		random = no
+		sprite = 38
+		air_defence_factor = 0.07
+		air_strategic_bomber_bombing_factor = 0.12
+		air_strategic_bomber_night_penalty = -0.15
+		strategic_bomb_visibility = -0.15
+		command_cap_increase = 40
+		experience_gain_air = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_aglina_advisor_t3 = {
+		random = no
+		sprite = 38
+		air_defence_factor = 0.09
+		air_strategic_bomber_bombing_factor = 0.15
+		air_strategic_bomber_night_penalty = -0.2
+		strategic_bomb_visibility = -0.2
+		air_range_factor = 0.15
+		command_cap_increase = 40
+		experience_gain_air = 0.3
+		ai_will_do = { factor = 1 }
+	}
+	endfield_aglina_advisor_t5 = {
+		random = no
+		sprite = 38
+		air_defence_factor = 0.12
+		air_strategic_bomber_bombing_factor = 0.18
+		air_strategic_bomber_night_penalty = -0.25
+		strategic_bomb_visibility = -0.25
+		air_range_factor = 0.2
+		air_mission_efficiency = 0.35
+		command_cap_increase = 40
+		experience_gain_air = 0.4
+		ai_will_do = { factor = 1 }
+	}
+
+	# 艾维文娜 内阁定位：武装信使（空军顾问）
+	endfield_avywen_advisor_t1 = {
+		random = no
+		sprite = 45
+		air_agility_factor = 0.09
+		air_attack_factor = 0.1
+		air_range_factor = 0.13
+		air_accidents_factor = -0.15
+		command_cap_increase = 40
+		experience_gain_air = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_avywen_advisor_t3 = {
+		random = no
+		sprite = 45
+		air_agility_factor = 0.12
+		air_attack_factor = 0.13
+		air_range_factor = 0.15
+		air_accidents_factor = -0.2
+		air_mission_efficiency = 0.28
+		command_cap_increase = 40
+		experience_gain_air = 0.3
+		ai_will_do = { factor = 1 }
+	}
+	endfield_avywen_advisor_t5 = {
+		random = no
+		sprite = 45
+		air_agility_factor = 0.13
+		air_attack_factor = 0.17
+		air_range_factor = 0.2
+		air_accidents_factor = -0.25
+		air_mission_efficiency = 0.35
+		air_intercept_efficiency = 0.18
+		command_cap_increase = 40
+		experience_gain_air = 0.4
+		ai_will_do = { factor = 1 }
+	}
+
+	# 狼卫 内阁定位：狼群佣兵（空军顾问）
+	endfield_wolfgd_advisor_t1 = {
+		random = no
+		sprite = 48
+		air_wing_xp_loss_when_killed_factor = -0.3
+		air_accidents_factor = -0.15
+		air_ace_generation_chance_factor = 0.22
+		air_weather_penalty = -0.15
+		command_cap_increase = 40
+		experience_gain_air = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_wolfgd_advisor_t3 = {
+		random = no
+		sprite = 48
+		air_wing_xp_loss_when_killed_factor = -0.3
+		air_accidents_factor = -0.2
+		air_ace_generation_chance_factor = 0.3
+		air_weather_penalty = -0.2
+		air_intercept_efficiency = 0.13
+		command_cap_increase = 40
+		experience_gain_air = 0.3
+		ai_will_do = { factor = 1 }
+	}
+	endfield_wolfgd_advisor_t5 = {
+		random = no
+		sprite = 48
+		air_wing_xp_loss_when_killed_factor = -0.3
+		air_accidents_factor = -0.25
+		air_ace_generation_chance_factor = 0.38
+		air_weather_penalty = -0.25
+		air_intercept_efficiency = 0.18
+		experience_gain_air_factor = 0.03
+		command_cap_increase = 40
+		experience_gain_air = 0.4
+		ai_will_do = { factor = 1 }
+	}
+
+	# 埃特拉 内阁定位：通讯尖兵（空军顾问）
+	endfield_whiten_advisor_t1 = {
+		random = no
+		sprite = 52
+		air_mission_efficiency = 0.21
+		air_intercept_efficiency = 0.12
+		air_weather_penalty = -0.15
+		air_accidents_factor = -0.15
+		command_cap_increase = 40
+		experience_gain_air = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_whiten_advisor_t3 = {
+		random = no
+		sprite = 52
+		air_mission_efficiency = 0.28
+		air_intercept_efficiency = 0.13
+		air_weather_penalty = -0.2
+		air_accidents_factor = -0.2
+		air_agility_factor = 0.12
+		command_cap_increase = 40
+		experience_gain_air = 0.3
+		ai_will_do = { factor = 1 }
+	}
+	endfield_whiten_advisor_t5 = {
+		random = no
+		sprite = 52
+		air_mission_efficiency = 0.35
+		air_intercept_efficiency = 0.18
+		air_weather_penalty = -0.25
+		air_accidents_factor = -0.25
+		air_agility_factor = 0.13
+		air_range_factor = 0.2
+		command_cap_increase = 40
+		experience_gain_air = 0.4
+		ai_will_do = { factor = 1 }
+	}
+
+	# 卡缪 内阁定位：塞什卡守望者（总司令）
+	endfield_camille_advisor_t1 = {
+		random = no
+		sprite = 26
+		recon_factor = 0.15
+		intel_from_combat_factor = 0.15
+		army_attack_factor = 0.07
+		army_defence_factor = 0.1
+		army_morale_factor = 0.12
+		command_cap_increase = 40
+		ai_will_do = { factor = 1 }
+	}
+	endfield_camille_advisor_t3 = {
+		random = no
+		sprite = 26
+		recon_factor = 0.18
+		intel_from_combat_factor = 0.2
+		army_attack_factor = 0.09
+		army_defence_factor = 0.1
+		army_morale_factor = 0.12
+		org_loss_when_moving = -0.12
+		command_cap_increase = 40
+		ai_will_do = { factor = 1 }
+	}
+	endfield_camille_advisor_t5 = {
+		random = no
+		sprite = 26
+		recon_factor = 0.23
+		intel_from_combat_factor = 0.25
+		army_attack_factor = 0.1
+		army_defence_factor = 0.13
+		army_morale_factor = 0.12
+		org_loss_when_moving = -0.15
+		coordination_bonus = 0.09
+		command_cap_increase = 40
+		ai_will_do = { factor = 1 }
+	}
+
+	# 庄方宜 内阁定位：武陵总督（总司令）
+	endfield_zhuangfy_advisor_t1 = {
+		random = no
+		sprite = 29
+		special_forces_attack_factor = 0.12
+		special_forces_defence_factor = 0.15
+		special_forces_cap = 0.02
+		planning_speed = 0.18
+		command_cap_increase = 40
+		experience_gain_army = 0.1
+		ai_will_do = { factor = 1 }
+	}
+	endfield_zhuangfy_advisor_t3 = {
+		random = no
+		sprite = 29
+		special_forces_attack_factor = 0.15
+		special_forces_defence_factor = 0.2
+		special_forces_cap = 0.02
+		planning_speed = 0.18
+		max_planning_factor = 0.15
+		coordination_bonus = 0.09
+		command_cap_increase = 40
+		experience_gain_army = 0.12
+		ai_will_do = { factor = 1 }
+	}
+	endfield_zhuangfy_advisor_t5 = {
+		random = no
+		sprite = 29
+		special_forces_attack_factor = 0.18
+		special_forces_defence_factor = 0.25
+		special_forces_cap = 0.03
+		planning_speed = 0.2
+		max_planning_factor = 0.15
+		coordination_bonus = 0.09
+		special_forces_training_time_factor = -0.2
+		command_cap_increase = 40
+		experience_gain_army = 0.14
+		ai_will_do = { factor = 1 }
+	}
+
+	# 骏卫 内阁定位：盾卫顾问（总司令）
+	endfield_pograni_advisor_t1 = {
+		random = no
+		sprite = 32
+		army_attack_factor = 0.07
+		army_defence_factor = 0.1
+		planning_speed = 0.18
+		army_org_factor = 0.09
+		army_morale_factor = 0.12
+		command_cap_increase = 40
+		experience_gain_army = 0.1
+		ai_will_do = { factor = 1 }
+	}
+	endfield_pograni_advisor_t3 = {
+		random = no
+		sprite = 32
+		army_attack_factor = 0.09
+		army_defence_factor = 0.1
+		planning_speed = 0.18
+		army_org_factor = 0.12
+		army_morale_factor = 0.12
+		supply_consumption_factor = -0.15
+		command_cap_increase = 40
+		experience_gain_army = 0.12
+		ai_will_do = { factor = 1 }
+	}
+	endfield_pograni_advisor_t5 = {
+		random = no
+		sprite = 32
+		army_attack_factor = 0.1
+		army_defence_factor = 0.13
+		planning_speed = 0.2
+		army_org_factor = 0.15
+		army_morale_factor = 0.12
+		supply_consumption_factor = -0.15
+		breakthrough_factor = 0.13
+		command_cap_increase = 40
+		experience_gain_army = 0.14
+		ai_will_do = { factor = 1 }
+	}
+
+	# 管理员 内阁定位：终末地管理员（总司令）
+	endfield_endmin_advisor_t1 = {
+		random = no
+		sprite = 40
+		army_infantry_attack_factor = 0.11
+		army_infantry_defence_factor = 0.12
+		army_morale_factor = 0.12
+		army_org_factor = 0.09
+		command_cap_increase = 40
+		experience_gain_army = 0.1
+		ai_will_do = { factor = 1 }
+	}
+	endfield_endmin_advisor_t3 = {
+		random = no
+		sprite = 40
+		army_infantry_attack_factor = 0.11
+		army_infantry_defence_factor = 0.16
+		army_morale_factor = 0.12
+		army_org_factor = 0.12
+		dig_in_speed_factor = 0.22
+		command_cap_increase = 40
+		experience_gain_army = 0.12
+		ai_will_do = { factor = 1 }
+	}
+	endfield_endmin_advisor_t5 = {
+		random = no
+		sprite = 40
+		army_infantry_attack_factor = 0.12
+		army_infantry_defence_factor = 0.2
+		army_morale_factor = 0.12
+		army_org_factor = 0.15
+		dig_in_speed_factor = 0.25
+		breakthrough_factor = 0.13
+		command_cap_increase = 40
+		experience_gain_army = 0.14
+		ai_will_do = { factor = 1 }
+	}
+
+	# 陈千语 内阁定位：赤霄剑士（总司令）
+	endfield_chen_advisor_t1 = {
+		random = no
+		sprite = 49
+		army_attack_factor = 0.07
+		army_morale_factor = 0.12
+		breakthrough_factor = 0.09
+		army_speed_factor = 0.07
+		command_cap_increase = 40
+		experience_gain_army = 0.15
+		ai_will_do = { factor = 1 }
+	}
+	endfield_chen_advisor_t3 = {
+		random = no
+		sprite = 49
+		army_attack_factor = 0.09
+		army_morale_factor = 0.12
+		breakthrough_factor = 0.1
+		army_speed_factor = 0.1
+		coordination_bonus = 0.09
+		command_cap_increase = 40
+		experience_gain_army = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_chen_advisor_t5 = {
+		random = no
+		sprite = 49
+		army_attack_factor = 0.1
+		army_morale_factor = 0.12
+		breakthrough_factor = 0.13
+		army_speed_factor = 0.12
+		coordination_bonus = 0.09
+		army_org_factor = 0.15
+		command_cap_increase = 40
+		experience_gain_army = 0.25
+		ai_will_do = { factor = 1 }
+	}
+
+	# 秋栗 内阁定位：Z7行动队长（总司令）
+	endfield_karin_advisor_t1 = {
+		random = no
+		sprite = 54
+		supply_consumption_factor = -0.12
+		attrition = -0.15
+		no_supply_grace = 72
+		supply_node_range = 0.04
+		command_cap_increase = 40
+		experience_gain_army = 0.1
+		ai_will_do = { factor = 1 }
+	}
+	endfield_karin_advisor_t3 = {
+		random = no
+		sprite = 54
+		supply_consumption_factor = -0.15
+		attrition = -0.21
+		no_supply_grace = 96
+		supply_node_range = 0.08
+		army_org_factor = 0.12
+		command_cap_increase = 40
+		experience_gain_army = 0.12
+		ai_will_do = { factor = 1 }
+	}
+	endfield_karin_advisor_t5 = {
+		random = no
+		sprite = 54
+		supply_consumption_factor = -0.15
+		attrition = -0.28
+		no_supply_grace = 120
+		supply_node_range = 0.18
+		army_org_factor = 0.15
+		land_reinforce_rate = 0.04
+		command_cap_increase = 40
+		experience_gain_army = 0.14
+		ai_will_do = { factor = 1 }
+	}
+
+	# 艾尔黛拉 内阁定位：地质学者（理论家）
+	endfield_ardelia_advisor_t1 = {
+		random = no
+		sprite = 34
+		consumer_goods_factor = -0.09
+		production_speed_infrastructure_factor = 0.15
+		production_speed_supply_node_factor = 0.2
+		production_speed_rail_way_factor = 0.22
+		ai_will_do = { factor = 1 }
+	}
+	endfield_ardelia_advisor_t3 = {
+		random = no
+		sprite = 34
+		consumer_goods_factor = -0.11
+		production_speed_infrastructure_factor = 0.2
+		production_speed_supply_node_factor = 0.26
+		production_speed_rail_way_factor = 0.3
+		production_speed_air_base_factor = 0.26
+		production_speed_naval_base_factor = 0.26
+		ai_will_do = { factor = 1 }
+	}
+	endfield_ardelia_advisor_t5 = {
+		random = no
+		sprite = 34
+		consumer_goods_factor = -0.15
+		production_speed_infrastructure_factor = 0.25
+		production_speed_supply_node_factor = 0.33
+		production_speed_rail_way_factor = 0.38
+		production_speed_air_base_factor = 0.33
+		production_speed_naval_base_factor = 0.33
+		local_resources_factor = 0.15
+		ai_will_do = { factor = 1 }
+	}
+
+	# 伊冯 内阁定位：醚蚀研究员（理论家）
+	endfield_yvonne_advisor_t1 = {
+		random = no
+		sprite = 35
+		research_speed_factor = 0.09
+		decryption_power = 30
+		land_reinforce_rate = 0.02
+		army_attack_factor = 0.07
+		ai_will_do = { factor = 1 }
+	}
+	endfield_yvonne_advisor_t3 = {
+		random = no
+		sprite = 35
+		research_speed_factor = 0.1
+		decryption_power = 40
+		land_reinforce_rate = 0.03
+		army_attack_factor = 0.09
+		army_defence_factor = 0.1
+		ai_will_do = { factor = 1 }
+	}
+	endfield_yvonne_advisor_t5 = {
+		random = no
+		sprite = 35
+		research_speed_factor = 0.13
+		decryption_power = 50
+		land_reinforce_rate = 0.05
+		army_attack_factor = 0.1
+		army_defence_factor = 0.13
+		max_planning_factor = 0.14
+		ai_will_do = { factor = 1 }
+	}
+
+	# 大潘 内阁定位：旅行厨师（理论家）
+	endfield_dapan_advisor_t1 = {
+		random = no
+		sprite = 43
+		consumer_goods_factor = -0.09
+		supply_consumption_factor = -0.12
+		attrition = -0.15
+		production_speed_supply_node_factor = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_dapan_advisor_t3 = {
+		random = no
+		sprite = 43
+		consumer_goods_factor = -0.11
+		supply_consumption_factor = -0.15
+		attrition = -0.21
+		production_speed_supply_node_factor = 0.26
+		production_speed_infrastructure_factor = 0.2
+		ai_will_do = { factor = 1 }
+	}
+	endfield_dapan_advisor_t5 = {
+		random = no
+		sprite = 43
+		consumer_goods_factor = -0.15
+		supply_consumption_factor = -0.15
+		attrition = -0.28
+		production_speed_supply_node_factor = 0.33
+		production_speed_infrastructure_factor = 0.25
+		land_reinforce_rate = 0.04
+		ai_will_do = { factor = 1 }
+	}
+
+	# 弧光 内阁定位：荒野向导（理论家）
+	endfield_ikut_advisor_t1 = {
+		random = no
+		sprite = 47
+		experience_gain_army_unit_factor = 0.05
+		experience_gain_navy_unit_factor = 0.05
+		experience_gain_air_factor = 0.05
+		experience_loss_factor = -0.03
+		experience_gain_army = 0.06
+		experience_gain_air = 0.06
+		experience_gain_navy = 0.06
+		ai_will_do = { factor = 1 }
+	}
+	endfield_ikut_advisor_t3 = {
+		random = no
+		sprite = 47
+		experience_gain_army_unit_factor = 0.08
+		experience_gain_navy_unit_factor = 0.08
+		experience_gain_air_factor = 0.08
+		experience_loss_factor = -0.05
+		army_morale_factor = 0.1
+		army_org_factor = 0.12
+		experience_gain_army = 0.08
+		experience_gain_air = 0.08
+		experience_gain_navy = 0.08
+		ai_will_do = { factor = 1 }
+	}
+	endfield_ikut_advisor_t5 = {
+		random = no
+		sprite = 47
+		experience_gain_army_unit_factor = 0.1
+		experience_gain_navy_unit_factor = 0.1
+		experience_gain_air_factor = 0.1
+		experience_loss_factor = -0.08
+		army_morale_factor = 0.1
+		army_org_factor = 0.15
+		land_reinforce_rate = 0.04
+		experience_gain_army = 0.1
+		experience_gain_air = 0.1
+		experience_gain_navy = 0.1
+		ai_will_do = { factor = 1 }
+	}
+
+	# 安塔尔 内阁定位：源石技术顾问（理论家）
+	endfield_antal_advisor_t1 = {
+		random = no
+		sprite = 50
+		coordination_bonus = 0.06
+		planning_speed = 0.18
+		max_planning_factor = 0.15
+		cas_damage_reduction = 0.15
+		land_reinforce_rate = 0.02
+		experience_gain_army = 0.16
+		ai_will_do = { factor = 1 }
+	}
+	endfield_antal_advisor_t3 = {
+		random = no
+		sprite = 50
+		coordination_bonus = 0.09
+		planning_speed = 0.18
+		max_planning_factor = 0.15
+		cas_damage_reduction = 0.15
+		land_reinforce_rate = 0.03
+		army_org_factor = 0.12
+		experience_gain_army = 0.22
+		ai_will_do = { factor = 1 }
+	}
+	endfield_antal_advisor_t5 = {
+		random = no
+		sprite = 50
+		coordination_bonus = 0.09
+		planning_speed = 0.2
+		max_planning_factor = 0.15
+		cas_damage_reduction = 0.15
+		land_reinforce_rate = 0.05
+		army_org_factor = 0.15
+		army_strength_factor = 0.15
+		experience_gain_army = 0.28
+		ai_will_do = { factor = 1 }
+	}
+
+	# 卡契尔 内阁定位：掩护后勤（理论家）
+	endfield_meurs_advisor_t1 = {
+		random = no
+		sprite = 53
+		land_doctrine_cost_factor = -0.1
+		army_defence_factor = 0.1
+		max_dig_in = 4
+		supply_consumption_factor = -0.12
+		experience_gain_army = 0.25
+		ai_will_do = { factor = 1 }
+	}
+	endfield_meurs_advisor_t3 = {
+		random = no
+		sprite = 53
+		land_doctrine_cost_factor = -0.1
+		army_defence_factor = 0.1
+		max_dig_in = 5
+		supply_consumption_factor = -0.15
+		army_org_factor = 0.12
+		dig_in_speed_factor = 0.22
+		experience_gain_army = 0.3
+		ai_will_do = { factor = 1 }
+	}
+	endfield_meurs_advisor_t5 = {
+		random = no
+		sprite = 53
+		land_doctrine_cost_factor = -0.1
+		army_defence_factor = 0.13
+		max_dig_in = 6
+		supply_consumption_factor = -0.15
+		army_org_factor = 0.15
+		dig_in_speed_factor = 0.25
+		army_morale_factor = 0.1
+		experience_gain_army = 0.35
+		ai_will_do = { factor = 1 }
+	}
+
+}

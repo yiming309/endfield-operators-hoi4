@@ -1,0 +1,3538 @@
+leader_traits = {
+
+	# 小刻 将领特质（先锋·自然）
+	endfield_sweetpie_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.15
+			army_speed_factor = 0.07
+			recon_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_sweetpie_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.2
+			army_speed_factor = 0.1
+			recon_factor = 0.2
+			max_planning_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_sweetpie_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.25
+			army_speed_factor = 0.12
+			recon_factor = 0.25
+			max_planning_factor = 0.25
+			army_org_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_sweetpie_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.09
+			army_org_factor = 0.09
+			no_supply_grace = 72
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_sweetpie_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.12
+			army_org_factor = 0.12
+			no_supply_grace = 96
+			land_reinforce_rate = 0.04
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_sweetpie_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.15
+			army_org_factor = 0.15
+			no_supply_grace = 120
+			land_reinforce_rate = 0.05
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_sweetpie_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.09
+			army_org_factor = 0.09
+			land_reinforce_rate = 0.03
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_sweetpie_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.12
+			army_org_factor = 0.12
+			land_reinforce_rate = 0.05
+			attrition = -0.21
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_sweetpie_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.15
+			army_org_factor = 0.15
+			land_reinforce_rate = 0.08
+			attrition = -0.28
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 米米诺 将领特质（辅助·物理）
+	endfield_mimino_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.06
+			supply_consumption_factor = -0.09
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_mimino_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			supply_consumption_factor = -0.12
+			army_org_factor = 0.12
+			land_reinforce_rate = 0.04
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_mimino_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.1
+			supply_consumption_factor = -0.15
+			army_org_factor = 0.15
+			land_reinforce_rate = 0.05
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_mimino_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.12
+			recon_factor = 0.15
+			intel_from_combat_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_mimino_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.16
+			recon_factor = 0.2
+			intel_from_combat_factor = 0.2
+			planning_speed = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_mimino_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.2
+			recon_factor = 0.25
+			intel_from_combat_factor = 0.25
+			planning_speed = 0.25
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_mimino_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.09
+			army_defence_factor = 0.12
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_mimino_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.12
+			army_defence_factor = 0.14
+			army_org_factor = 0.12
+			breakthrough_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_mimino_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.15
+			army_defence_factor = 0.17
+			army_org_factor = 0.15
+			breakthrough_factor = 0.25
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 明河 将领特质（近卫·电磁）
+	endfield_minghe_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_infantry_attack_factor = 0.15
+			breakthrough_factor = 0.15
+			army_morale_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_minghe_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_infantry_attack_factor = 0.2
+			breakthrough_factor = 0.2
+			army_morale_factor = 0.16
+			army_defence_factor = 0.14
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_minghe_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_infantry_attack_factor = 0.25
+			breakthrough_factor = 0.25
+			army_morale_factor = 0.2
+			army_defence_factor = 0.17
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_minghe_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.12
+			max_dig_in = 5
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_minghe_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.14
+			max_dig_in = 6
+			army_org_factor = 0.12
+			dig_in_speed_factor = 0.28
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_minghe_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.17
+			max_dig_in = 7
+			army_org_factor = 0.15
+			dig_in_speed_factor = 0.35
+			org_loss_when_moving = -0.25
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_minghe_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.06
+			planning_speed = 0.15
+			air_cas_efficiency = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_minghe_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			planning_speed = 0.2
+			air_cas_efficiency = 0.16
+			max_planning_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_minghe_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			planning_speed = 0.25
+			air_cas_efficiency = 0.2
+			max_planning_factor = 0.25
+			air_mission_efficiency = 0.35
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 祀 将领特质（辅助·寒冷）
+	endfield_jsspsi_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.06
+			supply_consumption_factor = -0.09
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_jsspsi_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			supply_consumption_factor = -0.12
+			army_org_factor = 0.12
+			land_reinforce_rate = 0.04
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_jsspsi_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.1
+			supply_consumption_factor = -0.15
+			army_org_factor = 0.15
+			land_reinforce_rate = 0.05
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_jsspsi_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.12
+			recon_factor = 0.15
+			intel_from_combat_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_jsspsi_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.16
+			recon_factor = 0.2
+			intel_from_combat_factor = 0.2
+			planning_speed = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_jsspsi_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.2
+			recon_factor = 0.25
+			intel_from_combat_factor = 0.25
+			planning_speed = 0.25
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_jsspsi_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.12
+			max_dig_in = 5
+			attrition = -0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_jsspsi_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.14
+			max_dig_in = 6
+			dig_in_speed_factor = 0.28
+			attrition = -0.21
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_jsspsi_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.17
+			max_dig_in = 7
+			dig_in_speed_factor = 0.35
+			attrition = -0.28
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 梨诺 将领特质（辅助·电磁）
+	endfield_liino_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.06
+			supply_consumption_factor = -0.09
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_liino_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			supply_consumption_factor = -0.12
+			army_org_factor = 0.12
+			land_reinforce_rate = 0.04
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_liino_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.1
+			supply_consumption_factor = -0.15
+			army_org_factor = 0.15
+			land_reinforce_rate = 0.05
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_liino_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.12
+			recon_factor = 0.15
+			intel_from_combat_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_liino_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.16
+			recon_factor = 0.2
+			intel_from_combat_factor = 0.2
+			planning_speed = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_liino_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.2
+			recon_factor = 0.25
+			intel_from_combat_factor = 0.25
+			planning_speed = 0.25
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_liino_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.06
+			planning_speed = 0.15
+			air_cas_efficiency = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_liino_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			planning_speed = 0.2
+			air_cas_efficiency = 0.16
+			max_planning_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_liino_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			planning_speed = 0.25
+			air_cas_efficiency = 0.2
+			max_planning_factor = 0.25
+			air_mission_efficiency = 0.35
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 提弗洛斯 将领特质（突击·自然）
+	endfield_typhoea_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			breakthrough_factor = 0.15
+			army_attack_factor = 0.09
+			army_morale_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_typhoea_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			breakthrough_factor = 0.2
+			army_attack_factor = 0.12
+			army_morale_factor = 0.16
+			army_speed_factor = 0.1
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_typhoea_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			breakthrough_factor = 0.25
+			army_attack_factor = 0.15
+			army_morale_factor = 0.2
+			army_speed_factor = 0.12
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_typhoea_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_speed_factor = 0.07
+			org_loss_when_moving = -0.15
+			recon_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_typhoea_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_speed_factor = 0.1
+			org_loss_when_moving = -0.2
+			recon_factor = 0.2
+			army_org_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_typhoea_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_speed_factor = 0.12
+			org_loss_when_moving = -0.25
+			recon_factor = 0.25
+			army_org_factor = 0.15
+			breakthrough_factor = 0.25
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_typhoea_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.09
+			army_org_factor = 0.09
+			land_reinforce_rate = 0.03
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_typhoea_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.12
+			army_org_factor = 0.12
+			land_reinforce_rate = 0.05
+			attrition = -0.21
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_typhoea_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.15
+			army_org_factor = 0.15
+			land_reinforce_rate = 0.08
+			attrition = -0.28
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 卡缪 将领特质（先锋·灼热）
+	endfield_camille_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.15
+			army_speed_factor = 0.07
+			recon_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_camille_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.2
+			army_speed_factor = 0.1
+			recon_factor = 0.2
+			max_planning_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_camille_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.25
+			army_speed_factor = 0.12
+			recon_factor = 0.25
+			max_planning_factor = 0.25
+			army_org_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_camille_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.09
+			army_org_factor = 0.09
+			no_supply_grace = 72
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_camille_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.12
+			army_org_factor = 0.12
+			no_supply_grace = 96
+			land_reinforce_rate = 0.04
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_camille_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.15
+			army_org_factor = 0.15
+			no_supply_grace = 120
+			land_reinforce_rate = 0.05
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_camille_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.09
+			army_morale_factor = 0.12
+			planning_speed = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_camille_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.12
+			army_morale_factor = 0.16
+			planning_speed = 0.2
+			breakthrough_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_camille_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.15
+			army_morale_factor = 0.2
+			planning_speed = 0.25
+			breakthrough_factor = 0.25
+			army_speed_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 诀 将领特质（术师·自然）
+	endfield_lizhiyan_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.06
+			planning_speed = 0.15
+			air_cas_efficiency = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lizhiyan_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			planning_speed = 0.2
+			air_cas_efficiency = 0.16
+			max_planning_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lizhiyan_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.1
+			planning_speed = 0.25
+			air_cas_efficiency = 0.2
+			max_planning_factor = 0.25
+			air_mission_efficiency = 0.35
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lizhiyan_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.15
+			army_org_factor = 0.09
+			recon_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lizhiyan_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.2
+			army_org_factor = 0.12
+			recon_factor = 0.2
+			army_morale_factor = 0.16
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lizhiyan_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.25
+			army_org_factor = 0.15
+			recon_factor = 0.25
+			army_morale_factor = 0.2
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lizhiyan_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.09
+			army_org_factor = 0.09
+			land_reinforce_rate = 0.03
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lizhiyan_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.12
+			army_org_factor = 0.12
+			land_reinforce_rate = 0.05
+			attrition = -0.21
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lizhiyan_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.15
+			army_org_factor = 0.15
+			land_reinforce_rate = 0.08
+			attrition = -0.28
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 弭弗 将领特质（近卫·物理）
+	endfield_mifu_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_infantry_attack_factor = 0.15
+			breakthrough_factor = 0.15
+			army_morale_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_mifu_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_infantry_attack_factor = 0.2
+			breakthrough_factor = 0.2
+			army_morale_factor = 0.16
+			army_defence_factor = 0.14
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_mifu_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_infantry_attack_factor = 0.25
+			breakthrough_factor = 0.25
+			army_morale_factor = 0.2
+			army_defence_factor = 0.17
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_mifu_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.12
+			max_dig_in = 5
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_mifu_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.14
+			max_dig_in = 6
+			army_org_factor = 0.12
+			dig_in_speed_factor = 0.28
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_mifu_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.17
+			max_dig_in = 7
+			army_org_factor = 0.15
+			dig_in_speed_factor = 0.35
+			org_loss_when_moving = -0.25
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_mifu_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.09
+			army_defence_factor = 0.12
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_mifu_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.12
+			army_defence_factor = 0.14
+			army_org_factor = 0.12
+			breakthrough_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_mifu_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.15
+			army_defence_factor = 0.17
+			army_org_factor = 0.15
+			breakthrough_factor = 0.25
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 庄方宜 将领特质（突击·电磁）
+	endfield_zhuangfy_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			breakthrough_factor = 0.15
+			army_attack_factor = 0.09
+			army_morale_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_zhuangfy_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			breakthrough_factor = 0.2
+			army_attack_factor = 0.12
+			army_morale_factor = 0.16
+			army_speed_factor = 0.1
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_zhuangfy_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			breakthrough_factor = 0.25
+			army_attack_factor = 0.15
+			army_morale_factor = 0.2
+			army_speed_factor = 0.12
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_zhuangfy_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_speed_factor = 0.07
+			org_loss_when_moving = -0.15
+			recon_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_zhuangfy_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_speed_factor = 0.1
+			org_loss_when_moving = -0.2
+			recon_factor = 0.2
+			army_org_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_zhuangfy_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_speed_factor = 0.12
+			org_loss_when_moving = -0.25
+			recon_factor = 0.25
+			army_org_factor = 0.15
+			breakthrough_factor = 0.25
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_zhuangfy_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.06
+			planning_speed = 0.15
+			air_cas_efficiency = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_zhuangfy_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			planning_speed = 0.2
+			air_cas_efficiency = 0.16
+			max_planning_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_zhuangfy_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			planning_speed = 0.25
+			air_cas_efficiency = 0.2
+			max_planning_factor = 0.25
+			air_mission_efficiency = 0.35
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 洛茜 将领特质（近卫·物理）
+	endfield_wulfa_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_infantry_attack_factor = 0.15
+			breakthrough_factor = 0.15
+			army_morale_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_wulfa_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_infantry_attack_factor = 0.2
+			breakthrough_factor = 0.2
+			army_morale_factor = 0.16
+			army_defence_factor = 0.14
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_wulfa_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_infantry_attack_factor = 0.25
+			breakthrough_factor = 0.25
+			army_morale_factor = 0.2
+			army_defence_factor = 0.17
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_wulfa_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.12
+			max_dig_in = 5
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_wulfa_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.14
+			max_dig_in = 6
+			army_org_factor = 0.12
+			dig_in_speed_factor = 0.28
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_wulfa_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.17
+			max_dig_in = 7
+			army_org_factor = 0.15
+			dig_in_speed_factor = 0.35
+			org_loss_when_moving = -0.25
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_wulfa_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.09
+			army_defence_factor = 0.12
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_wulfa_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.12
+			army_defence_factor = 0.14
+			army_org_factor = 0.12
+			breakthrough_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_wulfa_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.15
+			army_defence_factor = 0.17
+			army_org_factor = 0.15
+			breakthrough_factor = 0.25
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 汤汤 将领特质（术师·寒冷）
+	endfield_tangtang_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.06
+			planning_speed = 0.15
+			air_cas_efficiency = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_tangtang_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			planning_speed = 0.2
+			air_cas_efficiency = 0.16
+			max_planning_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_tangtang_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.1
+			planning_speed = 0.25
+			air_cas_efficiency = 0.2
+			max_planning_factor = 0.25
+			air_mission_efficiency = 0.35
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_tangtang_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.15
+			army_org_factor = 0.09
+			recon_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_tangtang_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.2
+			army_org_factor = 0.12
+			recon_factor = 0.2
+			army_morale_factor = 0.16
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_tangtang_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.25
+			army_org_factor = 0.15
+			recon_factor = 0.25
+			army_morale_factor = 0.2
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_tangtang_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.12
+			max_dig_in = 5
+			attrition = -0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_tangtang_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.14
+			max_dig_in = 6
+			dig_in_speed_factor = 0.28
+			attrition = -0.21
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_tangtang_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.17
+			max_dig_in = 7
+			dig_in_speed_factor = 0.35
+			attrition = -0.28
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 骏卫 将领特质（先锋·物理）
+	endfield_pograni_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.15
+			army_speed_factor = 0.07
+			recon_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_pograni_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.2
+			army_speed_factor = 0.1
+			recon_factor = 0.2
+			max_planning_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_pograni_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.25
+			army_speed_factor = 0.12
+			recon_factor = 0.25
+			max_planning_factor = 0.25
+			army_org_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_pograni_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.09
+			army_org_factor = 0.09
+			no_supply_grace = 72
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_pograni_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.12
+			army_org_factor = 0.12
+			no_supply_grace = 96
+			land_reinforce_rate = 0.04
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_pograni_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.15
+			army_org_factor = 0.15
+			no_supply_grace = 120
+			land_reinforce_rate = 0.05
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_pograni_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.09
+			army_defence_factor = 0.12
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_pograni_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.12
+			army_defence_factor = 0.14
+			army_org_factor = 0.12
+			breakthrough_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_pograni_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.15
+			army_defence_factor = 0.17
+			army_org_factor = 0.15
+			breakthrough_factor = 0.25
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 别礼 将领特质（突击·寒冷）
+	endfield_lastrite_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			breakthrough_factor = 0.15
+			army_attack_factor = 0.09
+			army_morale_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lastrite_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			breakthrough_factor = 0.2
+			army_attack_factor = 0.12
+			army_morale_factor = 0.16
+			army_speed_factor = 0.1
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lastrite_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			breakthrough_factor = 0.25
+			army_attack_factor = 0.15
+			army_morale_factor = 0.2
+			army_speed_factor = 0.12
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lastrite_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_speed_factor = 0.07
+			org_loss_when_moving = -0.15
+			recon_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lastrite_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_speed_factor = 0.1
+			org_loss_when_moving = -0.2
+			recon_factor = 0.2
+			army_org_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lastrite_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_speed_factor = 0.12
+			org_loss_when_moving = -0.25
+			recon_factor = 0.25
+			army_org_factor = 0.15
+			breakthrough_factor = 0.25
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lastrite_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.12
+			max_dig_in = 5
+			attrition = -0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lastrite_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.14
+			max_dig_in = 6
+			dig_in_speed_factor = 0.28
+			attrition = -0.21
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lastrite_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.17
+			max_dig_in = 7
+			dig_in_speed_factor = 0.35
+			attrition = -0.28
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 艾尔黛拉 将领特质（辅助·自然）
+	endfield_ardelia_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.06
+			supply_consumption_factor = -0.09
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_ardelia_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			supply_consumption_factor = -0.12
+			army_org_factor = 0.12
+			land_reinforce_rate = 0.04
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_ardelia_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.1
+			supply_consumption_factor = -0.15
+			army_org_factor = 0.15
+			land_reinforce_rate = 0.05
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_ardelia_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.12
+			recon_factor = 0.15
+			intel_from_combat_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_ardelia_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.16
+			recon_factor = 0.2
+			intel_from_combat_factor = 0.2
+			planning_speed = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_ardelia_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.2
+			recon_factor = 0.25
+			intel_from_combat_factor = 0.25
+			planning_speed = 0.25
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_ardelia_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.09
+			army_org_factor = 0.09
+			land_reinforce_rate = 0.03
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_ardelia_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.12
+			army_org_factor = 0.12
+			land_reinforce_rate = 0.05
+			attrition = -0.21
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_ardelia_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.15
+			army_org_factor = 0.15
+			land_reinforce_rate = 0.08
+			attrition = -0.28
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 伊冯 将领特质（突击·寒冷）
+	endfield_yvonne_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			breakthrough_factor = 0.15
+			army_attack_factor = 0.09
+			army_morale_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_yvonne_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			breakthrough_factor = 0.2
+			army_attack_factor = 0.12
+			army_morale_factor = 0.16
+			army_speed_factor = 0.1
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_yvonne_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			breakthrough_factor = 0.25
+			army_attack_factor = 0.15
+			army_morale_factor = 0.2
+			army_speed_factor = 0.12
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_yvonne_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_speed_factor = 0.07
+			org_loss_when_moving = -0.15
+			recon_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_yvonne_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_speed_factor = 0.1
+			org_loss_when_moving = -0.2
+			recon_factor = 0.2
+			army_org_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_yvonne_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_speed_factor = 0.12
+			org_loss_when_moving = -0.25
+			recon_factor = 0.25
+			army_org_factor = 0.15
+			breakthrough_factor = 0.25
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_yvonne_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.12
+			max_dig_in = 5
+			attrition = -0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_yvonne_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.14
+			max_dig_in = 6
+			dig_in_speed_factor = 0.28
+			attrition = -0.21
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_yvonne_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.17
+			max_dig_in = 7
+			dig_in_speed_factor = 0.35
+			attrition = -0.28
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 莱万汀 将领特质（突击·灼热）
+	endfield_laevat_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			breakthrough_factor = 0.15
+			army_attack_factor = 0.09
+			army_morale_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_laevat_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			breakthrough_factor = 0.2
+			army_attack_factor = 0.12
+			army_morale_factor = 0.16
+			army_speed_factor = 0.1
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_laevat_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			breakthrough_factor = 0.25
+			army_attack_factor = 0.15
+			army_morale_factor = 0.2
+			army_speed_factor = 0.12
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_laevat_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_speed_factor = 0.07
+			org_loss_when_moving = -0.15
+			recon_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_laevat_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_speed_factor = 0.1
+			org_loss_when_moving = -0.2
+			recon_factor = 0.2
+			army_org_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_laevat_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_speed_factor = 0.12
+			org_loss_when_moving = -0.25
+			recon_factor = 0.25
+			army_org_factor = 0.15
+			breakthrough_factor = 0.25
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_laevat_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.09
+			army_morale_factor = 0.12
+			planning_speed = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_laevat_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.12
+			army_morale_factor = 0.16
+			planning_speed = 0.2
+			breakthrough_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_laevat_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.15
+			army_morale_factor = 0.2
+			planning_speed = 0.25
+			breakthrough_factor = 0.25
+			army_speed_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 黎风 将领特质（近卫·物理）
+	endfield_lifeng_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_infantry_attack_factor = 0.15
+			breakthrough_factor = 0.15
+			army_morale_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lifeng_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_infantry_attack_factor = 0.2
+			breakthrough_factor = 0.2
+			army_morale_factor = 0.16
+			army_defence_factor = 0.14
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lifeng_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_infantry_attack_factor = 0.25
+			breakthrough_factor = 0.25
+			army_morale_factor = 0.2
+			army_defence_factor = 0.17
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lifeng_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.12
+			max_dig_in = 5
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lifeng_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.14
+			max_dig_in = 6
+			army_org_factor = 0.12
+			dig_in_speed_factor = 0.28
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lifeng_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.17
+			max_dig_in = 7
+			army_org_factor = 0.15
+			dig_in_speed_factor = 0.35
+			org_loss_when_moving = -0.25
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lifeng_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.09
+			army_defence_factor = 0.12
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lifeng_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.12
+			army_defence_factor = 0.14
+			army_org_factor = 0.12
+			breakthrough_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_lifeng_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.15
+			army_defence_factor = 0.17
+			army_org_factor = 0.15
+			breakthrough_factor = 0.25
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 洁尔佩塔 将领特质（辅助·自然）
+	endfield_aglina_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.06
+			supply_consumption_factor = -0.09
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_aglina_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			supply_consumption_factor = -0.12
+			army_org_factor = 0.12
+			land_reinforce_rate = 0.04
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_aglina_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.1
+			supply_consumption_factor = -0.15
+			army_org_factor = 0.15
+			land_reinforce_rate = 0.05
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_aglina_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.12
+			recon_factor = 0.15
+			intel_from_combat_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_aglina_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.16
+			recon_factor = 0.2
+			intel_from_combat_factor = 0.2
+			planning_speed = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_aglina_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.2
+			recon_factor = 0.25
+			intel_from_combat_factor = 0.25
+			planning_speed = 0.25
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_aglina_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.09
+			army_org_factor = 0.09
+			land_reinforce_rate = 0.03
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_aglina_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.12
+			army_org_factor = 0.12
+			land_reinforce_rate = 0.05
+			attrition = -0.21
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_aglina_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.15
+			army_org_factor = 0.15
+			land_reinforce_rate = 0.08
+			attrition = -0.28
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 余烬 将领特质（重装·灼热）
+	endfield_azrila_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.12
+			army_org_factor = 0.09
+			max_dig_in = 5
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_azrila_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.14
+			army_org_factor = 0.12
+			max_dig_in = 6
+			dig_in_speed_factor = 0.28
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_azrila_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.17
+			army_org_factor = 0.15
+			max_dig_in = 7
+			dig_in_speed_factor = 0.35
+			attrition = -0.28
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_azrila_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.12
+			org_loss_at_low_org_factor = -0.09
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_azrila_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.16
+			org_loss_at_low_org_factor = -0.12
+			army_org_factor = 0.12
+			out_of_supply_factor = -0.18
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_azrila_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.2
+			org_loss_at_low_org_factor = -0.15
+			army_org_factor = 0.15
+			out_of_supply_factor = -0.2
+			army_defence_factor = 0.17
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_azrila_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.09
+			army_morale_factor = 0.12
+			planning_speed = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_azrila_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.12
+			army_morale_factor = 0.16
+			planning_speed = 0.2
+			breakthrough_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_azrila_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.15
+			army_morale_factor = 0.2
+			planning_speed = 0.25
+			breakthrough_factor = 0.25
+			army_speed_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 管理员 将领特质（近卫·物理）
+	endfield_endmin_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_infantry_attack_factor = 0.15
+			breakthrough_factor = 0.15
+			army_morale_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_endmin_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_infantry_attack_factor = 0.2
+			breakthrough_factor = 0.2
+			army_morale_factor = 0.16
+			army_defence_factor = 0.14
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_endmin_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_infantry_attack_factor = 0.25
+			breakthrough_factor = 0.25
+			army_morale_factor = 0.2
+			army_defence_factor = 0.17
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_endmin_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.12
+			max_dig_in = 5
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_endmin_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.14
+			max_dig_in = 6
+			army_org_factor = 0.12
+			dig_in_speed_factor = 0.28
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_endmin_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.17
+			max_dig_in = 7
+			army_org_factor = 0.15
+			dig_in_speed_factor = 0.35
+			org_loss_when_moving = -0.25
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_endmin_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.09
+			army_defence_factor = 0.12
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_endmin_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.12
+			army_defence_factor = 0.14
+			army_org_factor = 0.12
+			breakthrough_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_endmin_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.15
+			army_defence_factor = 0.17
+			army_org_factor = 0.15
+			breakthrough_factor = 0.25
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 噗切娜 将领特质（重装·物理）
+	endfield_purrche_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.12
+			army_org_factor = 0.09
+			max_dig_in = 5
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_purrche_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.14
+			army_org_factor = 0.12
+			max_dig_in = 6
+			dig_in_speed_factor = 0.28
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_purrche_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.17
+			army_org_factor = 0.15
+			max_dig_in = 7
+			dig_in_speed_factor = 0.35
+			attrition = -0.28
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_purrche_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.12
+			org_loss_at_low_org_factor = -0.09
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_purrche_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.16
+			org_loss_at_low_org_factor = -0.12
+			army_org_factor = 0.12
+			out_of_supply_factor = -0.18
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_purrche_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.2
+			org_loss_at_low_org_factor = -0.15
+			army_org_factor = 0.15
+			out_of_supply_factor = -0.2
+			army_defence_factor = 0.17
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_purrche_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.09
+			army_defence_factor = 0.12
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_purrche_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.12
+			army_defence_factor = 0.14
+			army_org_factor = 0.12
+			breakthrough_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_purrche_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.15
+			army_defence_factor = 0.17
+			army_org_factor = 0.15
+			breakthrough_factor = 0.25
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 阿列什 将领特质（先锋·寒冷）
+	endfield_deepfin_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.15
+			army_speed_factor = 0.07
+			recon_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_deepfin_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.2
+			army_speed_factor = 0.1
+			recon_factor = 0.2
+			max_planning_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_deepfin_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.25
+			army_speed_factor = 0.12
+			recon_factor = 0.25
+			max_planning_factor = 0.25
+			army_org_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_deepfin_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.09
+			army_org_factor = 0.09
+			no_supply_grace = 72
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_deepfin_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.12
+			army_org_factor = 0.12
+			no_supply_grace = 96
+			land_reinforce_rate = 0.04
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_deepfin_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.15
+			army_org_factor = 0.15
+			no_supply_grace = 120
+			land_reinforce_rate = 0.05
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_deepfin_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.12
+			max_dig_in = 5
+			attrition = -0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_deepfin_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.14
+			max_dig_in = 6
+			dig_in_speed_factor = 0.28
+			attrition = -0.21
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_deepfin_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.17
+			max_dig_in = 7
+			dig_in_speed_factor = 0.35
+			attrition = -0.28
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 大潘 将领特质（突击·物理）
+	endfield_dapan_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			breakthrough_factor = 0.15
+			army_attack_factor = 0.09
+			army_morale_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_dapan_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			breakthrough_factor = 0.2
+			army_attack_factor = 0.12
+			army_morale_factor = 0.16
+			army_speed_factor = 0.1
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_dapan_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			breakthrough_factor = 0.25
+			army_attack_factor = 0.15
+			army_morale_factor = 0.2
+			army_speed_factor = 0.12
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_dapan_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_speed_factor = 0.07
+			org_loss_when_moving = -0.15
+			recon_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_dapan_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_speed_factor = 0.1
+			org_loss_when_moving = -0.2
+			recon_factor = 0.2
+			army_org_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_dapan_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_speed_factor = 0.12
+			org_loss_when_moving = -0.25
+			recon_factor = 0.25
+			army_org_factor = 0.15
+			breakthrough_factor = 0.25
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_dapan_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.09
+			army_defence_factor = 0.12
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_dapan_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.12
+			army_defence_factor = 0.14
+			army_org_factor = 0.12
+			breakthrough_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_dapan_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.15
+			army_defence_factor = 0.17
+			army_org_factor = 0.15
+			breakthrough_factor = 0.25
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 昼雪 将领特质（重装·寒冷）
+	endfield_aurora_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.12
+			army_org_factor = 0.09
+			max_dig_in = 5
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_aurora_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.14
+			army_org_factor = 0.12
+			max_dig_in = 6
+			dig_in_speed_factor = 0.28
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_aurora_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.17
+			army_org_factor = 0.15
+			max_dig_in = 7
+			dig_in_speed_factor = 0.35
+			attrition = -0.28
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_aurora_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.12
+			org_loss_at_low_org_factor = -0.09
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_aurora_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.16
+			org_loss_at_low_org_factor = -0.12
+			army_org_factor = 0.12
+			out_of_supply_factor = -0.18
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_aurora_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.2
+			org_loss_at_low_org_factor = -0.15
+			army_org_factor = 0.15
+			out_of_supply_factor = -0.2
+			army_defence_factor = 0.17
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_aurora_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.12
+			max_dig_in = 5
+			attrition = -0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_aurora_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.14
+			max_dig_in = 6
+			dig_in_speed_factor = 0.28
+			attrition = -0.21
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_aurora_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.17
+			max_dig_in = 7
+			dig_in_speed_factor = 0.35
+			attrition = -0.28
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 艾维文娜 将领特质（突击·电磁）
+	endfield_avywen_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			breakthrough_factor = 0.15
+			army_attack_factor = 0.09
+			army_morale_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_avywen_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			breakthrough_factor = 0.2
+			army_attack_factor = 0.12
+			army_morale_factor = 0.16
+			army_speed_factor = 0.1
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_avywen_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			breakthrough_factor = 0.25
+			army_attack_factor = 0.15
+			army_morale_factor = 0.2
+			army_speed_factor = 0.12
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_avywen_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_speed_factor = 0.07
+			org_loss_when_moving = -0.15
+			recon_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_avywen_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_speed_factor = 0.1
+			org_loss_when_moving = -0.2
+			recon_factor = 0.2
+			army_org_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_avywen_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_speed_factor = 0.12
+			org_loss_when_moving = -0.25
+			recon_factor = 0.25
+			army_org_factor = 0.15
+			breakthrough_factor = 0.25
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_avywen_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.06
+			planning_speed = 0.15
+			air_cas_efficiency = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_avywen_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			planning_speed = 0.2
+			air_cas_efficiency = 0.16
+			max_planning_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_avywen_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			planning_speed = 0.25
+			air_cas_efficiency = 0.2
+			max_planning_factor = 0.25
+			air_mission_efficiency = 0.35
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 赛希 将领特质（辅助·寒冷）
+	endfield_seraph_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.06
+			supply_consumption_factor = -0.09
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_seraph_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			supply_consumption_factor = -0.12
+			army_org_factor = 0.12
+			land_reinforce_rate = 0.04
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_seraph_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.1
+			supply_consumption_factor = -0.15
+			army_org_factor = 0.15
+			land_reinforce_rate = 0.05
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_seraph_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.12
+			recon_factor = 0.15
+			intel_from_combat_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_seraph_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.16
+			recon_factor = 0.2
+			intel_from_combat_factor = 0.2
+			planning_speed = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_seraph_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.2
+			recon_factor = 0.25
+			intel_from_combat_factor = 0.25
+			planning_speed = 0.25
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_seraph_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.12
+			max_dig_in = 5
+			attrition = -0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_seraph_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.14
+			max_dig_in = 6
+			dig_in_speed_factor = 0.28
+			attrition = -0.21
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_seraph_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.17
+			max_dig_in = 7
+			dig_in_speed_factor = 0.35
+			attrition = -0.28
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 弧光 将领特质（先锋·电磁）
+	endfield_ikut_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.15
+			army_speed_factor = 0.07
+			recon_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_ikut_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.2
+			army_speed_factor = 0.1
+			recon_factor = 0.2
+			max_planning_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_ikut_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.25
+			army_speed_factor = 0.12
+			recon_factor = 0.25
+			max_planning_factor = 0.25
+			army_org_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_ikut_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.09
+			army_org_factor = 0.09
+			no_supply_grace = 72
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_ikut_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.12
+			army_org_factor = 0.12
+			no_supply_grace = 96
+			land_reinforce_rate = 0.04
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_ikut_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.15
+			army_org_factor = 0.15
+			no_supply_grace = 120
+			land_reinforce_rate = 0.05
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_ikut_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.06
+			planning_speed = 0.15
+			air_cas_efficiency = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_ikut_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			planning_speed = 0.2
+			air_cas_efficiency = 0.16
+			max_planning_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_ikut_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			planning_speed = 0.25
+			air_cas_efficiency = 0.2
+			max_planning_factor = 0.25
+			air_mission_efficiency = 0.35
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 狼卫 将领特质（术师·灼热）
+	endfield_wolfgd_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.06
+			planning_speed = 0.15
+			air_cas_efficiency = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_wolfgd_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			planning_speed = 0.2
+			air_cas_efficiency = 0.16
+			max_planning_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_wolfgd_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.1
+			planning_speed = 0.25
+			air_cas_efficiency = 0.2
+			max_planning_factor = 0.25
+			air_mission_efficiency = 0.35
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_wolfgd_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.15
+			army_org_factor = 0.09
+			recon_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_wolfgd_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.2
+			army_org_factor = 0.12
+			recon_factor = 0.2
+			army_morale_factor = 0.16
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_wolfgd_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.25
+			army_org_factor = 0.15
+			recon_factor = 0.25
+			army_morale_factor = 0.2
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_wolfgd_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.09
+			army_morale_factor = 0.12
+			planning_speed = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_wolfgd_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.12
+			army_morale_factor = 0.16
+			planning_speed = 0.2
+			breakthrough_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_wolfgd_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.15
+			army_morale_factor = 0.2
+			planning_speed = 0.25
+			breakthrough_factor = 0.25
+			army_speed_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 陈千语 将领特质（近卫·物理）
+	endfield_chen_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_infantry_attack_factor = 0.15
+			breakthrough_factor = 0.15
+			army_morale_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_chen_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_infantry_attack_factor = 0.2
+			breakthrough_factor = 0.2
+			army_morale_factor = 0.16
+			army_defence_factor = 0.14
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_chen_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_infantry_attack_factor = 0.25
+			breakthrough_factor = 0.25
+			army_morale_factor = 0.2
+			army_defence_factor = 0.17
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_chen_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.12
+			max_dig_in = 5
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_chen_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.14
+			max_dig_in = 6
+			army_org_factor = 0.12
+			dig_in_speed_factor = 0.28
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_chen_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.17
+			max_dig_in = 7
+			army_org_factor = 0.15
+			dig_in_speed_factor = 0.35
+			org_loss_when_moving = -0.25
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_chen_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.09
+			army_defence_factor = 0.12
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_chen_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.12
+			army_defence_factor = 0.14
+			army_org_factor = 0.12
+			breakthrough_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_chen_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.15
+			army_defence_factor = 0.17
+			army_org_factor = 0.15
+			breakthrough_factor = 0.25
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 安塔尔 将领特质（辅助·电磁）
+	endfield_antal_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.06
+			supply_consumption_factor = -0.09
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_antal_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			supply_consumption_factor = -0.12
+			army_org_factor = 0.12
+			land_reinforce_rate = 0.04
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_antal_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.1
+			supply_consumption_factor = -0.15
+			army_org_factor = 0.15
+			land_reinforce_rate = 0.05
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_antal_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.12
+			recon_factor = 0.15
+			intel_from_combat_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_antal_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.16
+			recon_factor = 0.2
+			intel_from_combat_factor = 0.2
+			planning_speed = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_antal_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.2
+			recon_factor = 0.25
+			intel_from_combat_factor = 0.25
+			planning_speed = 0.25
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_antal_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.06
+			planning_speed = 0.15
+			air_cas_efficiency = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_antal_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			planning_speed = 0.2
+			air_cas_efficiency = 0.16
+			max_planning_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_antal_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			planning_speed = 0.25
+			air_cas_efficiency = 0.2
+			max_planning_factor = 0.25
+			air_mission_efficiency = 0.35
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 萤石 将领特质（术师·自然）
+	endfield_bounda_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.06
+			planning_speed = 0.15
+			air_cas_efficiency = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_bounda_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.09
+			planning_speed = 0.2
+			air_cas_efficiency = 0.16
+			max_planning_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_bounda_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			coordination_bonus = 0.1
+			planning_speed = 0.25
+			air_cas_efficiency = 0.2
+			max_planning_factor = 0.25
+			air_mission_efficiency = 0.35
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_bounda_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.15
+			army_org_factor = 0.09
+			recon_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_bounda_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.2
+			army_org_factor = 0.12
+			recon_factor = 0.2
+			army_morale_factor = 0.16
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_bounda_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.25
+			army_org_factor = 0.15
+			recon_factor = 0.25
+			army_morale_factor = 0.2
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_bounda_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.09
+			army_org_factor = 0.09
+			land_reinforce_rate = 0.03
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_bounda_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.12
+			army_org_factor = 0.12
+			land_reinforce_rate = 0.05
+			attrition = -0.21
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_bounda_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.15
+			army_org_factor = 0.15
+			land_reinforce_rate = 0.08
+			attrition = -0.28
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 埃特拉 将领特质（近卫·寒冷）
+	endfield_whiten_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_infantry_attack_factor = 0.15
+			breakthrough_factor = 0.15
+			army_morale_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_whiten_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_infantry_attack_factor = 0.2
+			breakthrough_factor = 0.2
+			army_morale_factor = 0.16
+			army_defence_factor = 0.14
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_whiten_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_infantry_attack_factor = 0.25
+			breakthrough_factor = 0.25
+			army_morale_factor = 0.2
+			army_defence_factor = 0.17
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_whiten_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.12
+			max_dig_in = 5
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_whiten_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.14
+			max_dig_in = 6
+			army_org_factor = 0.12
+			dig_in_speed_factor = 0.28
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_whiten_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.17
+			max_dig_in = 7
+			army_org_factor = 0.15
+			dig_in_speed_factor = 0.35
+			org_loss_when_moving = -0.25
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_whiten_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.12
+			max_dig_in = 5
+			attrition = -0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_whiten_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.14
+			max_dig_in = 6
+			dig_in_speed_factor = 0.28
+			attrition = -0.21
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_whiten_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.17
+			max_dig_in = 7
+			dig_in_speed_factor = 0.35
+			attrition = -0.28
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 卡契尔 将领特质（重装·物理）
+	endfield_meurs_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.12
+			army_org_factor = 0.09
+			max_dig_in = 5
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_meurs_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.14
+			army_org_factor = 0.12
+			max_dig_in = 6
+			dig_in_speed_factor = 0.28
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_meurs_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_defence_factor = 0.17
+			army_org_factor = 0.15
+			max_dig_in = 7
+			dig_in_speed_factor = 0.35
+			attrition = -0.28
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_meurs_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.12
+			org_loss_at_low_org_factor = -0.09
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_meurs_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.16
+			org_loss_at_low_org_factor = -0.12
+			army_org_factor = 0.12
+			out_of_supply_factor = -0.18
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_meurs_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_morale_factor = 0.2
+			org_loss_at_low_org_factor = -0.15
+			army_org_factor = 0.15
+			out_of_supply_factor = -0.2
+			army_defence_factor = 0.17
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_meurs_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.09
+			army_defence_factor = 0.12
+			army_org_factor = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_meurs_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.12
+			army_defence_factor = 0.14
+			army_org_factor = 0.12
+			breakthrough_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_meurs_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.15
+			army_defence_factor = 0.17
+			army_org_factor = 0.15
+			breakthrough_factor = 0.25
+			coordination_bonus = 0.09
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+	# 秋栗 将领特质（先锋·灼热）
+	endfield_karin_general_1_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.15
+			army_speed_factor = 0.07
+			recon_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_karin_general_1_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.2
+			army_speed_factor = 0.1
+			recon_factor = 0.2
+			max_planning_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_karin_general_1_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			planning_speed = 0.25
+			army_speed_factor = 0.12
+			recon_factor = 0.25
+			max_planning_factor = 0.25
+			army_org_factor = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_karin_general_2_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.09
+			army_org_factor = 0.09
+			no_supply_grace = 72
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_karin_general_2_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.12
+			army_org_factor = 0.12
+			no_supply_grace = 96
+			land_reinforce_rate = 0.04
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_karin_general_2_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			supply_consumption_factor = -0.15
+			army_org_factor = 0.15
+			no_supply_grace = 120
+			land_reinforce_rate = 0.05
+			army_morale_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_karin_general_3_t1 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.09
+			army_morale_factor = 0.12
+			planning_speed = 0.15
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_karin_general_3_t3 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.12
+			army_morale_factor = 0.16
+			planning_speed = 0.2
+			breakthrough_factor = 0.2
+		}
+		ai_will_do = { factor = 1 }
+	}
+	endfield_karin_general_3_t5 = {
+		type = land
+		trait_type = basic_trait
+		modifier = {
+			army_attack_factor = 0.15
+			army_morale_factor = 0.2
+			planning_speed = 0.25
+			breakthrough_factor = 0.25
+			army_speed_factor = 0.12
+		}
+		ai_will_do = { factor = 1 }
+	}
+
+}

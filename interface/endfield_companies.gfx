@@ -1,0 +1,11 @@
+spriteTypes = {
+	spriteType = { name = "GFX_idea_endfield_company_endfield" textureFile = "gfx/ideas/endfield_companies/endfield_company_endfield.dds" }
+	spriteType = { name = "GFX_idea_endfield_company_uwst" textureFile = "gfx/ideas/endfield_companies/endfield_company_uwst.dds" }
+	spriteType = { name = "GFX_idea_endfield_company_tgcc" textureFile = "gfx/ideas/endfield_companies/endfield_company_tgcc.dds" }
+	spriteType = { name = "GFX_idea_endfield_company_has" textureFile = "gfx/ideas/endfield_companies/endfield_company_has.dds" }
+	spriteType = { name = "GFX_idea_endfield_company_iron_oath" textureFile = "gfx/ideas/endfield_companies/endfield_company_iron_oath.dds" }
+	spriteType = { name = "GFX_idea_endfield_company_rhodes" textureFile = "gfx/ideas/endfield_companies/endfield_company_rhodes.dds" }
+	spriteType = { name = "GFX_idea_endfield_company_seshqa" textureFile = "gfx/ideas/endfield_companies/endfield_company_seshqa.dds" }
+	spriteType = { name = "GFX_idea_endfield_company_silent_order" textureFile = "gfx/ideas/endfield_companies/endfield_company_silent_order.dds" }
+	spriteType = { name = "GFX_idea_endfield_company_hannabt" textureFile = "gfx/ideas/endfield_companies/endfield_company_hannabt.dds" }
+}

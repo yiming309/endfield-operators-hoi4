@@ -1,0 +1,268 @@
+# ============================================================
+# 佩丽卡：0 PP 招募将领；50 PP 解锁政府顾问资格；任用政府顾问 100 PP
+# 将领/元帅特质三档：endfield_perlica_general_tier = 1 / 2 / 3
+# 只添加 political_advisor；不添加其他顾问槽或元帅角色。
+# 元帅晋升走原版机制；本文件只补回丢失的将领/元帅特质。
+# ============================================================
+
+# 决议 1（0 PP）：招募佩丽卡为将领
+ENDFIELD_perlica_recruit_general = {
+	meta_effect = {
+		text = {
+			generate_character = {
+				token_base = ENDFIELD_perlica
+				name = ENDFIELD_perlica
+				portraits = {
+					army = {
+						large = GFX_endfield_perlica_leader
+						small = GFX_endfield_perlica_small
+					}
+					civilian = {
+						large = GFX_endfield_perlica_leader
+						small = GFX_endfield_perlica_small
+					}
+				}
+				corps_commander = {
+					traits = {
+						endfield_perlica_general_oversight_t1
+						endfield_perlica_general_crisis_t1
+						endfield_perlica_general_orbital_t1
+					}
+					skill = 2
+					attack_skill = 1
+					defense_skill = 1
+					planning_skill = 3
+					logistics_skill = 3
+				}
+			}
+		}
+	}
+	random_character = {
+		limit = { has_trait = endfield_perlica_general_oversight_t1 }
+		set_character_flag = endfield_perlica
+		set_variable = { endfield_perlica_general_tier = 1 }
+	}
+	set_country_flag = endfield_perlica_recruited
+}
+
+# 决议 2（50 PP）：只解锁“政府顾问”资格
+ENDFIELD_perlica_unlock_advisor = {
+	random_character = {
+		limit = { has_character_flag = endfield_perlica }
+		add_advisor_role = {
+			advisor = {
+				slot = political_advisor
+				cost = 100
+				idea_token = ENDFIELD_perlica_advisor
+				traits = { endfield_perlica_advisor_supervisor_t1 }
+			}
+		}
+	}
+	set_country_flag = endfield_perlica_advisor_unlocked
+}
+
+# 内战 / 被分走后的召回：把角色从任意国家转回决议国。
+ENDFIELD_perlica_recall_character = {
+	every_country = {
+		every_character = {
+			limit = { has_character_flag = endfield_perlica }
+			set_nationality = ROOT
+		}
+	}
+}
+
+# 将领 / 元帅特质保险（character scope）
+# 1) 把 endfield_perlica_general_tier 记成达到过的最高档（不降档）
+# 2) 按该档位确保 3 个将领特质各只有对应档位
+# 3) 原版晋升创建元帅角色时如果清掉特质，由 on_army_leader_promoted 立即补回
+ENDFIELD_perlica_ensure_general_traits = {
+	if = {
+		limit = { has_character_flag = endfield_perlica }
+		# 只在技能更高时提升档位；原版晋升导致 skill 临时下降也不会掉档
+		if = {
+			limit = { skill > 4 }
+			set_variable = { endfield_perlica_general_tier = 3 }
+		}
+		else_if = {
+			limit = { skill > 2 }
+			if = {
+				limit = { check_variable = { endfield_perlica_general_tier < 2 } }
+				set_variable = { endfield_perlica_general_tier = 2 }
+			}
+		}
+		else_if = {
+			limit = { check_variable = { endfield_perlica_general_tier < 1 } }
+			set_variable = { endfield_perlica_general_tier = 1 }
+		}
+		if = {
+			limit = { check_variable = { endfield_perlica_general_tier > 2 } }
+			if = { limit = { NOT = { has_trait = endfield_perlica_general_oversight_t5 } } add_trait = { trait = endfield_perlica_general_oversight_t5 } }
+			if = { limit = { has_trait = endfield_perlica_general_oversight_t1 } remove_trait = { trait = endfield_perlica_general_oversight_t1 } }
+			if = { limit = { has_trait = endfield_perlica_general_oversight_t3 } remove_trait = { trait = endfield_perlica_general_oversight_t3 } }
+		}
+		else_if = {
+			limit = { check_variable = { endfield_perlica_general_tier > 1 } }
+			if = { limit = { NOT = { has_trait = endfield_perlica_general_oversight_t3 } NOT = { has_trait = endfield_perlica_general_oversight_t5 } } add_trait = { trait = endfield_perlica_general_oversight_t3 } }
+			if = { limit = { has_trait = endfield_perlica_general_oversight_t1 } remove_trait = { trait = endfield_perlica_general_oversight_t1 } }
+		}
+		else = {
+			if = { limit = { NOT = { has_trait = endfield_perlica_general_oversight_t1 } NOT = { has_trait = endfield_perlica_general_oversight_t3 } NOT = { has_trait = endfield_perlica_general_oversight_t5 } } add_trait = { trait = endfield_perlica_general_oversight_t1 } }
+		}
+		if = {
+			limit = { check_variable = { endfield_perlica_general_tier > 2 } }
+			if = { limit = { NOT = { has_trait = endfield_perlica_general_crisis_t5 } } add_trait = { trait = endfield_perlica_general_crisis_t5 } }
+			if = { limit = { has_trait = endfield_perlica_general_crisis_t1 } remove_trait = { trait = endfield_perlica_general_crisis_t1 } }
+			if = { limit = { has_trait = endfield_perlica_general_crisis_t3 } remove_trait = { trait = endfield_perlica_general_crisis_t3 } }
+		}
+		else_if = {
+			limit = { check_variable = { endfield_perlica_general_tier > 1 } }
+			if = { limit = { NOT = { has_trait = endfield_perlica_general_crisis_t3 } NOT = { has_trait = endfield_perlica_general_crisis_t5 } } add_trait = { trait = endfield_perlica_general_crisis_t3 } }
+			if = { limit = { has_trait = endfield_perlica_general_crisis_t1 } remove_trait = { trait = endfield_perlica_general_crisis_t1 } }
+		}
+		else = {
+			if = { limit = { NOT = { has_trait = endfield_perlica_general_crisis_t1 } NOT = { has_trait = endfield_perlica_general_crisis_t3 } NOT = { has_trait = endfield_perlica_general_crisis_t5 } } add_trait = { trait = endfield_perlica_general_crisis_t1 } }
+		}
+		if = {
+			limit = { check_variable = { endfield_perlica_general_tier > 2 } }
+			if = { limit = { NOT = { has_trait = endfield_perlica_general_orbital_t5 } } add_trait = { trait = endfield_perlica_general_orbital_t5 } }
+			if = { limit = { has_trait = endfield_perlica_general_orbital_t1 } remove_trait = { trait = endfield_perlica_general_orbital_t1 } }
+			if = { limit = { has_trait = endfield_perlica_general_orbital_t3 } remove_trait = { trait = endfield_perlica_general_orbital_t3 } }
+		}
+		else_if = {
+			limit = { check_variable = { endfield_perlica_general_tier > 1 } }
+			if = { limit = { NOT = { has_trait = endfield_perlica_general_orbital_t3 } NOT = { has_trait = endfield_perlica_general_orbital_t5 } } add_trait = { trait = endfield_perlica_general_orbital_t3 } }
+			if = { limit = { has_trait = endfield_perlica_general_orbital_t1 } remove_trait = { trait = endfield_perlica_general_orbital_t1 } }
+		}
+		else = {
+			if = { limit = { NOT = { has_trait = endfield_perlica_general_orbital_t1 } NOT = { has_trait = endfield_perlica_general_orbital_t3 } NOT = { has_trait = endfield_perlica_general_orbital_t5 } } add_trait = { trait = endfield_perlica_general_orbital_t1 } }
+		}
+	}
+}
+
+# 国家作用域：每日只处理拥有佩丽卡的国家。
+ENDFIELD_perlica_country_daily = {
+	if = {
+		limit = {
+			any_character = {
+				OR = {
+					has_trait = endfield_perlica_general_oversight_t1
+					has_trait = endfield_perlica_general_oversight_t3
+					has_trait = endfield_perlica_general_oversight_t5
+				}
+				NOT = { has_character_flag = endfield_perlica }
+			}
+		}
+		every_character = {
+			limit = {
+				OR = {
+					has_trait = endfield_perlica_general_oversight_t1
+					has_trait = endfield_perlica_general_oversight_t3
+					has_trait = endfield_perlica_general_oversight_t5
+				}
+			}
+			set_character_flag = endfield_perlica
+		}
+	}
+	if = {
+		limit = { any_character = { has_character_flag = endfield_perlica } }
+		every_character = {
+			limit = { has_character_flag = endfield_perlica }
+			ENDFIELD_perlica_advisor_daily = yes
+		}
+	}
+}
+
+# 政府顾问每日刷新（character scope）
+ENDFIELD_perlica_advisor_daily = {
+	ENDFIELD_perlica_ensure_general_traits = yes
+
+	if = {
+		limit = { is_hired_as_advisor = yes ROOT = { has_idea = ENDFIELD_perlica_advisor } }
+		set_character_flag = endfield_perlica_advisor_was_hired
+	}
+	else = {
+		clr_character_flag = endfield_perlica_advisor_was_hired
+	}
+	if = {
+		limit = { is_hired_as_advisor = yes }
+		if = {
+			limit = { skill > 4 }
+			gain_xp = 12
+		}
+		else_if = {
+			limit = { skill > 2 }
+			gain_xp = 9
+		}
+		else = {
+			gain_xp = 6
+		}
+	}
+
+	if = {
+		limit = { is_character_slot = political_advisor }
+		if = {
+			limit = { check_variable = { endfield_perlica_general_tier > 2 } }
+			if = {
+				limit = { NOT = { has_trait = endfield_perlica_advisor_supervisor_t5 } }
+				remove_advisor_role = { slot = political_advisor }
+					add_advisor_role = {
+						advisor = {
+							slot = political_advisor
+							cost = 100
+							idea_token = ENDFIELD_perlica_advisor
+							traits = { endfield_perlica_advisor_supervisor_t5 }
+						}
+					}
+				ENDFIELD_perlica_advisor_restore_idea = yes
+			}
+		}
+		else_if = {
+			limit = { check_variable = { endfield_perlica_general_tier > 1 } }
+			if = {
+				limit = {
+					NOT = { has_trait = endfield_perlica_advisor_supervisor_t3 }
+					NOT = { has_trait = endfield_perlica_advisor_supervisor_t5 }
+				}
+				remove_advisor_role = { slot = political_advisor }
+					add_advisor_role = {
+						advisor = {
+							slot = political_advisor
+							cost = 100
+							idea_token = ENDFIELD_perlica_advisor
+							traits = { endfield_perlica_advisor_supervisor_t3 }
+						}
+					}
+				ENDFIELD_perlica_advisor_restore_idea = yes
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_trait = endfield_perlica_advisor_supervisor_t1 }
+				NOT = { has_trait = endfield_perlica_advisor_supervisor_t3 }
+				NOT = { has_trait = endfield_perlica_advisor_supervisor_t5 }
+			}
+			remove_advisor_role = { slot = political_advisor }
+					add_advisor_role = {
+						advisor = {
+							slot = political_advisor
+							cost = 100
+							idea_token = ENDFIELD_perlica_advisor
+							traits = { endfield_perlica_advisor_supervisor_t1 }
+						}
+					}
+			ENDFIELD_perlica_advisor_restore_idea = yes
+		}
+	}
+}
+
+ENDFIELD_perlica_advisor_restore_idea = {
+	if = {
+		limit = { has_character_flag = endfield_perlica_advisor_was_hired }
+		ROOT = {
+			if = {
+				limit = { NOT = { has_idea = ENDFIELD_perlica_advisor } }
+				add_ideas = ENDFIELD_perlica_advisor
+			}
+		}
+	}
+}

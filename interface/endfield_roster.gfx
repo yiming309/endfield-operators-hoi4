@@ -1,0 +1,1263 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_trait_endfield_sweetpie_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_sweetpie_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_sweetpie_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_sweetpie_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_sweetpie_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_sweetpie_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_sweetpie_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_sweetpie_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_sweetpie_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_sweetpie_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_sweetpie_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_sweetpie_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_sweetpie_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_sweetpie_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_sweetpie_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_sweetpie_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_sweetpie_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_sweetpie_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_mimino_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_mimino_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_mimino_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_mimino_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_mimino_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_mimino_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_mimino_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_mimino_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_mimino_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_mimino_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_mimino_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_mimino_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_mimino_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_mimino_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_mimino_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_mimino_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_mimino_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_mimino_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_minghe_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_minghe_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_minghe_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_minghe_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_minghe_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_minghe_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_minghe_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_minghe_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_minghe_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_minghe_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_minghe_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_minghe_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_minghe_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_minghe_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_minghe_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_minghe_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_minghe_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_minghe_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_jsspsi_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_jsspsi_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_jsspsi_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_jsspsi_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_jsspsi_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_jsspsi_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_jsspsi_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_jsspsi_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_jsspsi_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_jsspsi_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_jsspsi_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_jsspsi_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_jsspsi_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_jsspsi_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_jsspsi_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_jsspsi_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_jsspsi_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_jsspsi_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_liino_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_liino_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_liino_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_liino_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_liino_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_liino_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_liino_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_liino_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_liino_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_liino_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_liino_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_liino_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_liino_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_liino_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_liino_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_liino_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_liino_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_liino_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_typhoea_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_typhoea_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_typhoea_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_typhoea_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_typhoea_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_typhoea_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_typhoea_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_typhoea_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_typhoea_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_typhoea_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_typhoea_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_typhoea_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_typhoea_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_typhoea_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_typhoea_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_typhoea_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_typhoea_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_typhoea_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_camille_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_camille_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_camille_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_camille_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_camille_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_camille_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_camille_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_camille_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_camille_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_camille_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_camille_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_camille_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_camille_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_camille_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_camille_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_camille_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_camille_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_camille_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lizhiyan_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_lizhiyan_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lizhiyan_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_lizhiyan_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lizhiyan_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_lizhiyan_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lizhiyan_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_lizhiyan_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lizhiyan_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_lizhiyan_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lizhiyan_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_lizhiyan_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lizhiyan_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_lizhiyan_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lizhiyan_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_lizhiyan_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lizhiyan_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_lizhiyan_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_mifu_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_mifu_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_mifu_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_mifu_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_mifu_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_mifu_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_mifu_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_mifu_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_mifu_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_mifu_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_mifu_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_mifu_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_mifu_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_mifu_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_mifu_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_mifu_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_mifu_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_mifu_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_zhuangfy_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_zhuangfy_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_zhuangfy_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_zhuangfy_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_zhuangfy_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_zhuangfy_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_zhuangfy_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_zhuangfy_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_zhuangfy_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_zhuangfy_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_zhuangfy_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_zhuangfy_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_zhuangfy_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_zhuangfy_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_zhuangfy_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_zhuangfy_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_zhuangfy_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_zhuangfy_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_wulfa_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_wulfa_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_wulfa_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_wulfa_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_wulfa_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_wulfa_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_wulfa_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_wulfa_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_wulfa_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_wulfa_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_wulfa_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_wulfa_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_wulfa_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_wulfa_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_wulfa_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_wulfa_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_wulfa_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_wulfa_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_tangtang_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_tangtang_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_tangtang_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_tangtang_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_tangtang_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_tangtang_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_tangtang_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_tangtang_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_tangtang_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_tangtang_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_tangtang_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_tangtang_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_tangtang_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_tangtang_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_tangtang_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_tangtang_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_tangtang_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_tangtang_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_pograni_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_pograni_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_pograni_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_pograni_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_pograni_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_pograni_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_pograni_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_pograni_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_pograni_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_pograni_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_pograni_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_pograni_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_pograni_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_pograni_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_pograni_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_pograni_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_pograni_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_pograni_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lastrite_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_lastrite_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lastrite_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_lastrite_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lastrite_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_lastrite_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lastrite_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_lastrite_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lastrite_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_lastrite_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lastrite_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_lastrite_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lastrite_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_lastrite_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lastrite_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_lastrite_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lastrite_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_lastrite_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_ardelia_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_ardelia_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_ardelia_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_ardelia_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_ardelia_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_ardelia_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_ardelia_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_ardelia_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_ardelia_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_ardelia_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_ardelia_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_ardelia_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_ardelia_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_ardelia_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_ardelia_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_ardelia_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_ardelia_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_ardelia_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_yvonne_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_yvonne_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_yvonne_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_yvonne_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_yvonne_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_yvonne_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_yvonne_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_yvonne_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_yvonne_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_yvonne_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_yvonne_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_yvonne_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_yvonne_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_yvonne_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_yvonne_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_yvonne_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_yvonne_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_yvonne_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_laevat_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_laevat_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_laevat_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_laevat_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_laevat_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_laevat_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_laevat_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_laevat_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_laevat_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_laevat_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_laevat_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_laevat_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_laevat_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_laevat_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_laevat_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_laevat_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_laevat_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_laevat_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lifeng_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_lifeng_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lifeng_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_lifeng_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lifeng_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_lifeng_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lifeng_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_lifeng_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lifeng_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_lifeng_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lifeng_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_lifeng_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lifeng_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_lifeng_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lifeng_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_lifeng_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_lifeng_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_lifeng_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_aglina_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_aglina_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_aglina_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_aglina_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_aglina_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_aglina_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_aglina_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_aglina_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_aglina_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_aglina_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_aglina_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_aglina_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_aglina_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_aglina_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_aglina_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_aglina_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_aglina_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_aglina_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_azrila_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_azrila_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_azrila_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_azrila_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_azrila_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_azrila_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_azrila_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_azrila_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_azrila_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_azrila_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_azrila_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_azrila_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_azrila_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_azrila_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_azrila_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_azrila_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_azrila_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_azrila_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_endmin_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_endmin_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_endmin_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_endmin_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_endmin_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_endmin_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_endmin_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_endmin_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_endmin_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_endmin_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_endmin_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_endmin_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_endmin_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_endmin_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_endmin_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_endmin_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_endmin_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_endmin_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_purrche_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_purrche_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_purrche_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_purrche_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_purrche_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_purrche_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_purrche_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_purrche_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_purrche_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_purrche_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_purrche_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_purrche_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_purrche_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_purrche_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_purrche_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_purrche_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_purrche_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_purrche_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_deepfin_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_deepfin_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_deepfin_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_deepfin_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_deepfin_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_deepfin_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_deepfin_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_deepfin_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_deepfin_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_deepfin_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_deepfin_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_deepfin_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_deepfin_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_deepfin_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_deepfin_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_deepfin_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_deepfin_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_deepfin_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_dapan_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_dapan_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_dapan_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_dapan_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_dapan_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_dapan_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_dapan_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_dapan_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_dapan_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_dapan_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_dapan_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_dapan_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_dapan_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_dapan_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_dapan_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_dapan_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_dapan_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_dapan_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_aurora_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_aurora_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_aurora_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_aurora_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_aurora_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_aurora_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_aurora_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_aurora_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_aurora_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_aurora_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_aurora_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_aurora_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_aurora_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_aurora_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_aurora_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_aurora_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_aurora_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_aurora_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_avywen_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_avywen_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_avywen_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_avywen_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_avywen_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_avywen_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_avywen_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_avywen_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_avywen_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_avywen_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_avywen_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_avywen_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_avywen_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_avywen_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_avywen_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_avywen_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_avywen_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_avywen_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_seraph_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_seraph_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_seraph_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_seraph_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_seraph_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_seraph_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_seraph_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_seraph_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_seraph_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_seraph_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_seraph_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_seraph_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_seraph_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_seraph_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_seraph_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_seraph_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_seraph_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_seraph_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_ikut_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_ikut_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_ikut_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_ikut_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_ikut_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_ikut_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_ikut_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_ikut_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_ikut_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_ikut_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_ikut_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_ikut_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_ikut_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_ikut_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_ikut_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_ikut_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_ikut_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_ikut_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_wolfgd_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_wolfgd_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_wolfgd_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_wolfgd_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_wolfgd_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_wolfgd_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_wolfgd_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_wolfgd_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_wolfgd_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_wolfgd_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_wolfgd_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_wolfgd_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_wolfgd_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_wolfgd_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_wolfgd_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_wolfgd_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_wolfgd_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_wolfgd_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_chen_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_chen_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_chen_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_chen_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_chen_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_chen_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_chen_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_chen_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_chen_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_chen_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_chen_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_chen_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_chen_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_chen_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_chen_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_chen_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_chen_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_chen_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_antal_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_antal_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_antal_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_antal_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_antal_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_antal_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_antal_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_antal_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_antal_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_antal_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_antal_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_antal_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_antal_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_antal_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_antal_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_antal_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_antal_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_antal_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_bounda_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_bounda_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_bounda_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_bounda_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_bounda_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_bounda_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_bounda_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_bounda_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_bounda_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_bounda_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_bounda_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_bounda_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_bounda_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_bounda_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_bounda_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_bounda_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_bounda_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_bounda_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_whiten_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_whiten_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_whiten_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_whiten_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_whiten_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_whiten_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_whiten_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_whiten_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_whiten_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_whiten_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_whiten_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_whiten_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_whiten_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_whiten_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_whiten_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_whiten_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_whiten_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_whiten_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_meurs_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_meurs_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_meurs_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_meurs_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_meurs_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_meurs_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_meurs_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_meurs_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_meurs_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_meurs_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_meurs_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_meurs_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_meurs_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_meurs_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_meurs_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_meurs_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_meurs_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_meurs_general_3_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_karin_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_karin_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_karin_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_karin_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_karin_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_karin_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_karin_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_karin_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_karin_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_karin_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_karin_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_karin_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_karin_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_karin_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_karin_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_karin_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_karin_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_karin_general_3_t5.dds"
+	}
+}

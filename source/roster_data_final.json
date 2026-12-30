@@ -1,0 +1,2553 @@
+[
+ {
+  "name": "小刻",
+  "id": "sweetpie",
+  "en_name": "Kay",
+  "slug": "kay",
+  "stars": 6,
+  "class": "先锋",
+  "element": "自然",
+  "weapon": "长柄武器",
+  "specialties": [
+   "万物皆可蜜饼",
+   "迷路旅行法"
+  ],
+  "general_dirs": [
+   "万物皆可蜜饼",
+   "迷路旅行法",
+   "先锋·自然"
+  ],
+  "role": "海军顾问",
+  "slot": "navy_chief",
+  "role_en": "Navy Chief",
+  "advisor_trait_name": "迷路旅行法",
+  "personal_key": "naval_coordination",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0040_sweetpie",
+  "talent_icon": "sweetpie_talent",
+  "combo_icon": "sweetpie_combo",
+  "ultimate_icon": "sweetpie_ultimate",
+  "skill_icon": "sweetpie_skill",
+  "is_admin": false,
+  "frame": 20,
+  "general_keys": [
+   "endfield_sweetpie_general_1",
+   "endfield_sweetpie_general_2",
+   "endfield_sweetpie_general_3"
+  ],
+  "advisor_key": "endfield_sweetpie_advisor",
+  "advisor_archetype": "荒野旅者",
+  "advisor_tiers": [
+   {
+    "convoy_raiding_efficiency_factor": 0.1,
+    "naval_speed_factor": 0.09,
+    "navy_fuel_consumption_factor": -0.15,
+    "naval_retreat_speed": 0.13,
+    "command_cap_increase": 40,
+    "experience_gain_navy": 0.2
+   },
+   {
+    "convoy_raiding_efficiency_factor": 0.15,
+    "naval_speed_factor": 0.12,
+    "navy_fuel_consumption_factor": -0.18,
+    "naval_retreat_speed": 0.15,
+    "spotting_chance": 0.2,
+    "command_cap_increase": 40,
+    "experience_gain_navy": 0.3
+   },
+   {
+    "convoy_raiding_efficiency_factor": 0.25,
+    "naval_speed_factor": 0.15,
+    "navy_fuel_consumption_factor": -0.2,
+    "naval_retreat_speed": 0.15,
+    "spotting_chance": 0.2,
+    "screening_without_screens": 0.3,
+    "command_cap_increase": 40,
+    "experience_gain_navy": 0.4
+   }
+  ]
+ },
+ {
+  "name": "米米诺",
+  "id": "mimino",
+  "en_name": "Mimino",
+  "slug": "mimino",
+  "stars": 5,
+  "class": "辅助",
+  "element": "物理",
+  "weapon": "手铳",
+  "specialties": [
+   "劳动者的战士",
+   "到明天的明天"
+  ],
+  "general_dirs": [
+   "劳动者的战士",
+   "到明天的明天",
+   "辅助·物理"
+  ],
+  "role": "政府顾问",
+  "slot": "political_advisor",
+  "role_en": "Government Advisor",
+  "advisor_trait_name": "劳动者的战士",
+  "personal_key": "conscription_factor",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0039_mimino",
+  "talent_icon": "mimino_talent",
+  "combo_icon": "mimino_combo",
+  "ultimate_icon": "mimino_ultimate",
+  "skill_icon": "mimino_skill",
+  "is_admin": false,
+  "frame": 21,
+  "general_keys": [
+   "endfield_mimino_general_1",
+   "endfield_mimino_general_2",
+   "endfield_mimino_general_3"
+  ],
+  "advisor_key": "endfield_mimino_advisor",
+  "advisor_archetype": "工人卫队",
+  "advisor_tiers": [
+   {
+    "production_speed_arms_factory_factor": 0.15,
+    "production_speed_dockyard_factor": 0.15,
+    "conversion_cost_civ_to_mil_factor": -0.15,
+    "production_factory_efficiency_gain_factor": 0.15,
+    "production_speed_fuel_silo_factor": 0.15
+   },
+   {
+    "production_speed_arms_factory_factor": 0.2,
+    "production_speed_dockyard_factor": 0.2,
+    "conversion_cost_civ_to_mil_factor": -0.2,
+    "production_factory_efficiency_gain_factor": 0.2,
+    "production_speed_fuel_silo_factor": 0.2
+   },
+   {
+    "production_speed_arms_factory_factor": 0.3,
+    "production_speed_dockyard_factor": 0.3,
+    "conversion_cost_civ_to_mil_factor": -0.3,
+    "production_factory_efficiency_gain_factor": 0.3,
+    "production_speed_fuel_silo_factor": 0.3
+   }
+  ]
+ },
+ {
+  "name": "明河",
+  "id": "minghe",
+  "en_name": "Argent Flow",
+  "slug": "argent-flow",
+  "stars": 6,
+  "class": "近卫",
+  "element": "电磁",
+  "weapon": "单手剑",
+  "specialties": [
+   "剑横秋",
+   "入尘寰"
+  ],
+  "general_dirs": [
+   "剑横秋",
+   "入尘寰",
+   "近卫·电磁"
+  ],
+  "role": "陆军顾问",
+  "slot": "army_chief",
+  "role_en": "Army Chief",
+  "advisor_trait_name": "剑横秋",
+  "personal_key": "army_morale_factor",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0037_minghe",
+  "talent_icon": "minghe_talent",
+  "combo_icon": "minghe_combo",
+  "ultimate_icon": "minghe_ultimate",
+  "skill_icon": "minghe_skill",
+  "is_admin": false,
+  "frame": 22,
+  "general_keys": [
+   "endfield_minghe_general_1",
+   "endfield_minghe_general_2",
+   "endfield_minghe_general_3"
+  ],
+  "advisor_key": "endfield_minghe_advisor",
+  "advisor_archetype": "靖天剑骑",
+  "advisor_tiers": [
+   {
+    "breakthrough_factor": 0.09,
+    "army_speed_factor": 0.07,
+    "planning_speed": 0.18,
+    "army_infantry_attack_factor": 0.15,
+    "army_infantry_defence_factor": 0.15,
+    "army_armor_attack_factor": 0.15,
+    "army_armor_defence_factor": 0.17,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.2
+   },
+   {
+    "breakthrough_factor": 0.1,
+    "army_speed_factor": 0.1,
+    "planning_speed": 0.18,
+    "max_planning_factor": 0.15,
+    "army_infantry_attack_factor": 0.2,
+    "army_infantry_defence_factor": 0.2,
+    "army_armor_attack_factor": 0.2,
+    "army_armor_defence_factor": 0.22,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.3
+   },
+   {
+    "breakthrough_factor": 0.13,
+    "army_speed_factor": 0.12,
+    "planning_speed": 0.2,
+    "max_planning_factor": 0.15,
+    "coordination_bonus": 0.09,
+    "army_infantry_attack_factor": 0.25,
+    "army_infantry_defence_factor": 0.25,
+    "army_armor_attack_factor": 0.25,
+    "army_armor_defence_factor": 0.28,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.4
+   }
+  ]
+ },
+ {
+  "name": "祀",
+  "id": "jsspsi",
+  "en_name": "Si",
+  "slug": "si",
+  "stars": 6,
+  "class": "辅助",
+  "element": "寒冷",
+  "weapon": "双手剑",
+  "specialties": [
+   "掌柜心得",
+   "随心所欲"
+  ],
+  "general_dirs": [
+   "掌柜心得",
+   "随心所欲",
+   "辅助·寒冷"
+  ],
+  "role": "政府顾问",
+  "slot": "political_advisor",
+  "role_en": "Government Advisor",
+  "advisor_trait_name": "掌柜心得",
+  "personal_key": "consumer_goods_factor",
+  "personal_values": [
+   -0.05,
+   -0.1,
+   -0.15
+  ],
+  "portrait_id": "chr_0036_jsspsi",
+  "talent_icon": "jsspsi_talent",
+  "combo_icon": "jsspsi_combo",
+  "ultimate_icon": "jsspsi_ultimate",
+  "skill_icon": "jsspsi_skill",
+  "is_admin": false,
+  "frame": 23,
+  "general_keys": [
+   "endfield_jsspsi_general_1",
+   "endfield_jsspsi_general_2",
+   "endfield_jsspsi_general_3"
+  ],
+  "advisor_key": "endfield_jsspsi_advisor",
+  "advisor_archetype": "岁兽代理",
+  "advisor_tiers": [
+   {
+    "research_speed_factor": 0.15,
+    "decryption_power": 30,
+    "local_resources_factor": 0.15,
+    "trade_opinion_factor": 0.15,
+    "political_power_factor": 0.15
+   },
+   {
+    "research_speed_factor": 0.2,
+    "decryption_power": 60,
+    "local_resources_factor": 0.2,
+    "trade_opinion_factor": 0.2,
+    "political_power_factor": 0.2
+   },
+   {
+    "research_speed_factor": 0.3,
+    "decryption_power": 90,
+    "local_resources_factor": 0.3,
+    "trade_opinion_factor": 0.3,
+    "political_power_factor": 0.3
+   }
+  ]
+ },
+ {
+  "name": "梨诺",
+  "id": "liino",
+  "en_name": "Liino",
+  "slug": "liino",
+  "stars": 6,
+  "class": "辅助",
+  "element": "电磁",
+  "weapon": "长柄武器",
+  "specialties": [
+   "即兴演出",
+   "偶像交涉术"
+  ],
+  "general_dirs": [
+   "即兴演出",
+   "偶像交涉术",
+   "辅助·电磁"
+  ],
+  "role": "政府顾问",
+  "slot": "political_advisor",
+  "role_en": "Government Advisor",
+  "advisor_trait_name": "即兴演出",
+  "personal_key": "war_support_factor",
+  "personal_values": [
+   0.05,
+   0.08,
+   0.1
+  ],
+  "portrait_id": "chr_0035_liino",
+  "talent_icon": "liino_talent",
+  "combo_icon": "liino_combo",
+  "ultimate_icon": "liino_ultimate",
+  "skill_icon": "liino_skill",
+  "is_admin": false,
+  "frame": 24,
+  "general_keys": [
+   "endfield_liino_general_1",
+   "endfield_liino_general_2",
+   "endfield_liino_general_3"
+  ],
+  "advisor_key": "endfield_liino_advisor",
+  "advisor_archetype": "晨星偶像",
+  "advisor_tiers": [
+   {
+    "stability_factor": 0.15,
+    "war_support_factor": 0.15,
+    "political_power_factor": 0.15,
+    "opinion_gain_monthly_factor": 0.15,
+    "trade_opinion_factor": 0.15
+   },
+   {
+    "stability_factor": 0.2,
+    "war_support_factor": 0.2,
+    "political_power_factor": 0.2,
+    "opinion_gain_monthly_factor": 0.2,
+    "trade_opinion_factor": 0.2
+   },
+   {
+    "stability_factor": 0.3,
+    "war_support_factor": 0.3,
+    "political_power_factor": 0.3,
+    "opinion_gain_monthly_factor": 0.3,
+    "trade_opinion_factor": 0.3
+   }
+  ]
+ },
+ {
+  "name": "提弗洛斯",
+  "id": "typhoea",
+  "en_name": "Typhoeus",
+  "slug": "typhoeus",
+  "stars": 6,
+  "class": "突击",
+  "element": "自然",
+  "weapon": "施术单元",
+  "specialties": [
+   "自然的指引",
+   "冰原的秩序"
+  ],
+  "general_dirs": [
+   "自然的指引",
+   "冰原的秩序",
+   "突击·自然"
+  ],
+  "role": "空军顾问",
+  "slot": "air_chief",
+  "role_en": "Air Chief",
+  "advisor_trait_name": "自然的指引",
+  "personal_key": "air_range_factor",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0034_typhoea",
+  "talent_icon": "typhoea_talent",
+  "combo_icon": "typhoea_combo",
+  "ultimate_icon": "typhoea_ultimate",
+  "skill_icon": "typhoea_skill",
+  "is_admin": false,
+  "frame": 25,
+  "general_keys": [
+   "endfield_typhoea_general_1",
+   "endfield_typhoea_general_2",
+   "endfield_typhoea_general_3"
+  ],
+  "advisor_key": "endfield_typhoea_advisor",
+  "advisor_archetype": "荒野猎手",
+  "advisor_tiers": [
+   {
+    "air_weather_penalty": -0.15,
+    "air_night_penalty": -0.15,
+    "air_accidents_factor": -0.15,
+    "air_agility_factor": 0.09,
+    "command_cap_increase": 40,
+    "experience_gain_air": 0.2
+   },
+   {
+    "air_weather_penalty": -0.2,
+    "air_night_penalty": -0.2,
+    "air_accidents_factor": -0.2,
+    "air_agility_factor": 0.12,
+    "air_mission_efficiency": 0.28,
+    "command_cap_increase": 40,
+    "experience_gain_air": 0.3
+   },
+   {
+    "air_weather_penalty": -0.25,
+    "air_night_penalty": -0.25,
+    "air_accidents_factor": -0.25,
+    "air_agility_factor": 0.13,
+    "air_mission_efficiency": 0.35,
+    "air_intercept_efficiency": 0.18,
+    "command_cap_increase": 40,
+    "experience_gain_air": 0.4
+   }
+  ]
+ },
+ {
+  "name": "卡缪",
+  "id": "camille",
+  "en_name": "Camille",
+  "slug": "camille",
+  "stars": 6,
+  "class": "先锋",
+  "element": "灼热",
+  "weapon": "长柄武器",
+  "specialties": [
+   "看护人的洞察",
+   "识血寻踪"
+  ],
+  "general_dirs": [
+   "看护人的洞察",
+   "识血寻踪",
+   "先锋·灼热"
+  ],
+  "role": "总司令",
+  "slot": "high_command",
+  "role_en": "High Command",
+  "advisor_trait_name": "看护人的洞察",
+  "personal_key": "army_defence_factor",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0033_camille",
+  "talent_icon": "camille_talent",
+  "combo_icon": "camille_combo",
+  "ultimate_icon": "camille_ultimate",
+  "skill_icon": "camille_skill",
+  "is_admin": false,
+  "frame": 26,
+  "general_keys": [
+   "endfield_camille_general_1",
+   "endfield_camille_general_2",
+   "endfield_camille_general_3"
+  ],
+  "advisor_key": "endfield_camille_advisor",
+  "advisor_archetype": "塞什卡守望者",
+  "advisor_tiers": [
+   {
+    "recon_factor": 0.15,
+    "intel_from_combat_factor": 0.15,
+    "army_attack_factor": 0.07,
+    "army_defence_factor": 0.1,
+    "army_morale_factor": 0.12,
+    "command_cap_increase": 40
+   },
+   {
+    "recon_factor": 0.18,
+    "intel_from_combat_factor": 0.2,
+    "army_attack_factor": 0.09,
+    "army_defence_factor": 0.1,
+    "army_morale_factor": 0.12,
+    "org_loss_when_moving": -0.12,
+    "command_cap_increase": 40
+   },
+   {
+    "recon_factor": 0.23,
+    "intel_from_combat_factor": 0.25,
+    "army_attack_factor": 0.1,
+    "army_defence_factor": 0.13,
+    "army_morale_factor": 0.12,
+    "org_loss_when_moving": -0.15,
+    "coordination_bonus": 0.09,
+    "command_cap_increase": 40
+   }
+  ]
+ },
+ {
+  "name": "诀",
+  "id": "lizhiyan",
+  "en_name": "Arcane",
+  "slug": "arcane",
+  "stars": 6,
+  "class": "术师",
+  "element": "自然",
+  "weapon": "施术单元",
+  "specialties": [
+   "应龙战阵",
+   "锐利如锋"
+  ],
+  "general_dirs": [
+   "应龙战阵",
+   "锐利如锋",
+   "术师·自然"
+  ],
+  "role": "海军顾问",
+  "slot": "navy_chief",
+  "role_en": "Navy Chief",
+  "advisor_trait_name": "应龙战阵",
+  "personal_key": "naval_hit_chance",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0032_lizhiyan",
+  "talent_icon": "lizhiyan_talent",
+  "combo_icon": "lizhiyan_combo",
+  "ultimate_icon": "lizhiyan_ultimate",
+  "skill_icon": "lizhiyan_skill",
+  "is_admin": false,
+  "frame": 27,
+  "general_keys": [
+   "endfield_lizhiyan_general_1",
+   "endfield_lizhiyan_general_2",
+   "endfield_lizhiyan_general_3"
+  ],
+  "advisor_key": "endfield_lizhiyan_advisor",
+  "advisor_archetype": "鹰龙队长",
+  "advisor_tiers": [
+   {
+    "navy_capital_ship_attack_factor": 0.11,
+    "navy_screen_attack_factor": 0.1,
+    "naval_hit_chance": 0.1,
+    "ships_at_battle_start": 0.15,
+    "navy_org_factor": 0.05,
+    "command_cap_increase": 40,
+    "experience_gain_navy": 0.2
+   },
+   {
+    "navy_capital_ship_attack_factor": 0.16,
+    "navy_screen_attack_factor": 0.13,
+    "naval_hit_chance": 0.13,
+    "ships_at_battle_start": 0.15,
+    "navy_org_factor": 0.09,
+    "critical_receive_chance": -0.08,
+    "command_cap_increase": 40,
+    "experience_gain_navy": 0.3
+   },
+   {
+    "navy_capital_ship_attack_factor": 0.2,
+    "navy_screen_attack_factor": 0.18,
+    "naval_hit_chance": 0.13,
+    "ships_at_battle_start": 0.15,
+    "navy_org_factor": 0.1,
+    "critical_receive_chance": -0.1,
+    "navy_screen_defence_factor": 0.2,
+    "command_cap_increase": 40,
+    "experience_gain_navy": 0.4
+   }
+  ]
+ },
+ {
+  "name": "弭弗",
+  "id": "mifu",
+  "en_name": "Mi Fu",
+  "slug": "mifu",
+  "stars": 6,
+  "class": "近卫",
+  "element": "物理",
+  "weapon": "双手剑",
+  "specialties": [
+   "锻其筋骨",
+   "武陵煞星"
+  ],
+  "general_dirs": [
+   "锻其筋骨",
+   "武陵煞星",
+   "近卫·物理"
+  ],
+  "role": "陆军顾问",
+  "slot": "army_chief",
+  "role_en": "Army Chief",
+  "advisor_trait_name": "武陵煞星",
+  "personal_key": "army_attack_factor",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0031_mifu",
+  "talent_icon": "mifu_talent",
+  "combo_icon": "mifu_combo",
+  "ultimate_icon": "mifu_ultimate",
+  "skill_icon": "mifu_skill",
+  "is_admin": false,
+  "frame": 28,
+  "general_keys": [
+   "endfield_mifu_general_1",
+   "endfield_mifu_general_2",
+   "endfield_mifu_general_3"
+  ],
+  "advisor_key": "endfield_mifu_advisor",
+  "advisor_archetype": "武陵巡卫",
+  "advisor_tiers": [
+   {
+    "max_dig_in": 4,
+    "dig_in_speed_factor": 0.16,
+    "recon_factor": 0.15,
+    "army_infantry_attack_factor": 0.15,
+    "army_infantry_defence_factor": 0.15,
+    "mechanized_attack_factor": 0.12,
+    "mechanized_defence_factor": 0.15,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.2
+   },
+   {
+    "max_dig_in": 5,
+    "dig_in_speed_factor": 0.22,
+    "recon_factor": 0.18,
+    "resistance_target_on_our_occupied_states": 0.16,
+    "out_of_supply_factor": -0.15,
+    "army_infantry_attack_factor": 0.2,
+    "army_infantry_defence_factor": 0.2,
+    "mechanized_attack_factor": 0.16,
+    "mechanized_defence_factor": 0.2,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.3
+   },
+   {
+    "max_dig_in": 6,
+    "dig_in_speed_factor": 0.25,
+    "recon_factor": 0.23,
+    "resistance_target_on_our_occupied_states": 0.16,
+    "out_of_supply_factor": -0.15,
+    "army_org_factor": 0.15,
+    "army_infantry_attack_factor": 0.25,
+    "army_infantry_defence_factor": 0.25,
+    "mechanized_attack_factor": 0.2,
+    "mechanized_defence_factor": 0.25,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.4
+   }
+  ]
+ },
+ {
+  "name": "庄方宜",
+  "id": "zhuangfy",
+  "en_name": "Zhuang Fangyi",
+  "slug": "zhuang-fangyi",
+  "stars": 6,
+  "class": "突击",
+  "element": "电磁",
+  "weapon": "施术单元",
+  "specialties": [
+   "才智过人",
+   "设身处地"
+  ],
+  "general_dirs": [
+   "才智过人",
+   "设身处地",
+   "突击·电磁"
+  ],
+  "role": "总司令",
+  "slot": "high_command",
+  "role_en": "High Command",
+  "advisor_trait_name": "设身处地",
+  "personal_key": "army_morale_factor",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0030_zhuangfy",
+  "talent_icon": "zhuangfy_talent",
+  "combo_icon": "zhuangfy_combo",
+  "ultimate_icon": "zhuangfy_ultimate",
+  "skill_icon": "zhuangfy_skill",
+  "is_admin": false,
+  "frame": 29,
+  "general_keys": [
+   "endfield_zhuangfy_general_1",
+   "endfield_zhuangfy_general_2",
+   "endfield_zhuangfy_general_3"
+  ],
+  "advisor_key": "endfield_zhuangfy_advisor",
+  "advisor_archetype": "武陵总督",
+  "advisor_tiers": [
+   {
+    "special_forces_attack_factor": 0.12,
+    "special_forces_defence_factor": 0.15,
+    "special_forces_cap": 0.02,
+    "planning_speed": 0.18,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.1
+   },
+   {
+    "special_forces_attack_factor": 0.15,
+    "special_forces_defence_factor": 0.2,
+    "special_forces_cap": 0.02,
+    "planning_speed": 0.18,
+    "max_planning_factor": 0.15,
+    "coordination_bonus": 0.09,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.12
+   },
+   {
+    "special_forces_attack_factor": 0.18,
+    "special_forces_defence_factor": 0.25,
+    "special_forces_cap": 0.03,
+    "planning_speed": 0.2,
+    "max_planning_factor": 0.15,
+    "coordination_bonus": 0.09,
+    "special_forces_training_time_factor": -0.2,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.14
+   }
+  ]
+ },
+ {
+  "name": "洛茜",
+  "id": "wulfa",
+  "en_name": "Rossi",
+  "slug": "rossi",
+  "stars": 6,
+  "class": "近卫",
+  "element": "物理",
+  "weapon": "单手剑",
+  "specialties": [
+   "氏族谈判",
+   "纷争协调"
+  ],
+  "general_dirs": [
+   "氏族谈判",
+   "纷争协调",
+   "近卫·物理"
+  ],
+  "role": "政府顾问",
+  "slot": "political_advisor",
+  "role_en": "Government Advisor",
+  "advisor_trait_name": "纷争协调",
+  "personal_key": "stability_factor",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0028_wulfa",
+  "talent_icon": "wulfa_talent",
+  "combo_icon": "wulfa_combo",
+  "ultimate_icon": "wulfa_ultimate",
+  "skill_icon": "wulfa_skill",
+  "is_admin": false,
+  "frame": 30,
+  "general_keys": [
+   "endfield_wulfa_general_1",
+   "endfield_wulfa_general_2",
+   "endfield_wulfa_general_3"
+  ],
+  "advisor_key": "endfield_wulfa_advisor",
+  "advisor_archetype": "狼群领袖",
+  "advisor_tiers": [
+   {
+    "stability_factor": 0.15,
+    "war_support_factor": 0.15,
+    "send_volunteer_size": 4,
+    "army_morale_factor": 0.15,
+    "political_power_factor": 0.15
+   },
+   {
+    "stability_factor": 0.2,
+    "war_support_factor": 0.2,
+    "send_volunteer_size": 8,
+    "army_morale_factor": 0.2,
+    "political_power_factor": 0.2
+   },
+   {
+    "stability_factor": 0.3,
+    "war_support_factor": 0.3,
+    "send_volunteer_size": 12,
+    "army_morale_factor": 0.3,
+    "political_power_factor": 0.3
+   }
+  ]
+ },
+ {
+  "name": "汤汤",
+  "id": "tangtang",
+  "en_name": "Tangtang",
+  "slug": "tangtang",
+  "stars": 6,
+  "class": "术师",
+  "element": "寒冷",
+  "weapon": "手铳",
+  "specialties": [
+   "快速装填",
+   "身手敏捷"
+  ],
+  "general_dirs": [
+   "快速装填",
+   "身手敏捷",
+   "术师·寒冷"
+  ],
+  "role": "空军顾问",
+  "slot": "air_chief",
+  "role_en": "Air Chief",
+  "advisor_trait_name": "快速装填",
+  "personal_key": "air_cas_efficiency",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0027_tangtang",
+  "talent_icon": "tangtang_talent",
+  "combo_icon": "tangtang_combo",
+  "ultimate_icon": "tangtang_ultimate",
+  "skill_icon": "tangtang_skill",
+  "is_admin": false,
+  "frame": 31,
+  "general_keys": [
+   "endfield_tangtang_general_1",
+   "endfield_tangtang_general_2",
+   "endfield_tangtang_general_3"
+  ],
+  "advisor_key": "endfield_tangtang_advisor",
+  "advisor_archetype": "青波大当家",
+  "advisor_tiers": [
+   {
+    "air_cas_efficiency": 0.12,
+    "air_attack_factor": 0.1,
+    "naval_strike_attack_factor": 0.09,
+    "air_mission_efficiency": 0.21,
+    "command_cap_increase": 40,
+    "experience_gain_air": 0.2
+   },
+   {
+    "air_cas_efficiency": 0.16,
+    "air_attack_factor": 0.13,
+    "naval_strike_attack_factor": 0.12,
+    "air_mission_efficiency": 0.28,
+    "air_range_factor": 0.15,
+    "command_cap_increase": 40,
+    "experience_gain_air": 0.3
+   },
+   {
+    "air_cas_efficiency": 0.2,
+    "air_attack_factor": 0.17,
+    "naval_strike_attack_factor": 0.15,
+    "air_mission_efficiency": 0.35,
+    "air_range_factor": 0.2,
+    "air_agility_factor": 0.13,
+    "command_cap_increase": 40,
+    "experience_gain_air": 0.4
+   }
+  ]
+ },
+ {
+  "name": "骏卫",
+  "id": "pograni",
+  "en_name": "Pogranichnik",
+  "slug": "pogranichnik",
+  "stars": 6,
+  "class": "先锋",
+  "element": "物理",
+  "weapon": "单手剑",
+  "specialties": [
+   "军事理论",
+   "授业"
+  ],
+  "general_dirs": [
+   "军事理论",
+   "授业",
+   "先锋·物理"
+  ],
+  "role": "总司令",
+  "slot": "high_command",
+  "role_en": "High Command",
+  "advisor_trait_name": "军事理论",
+  "personal_key": "experience_gain_army",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0029_pograni",
+  "talent_icon": "pograni_talent",
+  "combo_icon": "pograni_combo",
+  "ultimate_icon": "pograni_ultimate",
+  "skill_icon": "pograni_skill",
+  "is_admin": false,
+  "frame": 32,
+  "general_keys": [
+   "endfield_pograni_general_1",
+   "endfield_pograni_general_2",
+   "endfield_pograni_general_3"
+  ],
+  "advisor_key": "endfield_pograni_advisor",
+  "advisor_archetype": "盾卫顾问",
+  "advisor_tiers": [
+   {
+    "army_attack_factor": 0.07,
+    "army_defence_factor": 0.1,
+    "planning_speed": 0.18,
+    "army_org_factor": 0.09,
+    "army_morale_factor": 0.12,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.1
+   },
+   {
+    "army_attack_factor": 0.09,
+    "army_defence_factor": 0.1,
+    "planning_speed": 0.18,
+    "army_org_factor": 0.12,
+    "army_morale_factor": 0.12,
+    "supply_consumption_factor": -0.15,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.12
+   },
+   {
+    "army_attack_factor": 0.1,
+    "army_defence_factor": 0.13,
+    "planning_speed": 0.2,
+    "army_org_factor": 0.15,
+    "army_morale_factor": 0.12,
+    "supply_consumption_factor": -0.15,
+    "breakthrough_factor": 0.13,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.14
+   }
+  ]
+ },
+ {
+  "name": "别礼",
+  "id": "lastrite",
+  "en_name": "Last Rite",
+  "slug": "last-rite",
+  "stars": 6,
+  "class": "突击",
+  "element": "寒冷",
+  "weapon": "双手剑",
+  "specialties": [
+   "破坏",
+   "体能"
+  ],
+  "general_dirs": [
+   "破坏",
+   "体能",
+   "突击·寒冷"
+  ],
+  "role": "陆军顾问",
+  "slot": "army_chief",
+  "role_en": "Army Chief",
+  "advisor_trait_name": "破坏",
+  "personal_key": "army_attack_factor",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0026_lastrite",
+  "talent_icon": "lastrite_talent",
+  "combo_icon": "lastrite_combo",
+  "ultimate_icon": "lastrite_ultimate",
+  "skill_icon": "lastrite_skill",
+  "is_admin": false,
+  "frame": 33,
+  "general_keys": [
+   "endfield_lastrite_general_1",
+   "endfield_lastrite_general_2",
+   "endfield_lastrite_general_3"
+  ],
+  "advisor_key": "endfield_lastrite_advisor",
+  "advisor_archetype": "霜钢佣兵",
+  "advisor_tiers": [
+   {
+    "breakthrough_factor": 0.09,
+    "army_strength_factor": 0.14,
+    "army_org_factor": 0.09,
+    "org_loss_when_moving": -0.1,
+    "army_armor_attack_factor": 0.15,
+    "army_armor_defence_factor": 0.17,
+    "motorized_attack_factor": 0.12,
+    "motorized_defence_factor": 0.15,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.2
+   },
+   {
+    "breakthrough_factor": 0.1,
+    "army_strength_factor": 0.16,
+    "army_org_factor": 0.12,
+    "org_loss_when_moving": -0.12,
+    "army_armor_attack_factor": 0.2,
+    "army_armor_defence_factor": 0.22,
+    "motorized_attack_factor": 0.16,
+    "motorized_defence_factor": 0.2,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.3
+   },
+   {
+    "breakthrough_factor": 0.13,
+    "army_strength_factor": 0.16,
+    "army_org_factor": 0.15,
+    "org_loss_when_moving": -0.15,
+    "cas_damage_reduction": 0.15,
+    "army_armor_attack_factor": 0.25,
+    "army_armor_defence_factor": 0.28,
+    "motorized_attack_factor": 0.2,
+    "motorized_defence_factor": 0.25,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.4
+   }
+  ]
+ },
+ {
+  "name": "艾尔黛拉",
+  "id": "ardelia",
+  "en_name": "Ardelia",
+  "slug": "ardelia",
+  "stars": 6,
+  "class": "辅助",
+  "element": "自然",
+  "weapon": "施术单元",
+  "specialties": [
+   "地质勘探",
+   "攀登"
+  ],
+  "general_dirs": [
+   "地质勘探",
+   "攀登",
+   "辅助·自然"
+  ],
+  "role": "理论家",
+  "slot": "theorist",
+  "role_en": "Theorist",
+  "advisor_trait_name": "地质勘探",
+  "personal_key": "production_speed_buildings_factor",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0025_ardelia",
+  "talent_icon": "ardelia_talent",
+  "combo_icon": "ardelia_combo",
+  "ultimate_icon": "ardelia_ultimate",
+  "skill_icon": "ardelia_skill",
+  "is_admin": false,
+  "frame": 34,
+  "general_keys": [
+   "endfield_ardelia_general_1",
+   "endfield_ardelia_general_2",
+   "endfield_ardelia_general_3"
+  ],
+  "advisor_key": "endfield_ardelia_advisor",
+  "advisor_archetype": "地质学者",
+  "advisor_tiers": [
+   {
+    "consumer_goods_factor": -0.09,
+    "production_speed_infrastructure_factor": 0.15,
+    "production_speed_supply_node_factor": 0.2,
+    "production_speed_rail_way_factor": 0.22
+   },
+   {
+    "consumer_goods_factor": -0.11,
+    "production_speed_infrastructure_factor": 0.2,
+    "production_speed_supply_node_factor": 0.26,
+    "production_speed_rail_way_factor": 0.3,
+    "production_speed_air_base_factor": 0.26,
+    "production_speed_naval_base_factor": 0.26
+   },
+   {
+    "consumer_goods_factor": -0.15,
+    "production_speed_infrastructure_factor": 0.25,
+    "production_speed_supply_node_factor": 0.33,
+    "production_speed_rail_way_factor": 0.38,
+    "production_speed_air_base_factor": 0.33,
+    "production_speed_naval_base_factor": 0.33,
+    "local_resources_factor": 0.15
+   }
+  ]
+ },
+ {
+  "name": "伊冯",
+  "id": "yvonne",
+  "en_name": "Yvonne",
+  "slug": "yvonne",
+  "stars": 6,
+  "class": "突击",
+  "element": "寒冷",
+  "weapon": "手铳",
+  "specialties": [
+   "设计灵感",
+   "效率"
+  ],
+  "general_dirs": [
+   "设计灵感",
+   "效率",
+   "突击·寒冷"
+  ],
+  "role": "理论家",
+  "slot": "theorist",
+  "role_en": "Theorist",
+  "advisor_trait_name": "设计灵感",
+  "personal_key": "production_factory_max_efficiency_factor",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0017_yvonne",
+  "talent_icon": "yvonne_talent",
+  "combo_icon": "yvonne_combo",
+  "ultimate_icon": "yvonne_ultimate",
+  "skill_icon": "yvonne_skill",
+  "is_admin": false,
+  "frame": 35,
+  "general_keys": [
+   "endfield_yvonne_general_1",
+   "endfield_yvonne_general_2",
+   "endfield_yvonne_general_3"
+  ],
+  "advisor_key": "endfield_yvonne_advisor",
+  "advisor_archetype": "醚蚀研究员",
+  "advisor_tiers": [
+   {
+    "research_speed_factor": 0.09,
+    "decryption_power": 30,
+    "land_reinforce_rate": 0.02,
+    "army_attack_factor": 0.07
+   },
+   {
+    "research_speed_factor": 0.1,
+    "decryption_power": 40,
+    "land_reinforce_rate": 0.03,
+    "army_attack_factor": 0.09,
+    "army_defence_factor": 0.1
+   },
+   {
+    "research_speed_factor": 0.13,
+    "decryption_power": 50,
+    "land_reinforce_rate": 0.05,
+    "army_attack_factor": 0.1,
+    "army_defence_factor": 0.13,
+    "max_planning_factor": 0.14
+   }
+  ]
+ },
+ {
+  "name": "莱万汀",
+  "id": "laevat",
+  "en_name": "Laevatain",
+  "slug": "laevatain",
+  "stars": 6,
+  "class": "突击",
+  "element": "灼热",
+  "weapon": "单手剑",
+  "specialties": [
+   "炽焰之刃",
+   "直觉"
+  ],
+  "general_dirs": [
+   "炽焰之刃",
+   "直觉",
+   "突击·灼热"
+  ],
+  "role": "陆军顾问",
+  "slot": "army_chief",
+  "role_en": "Army Chief",
+  "advisor_trait_name": "炽焰之刃",
+  "personal_key": "planning_speed",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0016_laevat",
+  "talent_icon": "laevat_talent",
+  "combo_icon": "laevat_combo",
+  "ultimate_icon": "laevat_ultimate",
+  "skill_icon": "laevat_skill",
+  "is_admin": false,
+  "frame": 36,
+  "general_keys": [
+   "endfield_laevat_general_1",
+   "endfield_laevat_general_2",
+   "endfield_laevat_general_3"
+  ],
+  "advisor_key": "endfield_laevat_advisor",
+  "advisor_archetype": "独行炎刃",
+  "advisor_tiers": [
+   {
+    "army_morale_factor": 0.12,
+    "army_speed_factor": 0.07,
+    "max_planning_factor": 0.15,
+    "army_artillery_attack_factor": 0.15,
+    "army_artillery_defence_factor": 0.18,
+    "army_infantry_attack_factor": 0.15,
+    "army_infantry_defence_factor": 0.15,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.2
+   },
+   {
+    "army_morale_factor": 0.12,
+    "army_speed_factor": 0.1,
+    "max_planning_factor": 0.15,
+    "planning_speed": 0.17,
+    "army_artillery_attack_factor": 0.2,
+    "army_artillery_defence_factor": 0.2,
+    "army_infantry_attack_factor": 0.2,
+    "army_infantry_defence_factor": 0.2,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.3
+   },
+   {
+    "army_morale_factor": 0.12,
+    "army_speed_factor": 0.12,
+    "max_planning_factor": 0.15,
+    "planning_speed": 0.2,
+    "breakthrough_factor": 0.13,
+    "army_artillery_attack_factor": 0.25,
+    "army_artillery_defence_factor": 0.25,
+    "army_infantry_attack_factor": 0.25,
+    "army_infantry_defence_factor": 0.25,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.4
+   }
+  ]
+ },
+ {
+  "name": "黎风",
+  "id": "lifeng",
+  "en_name": "Lifeng",
+  "slug": "lifeng",
+  "stars": 6,
+  "class": "近卫",
+  "element": "物理",
+  "weapon": "长柄武器",
+  "specialties": [
+   "息壤动力",
+   "种植"
+  ],
+  "general_dirs": [
+   "息壤动力",
+   "种植",
+   "近卫·物理"
+  ],
+  "role": "陆军顾问",
+  "slot": "army_chief",
+  "role_en": "Army Chief",
+  "advisor_trait_name": "息壤动力",
+  "personal_key": "army_defence_factor",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0015_lifeng",
+  "talent_icon": "lifeng_talent",
+  "combo_icon": "lifeng_combo",
+  "ultimate_icon": "lifeng_ultimate",
+  "skill_icon": "lifeng_skill",
+  "is_admin": false,
+  "frame": 37,
+  "general_keys": [
+   "endfield_lifeng_general_1",
+   "endfield_lifeng_general_2",
+   "endfield_lifeng_general_3"
+  ],
+  "advisor_key": "endfield_lifeng_advisor",
+  "advisor_archetype": "长枪学徒",
+  "advisor_tiers": [
+   {
+    "army_morale_factor": 0.12,
+    "land_reinforce_rate": 0.03,
+    "no_supply_grace": 72,
+    "planning_speed": 0.18,
+    "motorized_attack_factor": 0.12,
+    "motorized_defence_factor": 0.15,
+    "mechanized_attack_factor": 0.12,
+    "mechanized_defence_factor": 0.15,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.2
+   },
+   {
+    "army_morale_factor": 0.12,
+    "land_reinforce_rate": 0.05,
+    "no_supply_grace": 96,
+    "planning_speed": 0.18,
+    "army_org_factor": 0.12,
+    "motorized_attack_factor": 0.16,
+    "motorized_defence_factor": 0.2,
+    "mechanized_attack_factor": 0.16,
+    "mechanized_defence_factor": 0.2,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.3
+   },
+   {
+    "army_morale_factor": 0.12,
+    "land_reinforce_rate": 0.08,
+    "no_supply_grace": 120,
+    "planning_speed": 0.2,
+    "army_org_factor": 0.15,
+    "motorized_attack_factor": 0.2,
+    "motorized_defence_factor": 0.25,
+    "mechanized_attack_factor": 0.2,
+    "mechanized_defence_factor": 0.25,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.4
+   }
+  ]
+ },
+ {
+  "name": "洁尔佩塔",
+  "id": "aglina",
+  "en_name": "Gilberta",
+  "slug": "gilberta",
+  "stars": 6,
+  "class": "辅助",
+  "element": "自然",
+  "weapon": "施术单元",
+  "specialties": [
+   "信使旅行",
+   "重力眩晕"
+  ],
+  "general_dirs": [
+   "信使旅行",
+   "重力眩晕",
+   "辅助·自然"
+  ],
+  "role": "空军顾问",
+  "slot": "air_chief",
+  "role_en": "Air Chief",
+  "advisor_trait_name": "重力眩晕",
+  "personal_key": "air_mission_efficiency",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0013_aglina",
+  "talent_icon": "aglina_talent",
+  "combo_icon": "aglina_combo",
+  "ultimate_icon": "aglina_ultimate",
+  "skill_icon": "aglina_skill",
+  "is_admin": false,
+  "frame": 38,
+  "general_keys": [
+   "endfield_aglina_general_1",
+   "endfield_aglina_general_2",
+   "endfield_aglina_general_3"
+  ],
+  "advisor_key": "endfield_aglina_advisor",
+  "advisor_archetype": "重力信使",
+  "advisor_tiers": [
+   {
+    "air_defence_factor": 0.07,
+    "air_strategic_bomber_bombing_factor": 0.12,
+    "air_strategic_bomber_night_penalty": -0.15,
+    "strategic_bomb_visibility": -0.15,
+    "command_cap_increase": 40,
+    "experience_gain_air": 0.2
+   },
+   {
+    "air_defence_factor": 0.09,
+    "air_strategic_bomber_bombing_factor": 0.15,
+    "air_strategic_bomber_night_penalty": -0.2,
+    "strategic_bomb_visibility": -0.2,
+    "air_range_factor": 0.15,
+    "command_cap_increase": 40,
+    "experience_gain_air": 0.3
+   },
+   {
+    "air_defence_factor": 0.12,
+    "air_strategic_bomber_bombing_factor": 0.18,
+    "air_strategic_bomber_night_penalty": -0.25,
+    "strategic_bomb_visibility": -0.25,
+    "air_range_factor": 0.2,
+    "air_mission_efficiency": 0.35,
+    "command_cap_increase": 40,
+    "experience_gain_air": 0.4
+   }
+  ]
+ },
+ {
+  "name": "余烬",
+  "id": "azrila",
+  "en_name": "Ember",
+  "slug": "ember",
+  "stars": 6,
+  "class": "重装",
+  "element": "灼热",
+  "weapon": "双手剑",
+  "specialties": [
+   "武装防卫",
+   "体能"
+  ],
+  "general_dirs": [
+   "武装防卫",
+   "体能",
+   "重装·灼热"
+  ],
+  "role": "陆军顾问",
+  "slot": "army_chief",
+  "role_en": "Army Chief",
+  "advisor_trait_name": "武装防卫",
+  "personal_key": "army_defence_factor",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0009_azrila",
+  "talent_icon": "azrila_talent",
+  "combo_icon": "azrila_combo",
+  "ultimate_icon": "azrila_ultimate",
+  "skill_icon": "azrila_skill",
+  "is_admin": false,
+  "frame": 39,
+  "general_keys": [
+   "endfield_azrila_general_1",
+   "endfield_azrila_general_2",
+   "endfield_azrila_general_3"
+  ],
+  "advisor_key": "endfield_azrila_advisor",
+  "advisor_archetype": "钢誓盾卫",
+  "advisor_tiers": [
+   {
+    "army_org_factor": 0.09,
+    "attrition": -0.15,
+    "army_morale_factor": 0.12,
+    "mechanized_attack_factor": 0.12,
+    "mechanized_defence_factor": 0.15,
+    "army_armor_attack_factor": 0.15,
+    "army_armor_defence_factor": 0.17,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.2
+   },
+   {
+    "army_org_factor": 0.12,
+    "attrition": -0.21,
+    "army_morale_factor": 0.12,
+    "max_dig_in": 5,
+    "mechanized_attack_factor": 0.16,
+    "mechanized_defence_factor": 0.2,
+    "army_armor_attack_factor": 0.2,
+    "army_armor_defence_factor": 0.22,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.3
+   },
+   {
+    "army_org_factor": 0.15,
+    "attrition": -0.28,
+    "army_morale_factor": 0.12,
+    "max_dig_in": 6,
+    "breakthrough_factor": 0.13,
+    "mechanized_attack_factor": 0.2,
+    "mechanized_defence_factor": 0.25,
+    "army_armor_attack_factor": 0.25,
+    "army_armor_defence_factor": 0.28,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.4
+   }
+  ]
+ },
+ {
+  "name": "管理员",
+  "id": "endmin",
+  "en_name": "Endministrator",
+  "slug": "endministrator",
+  "stars": 6,
+  "class": "近卫",
+  "element": "物理",
+  "weapon": "单手剑",
+  "specialties": [
+   "",
+   ""
+  ],
+  "general_dirs": [
+   "终末地统辖",
+   "权限增幅",
+   "近卫·物理"
+  ],
+  "role": "总司令",
+  "slot": "high_command",
+  "role_en": "High Command",
+  "advisor_trait_name": "管理员权限",
+  "personal_key": "planning_speed",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0003_endminf",
+  "talent_icon": "endmin_talent",
+  "combo_icon": "endmin_combo",
+  "ultimate_icon": "endmin_ultimate",
+  "skill_icon": "endmin_skill",
+  "is_admin": true,
+  "frame": 40,
+  "general_keys": [
+   "endfield_endmin_general_1",
+   "endfield_endmin_general_2",
+   "endfield_endmin_general_3"
+  ],
+  "advisor_key": "endfield_endmin_advisor",
+  "advisor_archetype": "终末地管理员",
+  "advisor_tiers": [
+   {
+    "army_infantry_attack_factor": 0.11,
+    "army_infantry_defence_factor": 0.12,
+    "army_morale_factor": 0.12,
+    "army_org_factor": 0.09,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.1
+   },
+   {
+    "army_infantry_attack_factor": 0.11,
+    "army_infantry_defence_factor": 0.16,
+    "army_morale_factor": 0.12,
+    "army_org_factor": 0.12,
+    "dig_in_speed_factor": 0.22,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.12
+   },
+   {
+    "army_infantry_attack_factor": 0.12,
+    "army_infantry_defence_factor": 0.2,
+    "army_morale_factor": 0.12,
+    "army_org_factor": 0.15,
+    "dig_in_speed_factor": 0.25,
+    "breakthrough_factor": 0.13,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.14
+   }
+  ]
+ },
+ {
+  "name": "噗切娜",
+  "id": "purrche",
+  "en_name": "Purrchena",
+  "slug": "purrchena",
+  "stars": 5,
+  "class": "重装",
+  "element": "物理",
+  "weapon": "单手剑",
+  "specialties": [
+   "玩偶外壳",
+   "沉睡的尖子"
+  ],
+  "general_dirs": [
+   "玩偶外壳",
+   "沉睡的尖子",
+   "重装·物理"
+  ],
+  "role": "海军顾问",
+  "slot": "navy_chief",
+  "role_en": "Navy Chief",
+  "advisor_trait_name": "玩偶外壳",
+  "personal_key": "convoy_escort_efficiency",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0038_purrche",
+  "talent_icon": "purrche_talent",
+  "combo_icon": "purrche_combo",
+  "ultimate_icon": "purrche_ultimate",
+  "skill_icon": "purrche_skill",
+  "is_admin": false,
+  "frame": 41,
+  "general_keys": [
+   "endfield_purrche_general_1",
+   "endfield_purrche_general_2",
+   "endfield_purrche_general_3"
+  ],
+  "advisor_key": "endfield_purrche_advisor",
+  "advisor_archetype": "醚侧联络",
+  "advisor_tiers": [
+   {
+    "convoy_escort_efficiency": 0.1,
+    "navy_org_factor": 0.05,
+    "repair_speed_factor": 0.2,
+    "navy_fuel_consumption_factor": -0.15,
+    "screening_efficiency": 0.15,
+    "command_cap_increase": 40,
+    "experience_gain_navy": 0.2
+   },
+   {
+    "convoy_escort_efficiency": 0.15,
+    "navy_org_factor": 0.09,
+    "repair_speed_factor": 0.3,
+    "navy_fuel_consumption_factor": -0.18,
+    "screening_efficiency": 0.2,
+    "naval_speed_factor": 0.12,
+    "command_cap_increase": 40,
+    "experience_gain_navy": 0.3
+   },
+   {
+    "convoy_escort_efficiency": 0.15,
+    "navy_org_factor": 0.1,
+    "repair_speed_factor": 0.3,
+    "navy_fuel_consumption_factor": -0.2,
+    "screening_efficiency": 0.2,
+    "naval_speed_factor": 0.15,
+    "convoy_retreat_speed": 0.2,
+    "command_cap_increase": 40,
+    "experience_gain_navy": 0.4
+   }
+  ]
+ },
+ {
+  "name": "阿列什",
+  "id": "deepfin",
+  "en_name": "Alesh",
+  "slug": "alesh",
+  "stars": 5,
+  "class": "先锋",
+  "element": "寒冷",
+  "weapon": "单手剑",
+  "specialties": [
+   "水域生存",
+   "行动谋划"
+  ],
+  "general_dirs": [
+   "水域生存",
+   "行动谋划",
+   "先锋·寒冷"
+  ],
+  "role": "海军顾问",
+  "slot": "navy_chief",
+  "role_en": "Navy Chief",
+  "advisor_trait_name": "水域生存",
+  "personal_key": "naval_invasion_capacity",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0024_deepfin",
+  "talent_icon": "deepfin_talent",
+  "combo_icon": "deepfin_combo",
+  "ultimate_icon": "deepfin_ultimate",
+  "skill_icon": "deepfin_skill",
+  "is_admin": false,
+  "frame": 42,
+  "general_keys": [
+   "endfield_deepfin_general_1",
+   "endfield_deepfin_general_2",
+   "endfield_deepfin_general_3"
+  ],
+  "advisor_key": "endfield_deepfin_advisor",
+  "advisor_archetype": "边境钓者",
+  "advisor_tiers": [
+   {
+    "naval_speed_factor": 0.09,
+    "navy_max_range_factor": 0.15,
+    "navy_fuel_consumption_factor": -0.15,
+    "spotting_chance": 0.14,
+    "command_cap_increase": 40,
+    "experience_gain_navy": 0.2
+   },
+   {
+    "naval_speed_factor": 0.12,
+    "navy_max_range_factor": 0.19,
+    "navy_fuel_consumption_factor": -0.18,
+    "spotting_chance": 0.2,
+    "convoy_raiding_efficiency_factor": 0.15,
+    "command_cap_increase": 40,
+    "experience_gain_navy": 0.3
+   },
+   {
+    "naval_speed_factor": 0.15,
+    "navy_max_range_factor": 0.22,
+    "navy_fuel_consumption_factor": -0.2,
+    "spotting_chance": 0.2,
+    "convoy_raiding_efficiency_factor": 0.25,
+    "naval_retreat_speed": 0.15,
+    "command_cap_increase": 40,
+    "experience_gain_navy": 0.4
+   }
+  ]
+ },
+ {
+  "name": "大潘",
+  "id": "dapan",
+  "en_name": "Da Pan",
+  "slug": "da-pan",
+  "stars": 5,
+  "class": "突击",
+  "element": "物理",
+  "weapon": "双手剑",
+  "specialties": [
+   "火候",
+   "机械工程"
+  ],
+  "general_dirs": [
+   "火候",
+   "机械工程",
+   "突击·物理"
+  ],
+  "role": "理论家",
+  "slot": "theorist",
+  "role_en": "Theorist",
+  "advisor_trait_name": "机械工程",
+  "personal_key": "industrial_capacity_factory",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0018_dapan",
+  "talent_icon": "dapan_talent",
+  "combo_icon": "dapan_combo",
+  "ultimate_icon": "dapan_ultimate",
+  "skill_icon": "dapan_skill",
+  "is_admin": false,
+  "frame": 43,
+  "general_keys": [
+   "endfield_dapan_general_1",
+   "endfield_dapan_general_2",
+   "endfield_dapan_general_3"
+  ],
+  "advisor_key": "endfield_dapan_advisor",
+  "advisor_archetype": "旅行厨师",
+  "advisor_tiers": [
+   {
+    "consumer_goods_factor": -0.09,
+    "supply_consumption_factor": -0.12,
+    "attrition": -0.15,
+    "production_speed_supply_node_factor": 0.2
+   },
+   {
+    "consumer_goods_factor": -0.11,
+    "supply_consumption_factor": -0.15,
+    "attrition": -0.21,
+    "production_speed_supply_node_factor": 0.26,
+    "production_speed_infrastructure_factor": 0.2
+   },
+   {
+    "consumer_goods_factor": -0.15,
+    "supply_consumption_factor": -0.15,
+    "attrition": -0.28,
+    "production_speed_supply_node_factor": 0.33,
+    "production_speed_infrastructure_factor": 0.25,
+    "land_reinforce_rate": 0.04
+   }
+  ]
+ },
+ {
+  "name": "昼雪",
+  "id": "aurora",
+  "en_name": "Snowshine",
+  "slug": "snowshine",
+  "stars": 5,
+  "class": "重装",
+  "element": "寒冷",
+  "weapon": "双手剑",
+  "specialties": [
+   "求生技巧",
+   "急救"
+  ],
+  "general_dirs": [
+   "求生技巧",
+   "急救",
+   "重装·寒冷"
+  ],
+  "role": "海军顾问",
+  "slot": "navy_chief",
+  "role_en": "Navy Chief",
+  "advisor_trait_name": "极地救援",
+  "personal_key": "convoy_escort_efficiency",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0014_aurora",
+  "talent_icon": "aurora_talent",
+  "combo_icon": "aurora_combo",
+  "ultimate_icon": "aurora_ultimate",
+  "skill_icon": "aurora_skill",
+  "is_admin": false,
+  "frame": 44,
+  "general_keys": [
+   "endfield_aurora_general_1",
+   "endfield_aurora_general_2",
+   "endfield_aurora_general_3"
+  ],
+  "advisor_key": "endfield_aurora_advisor",
+  "advisor_archetype": "极地搜救",
+  "advisor_tiers": [
+   {
+    "convoy_escort_efficiency": 0.1,
+    "navy_submarine_detection_factor": 0.15,
+    "repair_speed_factor": 0.2,
+    "convoy_retreat_speed": 0.06,
+    "command_cap_increase": 40,
+    "experience_gain_navy": 0.2
+   },
+   {
+    "convoy_escort_efficiency": 0.15,
+    "navy_submarine_detection_factor": 0.2,
+    "repair_speed_factor": 0.3,
+    "convoy_retreat_speed": 0.12,
+    "screening_efficiency": 0.2,
+    "command_cap_increase": 40,
+    "experience_gain_navy": 0.3
+   },
+   {
+    "convoy_escort_efficiency": 0.15,
+    "navy_submarine_detection_factor": 0.25,
+    "repair_speed_factor": 0.3,
+    "convoy_retreat_speed": 0.2,
+    "screening_efficiency": 0.2,
+    "naval_speed_factor": 0.15,
+    "command_cap_increase": 40,
+    "experience_gain_navy": 0.4
+   }
+  ]
+ },
+ {
+  "name": "艾维文娜",
+  "id": "avywen",
+  "en_name": "Avywenna",
+  "slug": "avywenna",
+  "stars": 5,
+  "class": "突击",
+  "element": "电磁",
+  "weapon": "长柄武器",
+  "specialties": [
+   "交流",
+   "武力"
+  ],
+  "general_dirs": [
+   "交流",
+   "武力",
+   "突击·电磁"
+  ],
+  "role": "空军顾问",
+  "slot": "air_chief",
+  "role_en": "Air Chief",
+  "advisor_trait_name": "电磁冲锋",
+  "personal_key": "air_agility_factor",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0012_avywen",
+  "talent_icon": "avywen_talent",
+  "combo_icon": "avywen_combo",
+  "ultimate_icon": "avywen_ultimate",
+  "skill_icon": "avywen_skill",
+  "is_admin": false,
+  "frame": 45,
+  "general_keys": [
+   "endfield_avywen_general_1",
+   "endfield_avywen_general_2",
+   "endfield_avywen_general_3"
+  ],
+  "advisor_key": "endfield_avywen_advisor",
+  "advisor_archetype": "武装信使",
+  "advisor_tiers": [
+   {
+    "air_agility_factor": 0.09,
+    "air_attack_factor": 0.1,
+    "air_range_factor": 0.13,
+    "air_accidents_factor": -0.15,
+    "command_cap_increase": 40,
+    "experience_gain_air": 0.2
+   },
+   {
+    "air_agility_factor": 0.12,
+    "air_attack_factor": 0.13,
+    "air_range_factor": 0.15,
+    "air_accidents_factor": -0.2,
+    "air_mission_efficiency": 0.28,
+    "command_cap_increase": 40,
+    "experience_gain_air": 0.3
+   },
+   {
+    "air_agility_factor": 0.13,
+    "air_attack_factor": 0.17,
+    "air_range_factor": 0.2,
+    "air_accidents_factor": -0.25,
+    "air_mission_efficiency": 0.35,
+    "air_intercept_efficiency": 0.18,
+    "command_cap_increase": 40,
+    "experience_gain_air": 0.4
+   }
+  ]
+ },
+ {
+  "name": "赛希",
+  "id": "seraph",
+  "en_name": "Xaihi",
+  "slug": "xaihi",
+  "stars": 5,
+  "class": "辅助",
+  "element": "寒冷",
+  "weapon": "施术单元",
+  "specialties": [
+   "语言学者",
+   "数据交流"
+  ],
+  "general_dirs": [
+   "语言学者",
+   "数据交流",
+   "辅助·寒冷"
+  ],
+  "role": "政府顾问",
+  "slot": "political_advisor",
+  "role_en": "Government Advisor",
+  "advisor_trait_name": "语言学者",
+  "personal_key": "research_speed_factor",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0011_seraph",
+  "talent_icon": "seraph_talent",
+  "combo_icon": "seraph_combo",
+  "ultimate_icon": "seraph_ultimate",
+  "skill_icon": "seraph_skill",
+  "is_admin": false,
+  "frame": 46,
+  "general_keys": [
+   "endfield_seraph_general_1",
+   "endfield_seraph_general_2",
+   "endfield_seraph_general_3"
+  ],
+  "advisor_key": "endfield_seraph_advisor",
+  "advisor_archetype": "信息工程",
+  "advisor_tiers": [
+   {
+    "research_speed_factor": 0.15,
+    "decryption_power": 30,
+    "production_speed_supply_node_factor": 0.15,
+    "coordination_bonus": 0.15,
+    "political_power_factor": 0.15
+   },
+   {
+    "research_speed_factor": 0.2,
+    "decryption_power": 60,
+    "production_speed_supply_node_factor": 0.2,
+    "coordination_bonus": 0.2,
+    "political_power_factor": 0.2
+   },
+   {
+    "research_speed_factor": 0.3,
+    "decryption_power": 90,
+    "production_speed_supply_node_factor": 0.3,
+    "coordination_bonus": 0.3,
+    "political_power_factor": 0.3
+   }
+  ]
+ },
+ {
+  "name": "弧光",
+  "id": "ikut",
+  "en_name": "Arclight",
+  "slug": "arclight",
+  "stars": 5,
+  "class": "先锋",
+  "element": "电磁",
+  "weapon": "单手剑",
+  "specialties": [
+   "精简制造",
+   "“师者”"
+  ],
+  "general_dirs": [
+   "精简制造",
+   "“师者”",
+   "先锋·电磁"
+  ],
+  "role": "理论家",
+  "slot": "theorist",
+  "role_en": "Theorist",
+  "advisor_trait_name": "师者",
+  "personal_key": "experience_gain_army",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0007_ikut",
+  "talent_icon": "ikut_talent",
+  "combo_icon": "ikut_combo",
+  "ultimate_icon": "ikut_ultimate",
+  "skill_icon": "ikut_skill",
+  "is_admin": false,
+  "frame": 47,
+  "general_keys": [
+   "endfield_ikut_general_1",
+   "endfield_ikut_general_2",
+   "endfield_ikut_general_3"
+  ],
+  "advisor_key": "endfield_ikut_advisor",
+  "advisor_archetype": "荒野向导",
+  "advisor_tiers": [
+   {
+    "experience_gain_army_unit_factor": 0.05,
+    "experience_gain_navy_unit_factor": 0.05,
+    "experience_gain_air_factor": 0.05,
+    "experience_loss_factor": -0.03,
+    "experience_gain_army": 0.06,
+    "experience_gain_air": 0.06,
+    "experience_gain_navy": 0.06
+   },
+   {
+    "experience_gain_army_unit_factor": 0.08,
+    "experience_gain_navy_unit_factor": 0.08,
+    "experience_gain_air_factor": 0.08,
+    "experience_loss_factor": -0.05,
+    "army_morale_factor": 0.1,
+    "army_org_factor": 0.12,
+    "experience_gain_army": 0.08,
+    "experience_gain_air": 0.08,
+    "experience_gain_navy": 0.08
+   },
+   {
+    "experience_gain_army_unit_factor": 0.1,
+    "experience_gain_navy_unit_factor": 0.1,
+    "experience_gain_air_factor": 0.1,
+    "experience_loss_factor": -0.08,
+    "army_morale_factor": 0.1,
+    "army_org_factor": 0.15,
+    "land_reinforce_rate": 0.04,
+    "experience_gain_army": 0.1,
+    "experience_gain_air": 0.1,
+    "experience_gain_navy": 0.1
+   }
+  ]
+ },
+ {
+  "name": "狼卫",
+  "id": "wolfgd",
+  "en_name": "Wulfgard",
+  "slug": "wulfgard",
+  "stars": 5,
+  "class": "术师",
+  "element": "灼热",
+  "weapon": "手铳",
+  "specialties": [
+   "单兵作战",
+   "隐匿"
+  ],
+  "general_dirs": [
+   "单兵作战",
+   "隐匿",
+   "术师·灼热"
+  ],
+  "role": "空军顾问",
+  "slot": "air_chief",
+  "role_en": "Air Chief",
+  "advisor_trait_name": "隐匿",
+  "personal_key": "air_accidents_factor",
+  "personal_values": [
+   -0.05,
+   -0.1,
+   -0.15
+  ],
+  "portrait_id": "chr_0006_wolfgd",
+  "talent_icon": "wolfgd_talent",
+  "combo_icon": "wolfgd_combo",
+  "ultimate_icon": "wolfgd_ultimate",
+  "skill_icon": "wolfgd_skill",
+  "is_admin": false,
+  "frame": 48,
+  "general_keys": [
+   "endfield_wolfgd_general_1",
+   "endfield_wolfgd_general_2",
+   "endfield_wolfgd_general_3"
+  ],
+  "advisor_key": "endfield_wolfgd_advisor",
+  "advisor_archetype": "狼群佣兵",
+  "advisor_tiers": [
+   {
+    "air_wing_xp_loss_when_killed_factor": -0.3,
+    "air_accidents_factor": -0.15,
+    "air_ace_generation_chance_factor": 0.22,
+    "air_weather_penalty": -0.15,
+    "command_cap_increase": 40,
+    "experience_gain_air": 0.2
+   },
+   {
+    "air_wing_xp_loss_when_killed_factor": -0.3,
+    "air_accidents_factor": -0.2,
+    "air_ace_generation_chance_factor": 0.3,
+    "air_weather_penalty": -0.2,
+    "air_intercept_efficiency": 0.13,
+    "command_cap_increase": 40,
+    "experience_gain_air": 0.3
+   },
+   {
+    "air_wing_xp_loss_when_killed_factor": -0.3,
+    "air_accidents_factor": -0.25,
+    "air_ace_generation_chance_factor": 0.38,
+    "air_weather_penalty": -0.25,
+    "air_intercept_efficiency": 0.18,
+    "experience_gain_air_factor": 0.03,
+    "command_cap_increase": 40,
+    "experience_gain_air": 0.4
+   }
+  ]
+ },
+ {
+  "name": "陈千语",
+  "id": "chen",
+  "en_name": "Chen Qianyu",
+  "slug": "chen-qianyu",
+  "stars": 5,
+  "class": "近卫",
+  "element": "物理",
+  "weapon": "单手剑",
+  "specialties": [
+   "博采众长",
+   "领悟"
+  ],
+  "general_dirs": [
+   "博采众长",
+   "领悟",
+   "近卫·物理"
+  ],
+  "role": "总司令",
+  "slot": "high_command",
+  "role_en": "High Command",
+  "advisor_trait_name": "博采众长",
+  "personal_key": "army_attack_factor",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0005_chen",
+  "talent_icon": "chen_talent",
+  "combo_icon": "chen_combo",
+  "ultimate_icon": "chen_ultimate",
+  "skill_icon": "chen_skill",
+  "is_admin": false,
+  "frame": 49,
+  "general_keys": [
+   "endfield_chen_general_1",
+   "endfield_chen_general_2",
+   "endfield_chen_general_3"
+  ],
+  "advisor_key": "endfield_chen_advisor",
+  "advisor_archetype": "赤霄剑士",
+  "advisor_tiers": [
+   {
+    "army_attack_factor": 0.07,
+    "army_morale_factor": 0.12,
+    "breakthrough_factor": 0.09,
+    "army_speed_factor": 0.07,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.15
+   },
+   {
+    "army_attack_factor": 0.09,
+    "army_morale_factor": 0.12,
+    "breakthrough_factor": 0.1,
+    "army_speed_factor": 0.1,
+    "coordination_bonus": 0.09,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.2
+   },
+   {
+    "army_attack_factor": 0.1,
+    "army_morale_factor": 0.12,
+    "breakthrough_factor": 0.13,
+    "army_speed_factor": 0.12,
+    "coordination_bonus": 0.09,
+    "army_org_factor": 0.15,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.25
+   }
+  ]
+ },
+ {
+  "name": "安塔尔",
+  "id": "antal",
+  "en_name": "Antal",
+  "slug": "antal",
+  "stars": 4,
+  "class": "辅助",
+  "element": "电磁",
+  "weapon": "施术单元",
+  "specialties": [
+   "装置改造",
+   "谜题拆解"
+  ],
+  "general_dirs": [
+   "装置改造",
+   "谜题拆解",
+   "辅助·电磁"
+  ],
+  "role": "理论家",
+  "slot": "theorist",
+  "role_en": "Theorist",
+  "advisor_trait_name": "装置改造",
+  "personal_key": "production_speed_arms_factory_factor",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0023_antal",
+  "talent_icon": "antal_talent",
+  "combo_icon": "antal_combo",
+  "ultimate_icon": "antal_ultimate",
+  "skill_icon": "antal_skill",
+  "is_admin": false,
+  "frame": 50,
+  "general_keys": [
+   "endfield_antal_general_1",
+   "endfield_antal_general_2",
+   "endfield_antal_general_3"
+  ],
+  "advisor_key": "endfield_antal_advisor",
+  "advisor_archetype": "源石技术顾问",
+  "advisor_tiers": [
+   {
+    "coordination_bonus": 0.06,
+    "planning_speed": 0.18,
+    "max_planning_factor": 0.15,
+    "cas_damage_reduction": 0.15,
+    "land_reinforce_rate": 0.02,
+    "experience_gain_army": 0.16
+   },
+   {
+    "coordination_bonus": 0.09,
+    "planning_speed": 0.18,
+    "max_planning_factor": 0.15,
+    "cas_damage_reduction": 0.15,
+    "land_reinforce_rate": 0.03,
+    "army_org_factor": 0.12,
+    "experience_gain_army": 0.22
+   },
+   {
+    "coordination_bonus": 0.09,
+    "planning_speed": 0.2,
+    "max_planning_factor": 0.15,
+    "cas_damage_reduction": 0.15,
+    "land_reinforce_rate": 0.05,
+    "army_org_factor": 0.15,
+    "army_strength_factor": 0.15,
+    "experience_gain_army": 0.28
+   }
+  ]
+ },
+ {
+  "name": "萤石",
+  "id": "bounda",
+  "en_name": "Fluorite",
+  "slug": "fluorite",
+  "stars": 4,
+  "class": "术师",
+  "element": "自然",
+  "weapon": "手铳",
+  "specialties": [
+   "自给自足",
+   "街头交涉"
+  ],
+  "general_dirs": [
+   "自给自足",
+   "街头交涉",
+   "术师·自然"
+  ],
+  "role": "海军顾问",
+  "slot": "navy_chief",
+  "role_en": "Navy Chief",
+  "advisor_trait_name": "自给自足",
+  "personal_key": "naval_invasion_capacity",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0022_bounda",
+  "talent_icon": "bounda_talent",
+  "combo_icon": "bounda_combo",
+  "ultimate_icon": "bounda_ultimate",
+  "skill_icon": "bounda_skill",
+  "is_admin": false,
+  "frame": 51,
+  "general_keys": [
+   "endfield_bounda_general_1",
+   "endfield_bounda_general_2",
+   "endfield_bounda_general_3"
+  ],
+  "advisor_key": "endfield_bounda_advisor",
+  "advisor_archetype": "前线侦察",
+  "advisor_tiers": [
+   {
+    "convoy_raiding_efficiency_factor": 0.1,
+    "naval_invasion_penalty": -0.1,
+    "amphibious_invasion_defence": 0.06,
+    "special_forces_attack_factor": 0.12,
+    "screening_without_screens": 0.25,
+    "command_cap_increase": 40,
+    "experience_gain_navy": 0.2
+   },
+   {
+    "convoy_raiding_efficiency_factor": 0.15,
+    "naval_invasion_penalty": -0.1,
+    "amphibious_invasion_defence": 0.1,
+    "special_forces_attack_factor": 0.15,
+    "screening_without_screens": 0.25,
+    "naval_invasion_capacity": 0.08,
+    "command_cap_increase": 40,
+    "experience_gain_navy": 0.3
+   },
+   {
+    "convoy_raiding_efficiency_factor": 0.25,
+    "naval_invasion_penalty": -0.2,
+    "amphibious_invasion_defence": 0.2,
+    "special_forces_attack_factor": 0.18,
+    "screening_without_screens": 0.3,
+    "naval_invasion_capacity": 0.14,
+    "invasion_preparation": -0.2,
+    "command_cap_increase": 40,
+    "experience_gain_navy": 0.4
+   }
+  ]
+ },
+ {
+  "name": "埃特拉",
+  "id": "whiten",
+  "en_name": "Estella",
+  "slug": "estella",
+  "stars": 4,
+  "class": "近卫",
+  "element": "寒冷",
+  "weapon": "长柄武器",
+  "specialties": [
+   "窃听",
+   "环境伪装"
+  ],
+  "general_dirs": [
+   "窃听",
+   "环境伪装",
+   "近卫·寒冷"
+  ],
+  "role": "空军顾问",
+  "slot": "air_chief",
+  "role_en": "Air Chief",
+  "advisor_trait_name": "环境伪装",
+  "personal_key": "air_agility_factor",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0021_whiten",
+  "talent_icon": "whiten_talent",
+  "combo_icon": "whiten_combo",
+  "ultimate_icon": "whiten_ultimate",
+  "skill_icon": "whiten_skill",
+  "is_admin": false,
+  "frame": 52,
+  "general_keys": [
+   "endfield_whiten_general_1",
+   "endfield_whiten_general_2",
+   "endfield_whiten_general_3"
+  ],
+  "advisor_key": "endfield_whiten_advisor",
+  "advisor_archetype": "通讯尖兵",
+  "advisor_tiers": [
+   {
+    "air_mission_efficiency": 0.21,
+    "air_intercept_efficiency": 0.12,
+    "air_weather_penalty": -0.15,
+    "air_accidents_factor": -0.15,
+    "command_cap_increase": 40,
+    "experience_gain_air": 0.2
+   },
+   {
+    "air_mission_efficiency": 0.28,
+    "air_intercept_efficiency": 0.13,
+    "air_weather_penalty": -0.2,
+    "air_accidents_factor": -0.2,
+    "air_agility_factor": 0.12,
+    "command_cap_increase": 40,
+    "experience_gain_air": 0.3
+   },
+   {
+    "air_mission_efficiency": 0.35,
+    "air_intercept_efficiency": 0.18,
+    "air_weather_penalty": -0.25,
+    "air_accidents_factor": -0.25,
+    "air_agility_factor": 0.13,
+    "air_range_factor": 0.2,
+    "command_cap_increase": 40,
+    "experience_gain_air": 0.4
+   }
+  ]
+ },
+ {
+  "name": "卡契尔",
+  "id": "meurs",
+  "en_name": "Catcher",
+  "slug": "catcher",
+  "stars": 4,
+  "class": "重装",
+  "element": "物理",
+  "weapon": "双手剑",
+  "specialties": [
+   "武器保养",
+   "野战佳肴"
+  ],
+  "general_dirs": [
+   "武器保养",
+   "野战佳肴",
+   "重装·物理"
+  ],
+  "role": "理论家",
+  "slot": "theorist",
+  "role_en": "Theorist",
+  "advisor_trait_name": "武器保养",
+  "personal_key": "production_speed_arms_factory_factor",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0020_meurs",
+  "talent_icon": "meurs_talent",
+  "combo_icon": "meurs_combo",
+  "ultimate_icon": "meurs_ultimate",
+  "skill_icon": "meurs_skill",
+  "is_admin": false,
+  "frame": 53,
+  "general_keys": [
+   "endfield_meurs_general_1",
+   "endfield_meurs_general_2",
+   "endfield_meurs_general_3"
+  ],
+  "advisor_key": "endfield_meurs_advisor",
+  "advisor_archetype": "掩护后勤",
+  "advisor_tiers": [
+   {
+    "land_doctrine_cost_factor": -0.1,
+    "army_defence_factor": 0.1,
+    "max_dig_in": 4,
+    "supply_consumption_factor": -0.12,
+    "experience_gain_army": 0.25
+   },
+   {
+    "land_doctrine_cost_factor": -0.1,
+    "army_defence_factor": 0.1,
+    "max_dig_in": 5,
+    "supply_consumption_factor": -0.15,
+    "army_org_factor": 0.12,
+    "dig_in_speed_factor": 0.22,
+    "experience_gain_army": 0.3
+   },
+   {
+    "land_doctrine_cost_factor": -0.1,
+    "army_defence_factor": 0.13,
+    "max_dig_in": 6,
+    "supply_consumption_factor": -0.15,
+    "army_org_factor": 0.15,
+    "dig_in_speed_factor": 0.25,
+    "army_morale_factor": 0.1,
+    "experience_gain_army": 0.35
+   }
+  ]
+ },
+ {
+  "name": "秋栗",
+  "id": "karin",
+  "en_name": "Akekuri",
+  "slug": "akekuri",
+  "stars": 4,
+  "class": "先锋",
+  "element": "灼热",
+  "weapon": "单手剑",
+  "specialties": [
+   "团队发展",
+   "茶歇时间"
+  ],
+  "general_dirs": [
+   "团队发展",
+   "茶歇时间",
+   "先锋·灼热"
+  ],
+  "role": "总司令",
+  "slot": "high_command",
+  "role_en": "High Command",
+  "advisor_trait_name": "团队发展",
+  "personal_key": "command_power_gain",
+  "personal_values": [
+   0.05,
+   0.1,
+   0.15
+  ],
+  "portrait_id": "chr_0019_karin",
+  "talent_icon": "karin_talent",
+  "combo_icon": "karin_combo",
+  "ultimate_icon": "karin_ultimate",
+  "skill_icon": "karin_skill",
+  "is_admin": false,
+  "frame": 54,
+  "general_keys": [
+   "endfield_karin_general_1",
+   "endfield_karin_general_2",
+   "endfield_karin_general_3"
+  ],
+  "advisor_key": "endfield_karin_advisor",
+  "advisor_archetype": "Z7行动队长",
+  "advisor_tiers": [
+   {
+    "supply_consumption_factor": -0.12,
+    "attrition": -0.15,
+    "no_supply_grace": 72,
+    "supply_node_range": 0.04,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.1
+   },
+   {
+    "supply_consumption_factor": -0.15,
+    "attrition": -0.21,
+    "no_supply_grace": 96,
+    "supply_node_range": 0.08,
+    "army_org_factor": 0.12,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.12
+   },
+   {
+    "supply_consumption_factor": -0.15,
+    "attrition": -0.28,
+    "no_supply_grace": 120,
+    "supply_node_range": 0.18,
+    "army_org_factor": 0.15,
+    "land_reinforce_rate": 0.04,
+    "command_cap_increase": 40,
+    "experience_gain_army": 0.14
+   }
+  ]
+ }
+]

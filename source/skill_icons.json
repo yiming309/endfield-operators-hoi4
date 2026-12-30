@@ -1,0 +1,352 @@
+[
+ {
+  "name": "小刻",
+  "slug": "kay",
+  "id": "sweetpie",
+  "en_name": "Kay",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_sweetpie_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_sweetpie_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_sweetpie_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_sweetpie_01.webp"
+ },
+ {
+  "name": "米米诺",
+  "slug": "mimino",
+  "id": "mimino",
+  "en_name": "Mimino",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_mimino_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_mimino_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_mimino_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_mimino_01.webp"
+ },
+ {
+  "name": "明河",
+  "slug": "argent-flow",
+  "id": "minghe",
+  "en_name": "Argent Flow",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_minghe_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_minghe_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_minghe_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_minghe_01.webp"
+ },
+ {
+  "name": "祀",
+  "slug": "si",
+  "id": "jsspsi",
+  "en_name": "Si",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_jsspsi_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_jsspsi_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_jsspsi_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_jsspsi_01.webp"
+ },
+ {
+  "name": "梨诺",
+  "slug": "liino",
+  "id": "liino",
+  "en_name": "Liino",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_liino_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_liino_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_liino_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_liino_01.webp"
+ },
+ {
+  "name": "提弗洛斯",
+  "slug": "typhoeus",
+  "id": "typhoea",
+  "en_name": "Typhoeus",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_typhoea_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_typhoea_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_typhoea_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_typhoea_01.webp"
+ },
+ {
+  "name": "卡缪",
+  "slug": "camille",
+  "id": "camille",
+  "en_name": "Camille",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_camille_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_camille_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_camille_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_camille_01.webp"
+ },
+ {
+  "name": "诀",
+  "slug": "arcane",
+  "id": "lizhiyan",
+  "en_name": "Arcane",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_lizhiyan_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_lizhiyan_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_lizhiyan_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_lizhiyan_01.webp"
+ },
+ {
+  "name": "弭弗",
+  "slug": "mifu",
+  "id": "mifu",
+  "en_name": "Mi Fu",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_mifu_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_mifu_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_mifu_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_mifu_01.webp"
+ },
+ {
+  "name": "庄方宜",
+  "slug": "zhuang-fangyi",
+  "id": "zhuangfy",
+  "en_name": "Zhuang Fangyi",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_zhuangfy_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_zhuangfy_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_zhuangfy_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_zhuangfy_01.webp"
+ },
+ {
+  "name": "洛茜",
+  "slug": "rossi",
+  "id": "wulfa",
+  "en_name": "Rossi",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_wulfa_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_wulfa_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_wulfa_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_wulfa_01.webp"
+ },
+ {
+  "name": "汤汤",
+  "slug": "tangtang",
+  "id": "tangtang",
+  "en_name": "Tangtang",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_tangtang_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_tangtang_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_tangtang_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_tangtang_01.webp"
+ },
+ {
+  "name": "骏卫",
+  "slug": "pogranichnik",
+  "id": "pograni",
+  "en_name": "Pogranichnik",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_pograni_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_pograni_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_pograni_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_pograni_01.webp"
+ },
+ {
+  "name": "别礼",
+  "slug": "last-rite",
+  "id": "lastrite",
+  "en_name": "Last Rite",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_lastrite_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_lastrite_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_lastrite_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_lastrite_01.webp"
+ },
+ {
+  "name": "艾尔黛拉",
+  "slug": "ardelia",
+  "id": "ardelia",
+  "en_name": "Ardelia",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_ardelia_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_ardelia_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_ardelia_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_ardelia_01.webp"
+ },
+ {
+  "name": "伊冯",
+  "slug": "yvonne",
+  "id": "yvonne",
+  "en_name": "Yvonne",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_yvonne_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_yvonne_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_yvonne_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_yvonne_01.webp"
+ },
+ {
+  "name": "莱万汀",
+  "slug": "laevatain",
+  "id": "laevat",
+  "en_name": "Laevatain",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_laevat_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_laevat_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_laevat_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_laevat_01.webp"
+ },
+ {
+  "name": "黎风",
+  "slug": "lifeng",
+  "id": "lifeng",
+  "en_name": "Lifeng",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_lifeng_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_lifeng_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_lifeng_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_lifeng_01.webp"
+ },
+ {
+  "name": "洁尔佩塔",
+  "slug": "gilberta",
+  "id": "aglina",
+  "en_name": "Gilberta",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_aglina_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_aglina_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_aglina_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_aglina_01.webp"
+ },
+ {
+  "name": "余烬",
+  "slug": "ember",
+  "id": "azrila",
+  "en_name": "Ember",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_azrila_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_azrila_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_azrila_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_azrila_01.webp"
+ },
+ {
+  "name": "管理员",
+  "slug": "endministrator",
+  "id": "endmin",
+  "en_name": "Endministrator",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_endminm_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_endmin_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_endmin_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_endmin_01.webp"
+ },
+ {
+  "name": "噗切娜",
+  "slug": "purrchena",
+  "id": "purrche",
+  "en_name": "Purrchena",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_purrche_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_purrche_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_purrche_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_purrche_01.webp"
+ },
+ {
+  "name": "阿列什",
+  "slug": "alesh",
+  "id": "deepfin",
+  "en_name": "Alesh",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_deepfin_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_deepfin_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_deepfin_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_deepfin_01.webp"
+ },
+ {
+  "name": "大潘",
+  "slug": "da-pan",
+  "id": "dapan",
+  "en_name": "Da Pan",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_dapan_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_dapan_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_dapan_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_dapan_01.webp"
+ },
+ {
+  "name": "昼雪",
+  "slug": "snowshine",
+  "id": "aurora",
+  "en_name": "Snowshine",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_aurora_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_aurora_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_aurora_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_aurora_01.webp"
+ },
+ {
+  "name": "艾维文娜",
+  "slug": "avywenna",
+  "id": "avywen",
+  "en_name": "Avywenna",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_avywen_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_avywen_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_avywen_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_avywen_01.webp"
+ },
+ {
+  "name": "赛希",
+  "slug": "xaihi",
+  "id": "seraph",
+  "en_name": "Xaihi",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_seraph_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_seraph_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_seraph_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_seraph_01.webp"
+ },
+ {
+  "name": "弧光",
+  "slug": "arclight",
+  "id": "ikut",
+  "en_name": "Arclight",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_ikut_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_ikut_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_ikut_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_ikut_01.webp"
+ },
+ {
+  "name": "狼卫",
+  "slug": "wulfgard",
+  "id": "wolfgd",
+  "en_name": "Wulfgard",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_wolfgd_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_wolfgd_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_wolfgd_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_wolfgd_01.webp"
+ },
+ {
+  "name": "陈千语",
+  "slug": "chen-qianyu",
+  "id": "chen",
+  "en_name": "Chen Qianyu",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_chen_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_chen_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_chen_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_chen_01.webp"
+ },
+ {
+  "name": "安塔尔",
+  "slug": "antal",
+  "id": "antal",
+  "en_name": "Antal",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_antal_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_antal_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_antal_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_antal_01.webp"
+ },
+ {
+  "name": "萤石",
+  "slug": "fluorite",
+  "id": "bounda",
+  "en_name": "Fluorite",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_bounda_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_bounda_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_bounda_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_bounda_01.webp"
+ },
+ {
+  "name": "埃特拉",
+  "slug": "estella",
+  "id": "whiten",
+  "en_name": "Estella",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_whiten_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_whiten_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_whiten_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_whiten_01.webp"
+ },
+ {
+  "name": "卡契尔",
+  "slug": "catcher",
+  "id": "meurs",
+  "en_name": "Catcher",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_meurs_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_meurs_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_meurs_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_meurs_01.webp"
+ },
+ {
+  "name": "秋栗",
+  "slug": "akekuri",
+  "id": "karin",
+  "en_name": "Akekuri",
+  "talent": "https://static.warfarin.wiki/v5/skillicon/icon_talent_karin_02.webp",
+  "combo": "https://static.warfarin.wiki/v5/skillicon/icon_combo_skill_karin_01.webp",
+  "ultimate": "https://static.warfarin.wiki/v5/skillicon/icon_ultimate_skill_karin_01.webp",
+  "skill": "https://static.warfarin.wiki/v5/skillicon/icon_skill_karin_01.webp"
+ }
+]

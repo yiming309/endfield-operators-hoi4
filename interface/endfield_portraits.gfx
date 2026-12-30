@@ -1,0 +1,446 @@
+spriteTypes = {
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0040_sweetpie"
+        texturefile = "gfx/leaders/endfield/chr_0040_sweetpie.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0040_sweetpie_small"
+        texturefile = "gfx/leaders/endfield/chr_0040_sweetpie_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0040_sweetpie"
+        texturefile = "gfx/ideas/endfield/chr_0040_sweetpie.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0039_mimino"
+        texturefile = "gfx/leaders/endfield/chr_0039_mimino.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0039_mimino_small"
+        texturefile = "gfx/leaders/endfield/chr_0039_mimino_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0039_mimino"
+        texturefile = "gfx/ideas/endfield/chr_0039_mimino.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0037_minghe"
+        texturefile = "gfx/leaders/endfield/chr_0037_minghe.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0037_minghe_small"
+        texturefile = "gfx/leaders/endfield/chr_0037_minghe_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0037_minghe"
+        texturefile = "gfx/ideas/endfield/chr_0037_minghe.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0036_jsspsi"
+        texturefile = "gfx/leaders/endfield/chr_0036_jsspsi.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0036_jsspsi_small"
+        texturefile = "gfx/leaders/endfield/chr_0036_jsspsi_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0036_jsspsi"
+        texturefile = "gfx/ideas/endfield/chr_0036_jsspsi.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0035_liino"
+        texturefile = "gfx/leaders/endfield/chr_0035_liino.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0035_liino_small"
+        texturefile = "gfx/leaders/endfield/chr_0035_liino_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0035_liino"
+        texturefile = "gfx/ideas/endfield/chr_0035_liino.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0034_typhoea"
+        texturefile = "gfx/leaders/endfield/chr_0034_typhoea.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0034_typhoea_small"
+        texturefile = "gfx/leaders/endfield/chr_0034_typhoea_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0034_typhoea"
+        texturefile = "gfx/ideas/endfield/chr_0034_typhoea.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0033_camille"
+        texturefile = "gfx/leaders/endfield/chr_0033_camille.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0033_camille_small"
+        texturefile = "gfx/leaders/endfield/chr_0033_camille_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0033_camille"
+        texturefile = "gfx/ideas/endfield/chr_0033_camille.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0032_lizhiyan"
+        texturefile = "gfx/leaders/endfield/chr_0032_lizhiyan.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0032_lizhiyan_small"
+        texturefile = "gfx/leaders/endfield/chr_0032_lizhiyan_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0032_lizhiyan"
+        texturefile = "gfx/ideas/endfield/chr_0032_lizhiyan.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0031_mifu"
+        texturefile = "gfx/leaders/endfield/chr_0031_mifu.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0031_mifu_small"
+        texturefile = "gfx/leaders/endfield/chr_0031_mifu_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0031_mifu"
+        texturefile = "gfx/ideas/endfield/chr_0031_mifu.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0030_zhuangfy"
+        texturefile = "gfx/leaders/endfield/chr_0030_zhuangfy.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0030_zhuangfy_small"
+        texturefile = "gfx/leaders/endfield/chr_0030_zhuangfy_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0030_zhuangfy"
+        texturefile = "gfx/ideas/endfield/chr_0030_zhuangfy.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0028_wulfa"
+        texturefile = "gfx/leaders/endfield/chr_0028_wulfa.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0028_wulfa_small"
+        texturefile = "gfx/leaders/endfield/chr_0028_wulfa_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0028_wulfa"
+        texturefile = "gfx/ideas/endfield/chr_0028_wulfa.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0027_tangtang"
+        texturefile = "gfx/leaders/endfield/chr_0027_tangtang.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0027_tangtang_small"
+        texturefile = "gfx/leaders/endfield/chr_0027_tangtang_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0027_tangtang"
+        texturefile = "gfx/ideas/endfield/chr_0027_tangtang.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0029_pograni"
+        texturefile = "gfx/leaders/endfield/chr_0029_pograni.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0029_pograni_small"
+        texturefile = "gfx/leaders/endfield/chr_0029_pograni_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0029_pograni"
+        texturefile = "gfx/ideas/endfield/chr_0029_pograni.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0026_lastrite"
+        texturefile = "gfx/leaders/endfield/chr_0026_lastrite.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0026_lastrite_small"
+        texturefile = "gfx/leaders/endfield/chr_0026_lastrite_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0026_lastrite"
+        texturefile = "gfx/ideas/endfield/chr_0026_lastrite.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0025_ardelia"
+        texturefile = "gfx/leaders/endfield/chr_0025_ardelia.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0025_ardelia_small"
+        texturefile = "gfx/leaders/endfield/chr_0025_ardelia_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0025_ardelia"
+        texturefile = "gfx/ideas/endfield/chr_0025_ardelia.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0017_yvonne"
+        texturefile = "gfx/leaders/endfield/chr_0017_yvonne.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0017_yvonne_small"
+        texturefile = "gfx/leaders/endfield/chr_0017_yvonne_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0017_yvonne"
+        texturefile = "gfx/ideas/endfield/chr_0017_yvonne.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0016_laevat"
+        texturefile = "gfx/leaders/endfield/chr_0016_laevat.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0016_laevat_small"
+        texturefile = "gfx/leaders/endfield/chr_0016_laevat_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0016_laevat"
+        texturefile = "gfx/ideas/endfield/chr_0016_laevat.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0015_lifeng"
+        texturefile = "gfx/leaders/endfield/chr_0015_lifeng.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0015_lifeng_small"
+        texturefile = "gfx/leaders/endfield/chr_0015_lifeng_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0015_lifeng"
+        texturefile = "gfx/ideas/endfield/chr_0015_lifeng.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0013_aglina"
+        texturefile = "gfx/leaders/endfield/chr_0013_aglina.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0013_aglina_small"
+        texturefile = "gfx/leaders/endfield/chr_0013_aglina_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0013_aglina"
+        texturefile = "gfx/ideas/endfield/chr_0013_aglina.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0009_azrila"
+        texturefile = "gfx/leaders/endfield/chr_0009_azrila.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0009_azrila_small"
+        texturefile = "gfx/leaders/endfield/chr_0009_azrila_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0009_azrila"
+        texturefile = "gfx/ideas/endfield/chr_0009_azrila.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0003_endminf"
+        texturefile = "gfx/leaders/endfield/chr_0003_endminf.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0003_endminf_small"
+        texturefile = "gfx/leaders/endfield/chr_0003_endminf_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0003_endminf"
+        texturefile = "gfx/ideas/endfield/chr_0003_endminf.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0002_endminm"
+        texturefile = "gfx/leaders/endfield/chr_0002_endminm.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0002_endminm_small"
+        texturefile = "gfx/leaders/endfield/chr_0002_endminm_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0002_endminm"
+        texturefile = "gfx/ideas/endfield/chr_0002_endminm.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0038_purrche"
+        texturefile = "gfx/leaders/endfield/chr_0038_purrche.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0038_purrche_small"
+        texturefile = "gfx/leaders/endfield/chr_0038_purrche_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0038_purrche"
+        texturefile = "gfx/ideas/endfield/chr_0038_purrche.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0024_deepfin"
+        texturefile = "gfx/leaders/endfield/chr_0024_deepfin.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0024_deepfin_small"
+        texturefile = "gfx/leaders/endfield/chr_0024_deepfin_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0024_deepfin"
+        texturefile = "gfx/ideas/endfield/chr_0024_deepfin.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0018_dapan"
+        texturefile = "gfx/leaders/endfield/chr_0018_dapan.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0018_dapan_small"
+        texturefile = "gfx/leaders/endfield/chr_0018_dapan_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0018_dapan"
+        texturefile = "gfx/ideas/endfield/chr_0018_dapan.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0014_aurora"
+        texturefile = "gfx/leaders/endfield/chr_0014_aurora.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0014_aurora_small"
+        texturefile = "gfx/leaders/endfield/chr_0014_aurora_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0014_aurora"
+        texturefile = "gfx/ideas/endfield/chr_0014_aurora.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0012_avywen"
+        texturefile = "gfx/leaders/endfield/chr_0012_avywen.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0012_avywen_small"
+        texturefile = "gfx/leaders/endfield/chr_0012_avywen_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0012_avywen"
+        texturefile = "gfx/ideas/endfield/chr_0012_avywen.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0011_seraph"
+        texturefile = "gfx/leaders/endfield/chr_0011_seraph.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0011_seraph_small"
+        texturefile = "gfx/leaders/endfield/chr_0011_seraph_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0011_seraph"
+        texturefile = "gfx/ideas/endfield/chr_0011_seraph.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0007_ikut"
+        texturefile = "gfx/leaders/endfield/chr_0007_ikut.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0007_ikut_small"
+        texturefile = "gfx/leaders/endfield/chr_0007_ikut_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0007_ikut"
+        texturefile = "gfx/ideas/endfield/chr_0007_ikut.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0006_wolfgd"
+        texturefile = "gfx/leaders/endfield/chr_0006_wolfgd.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0006_wolfgd_small"
+        texturefile = "gfx/leaders/endfield/chr_0006_wolfgd_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0006_wolfgd"
+        texturefile = "gfx/ideas/endfield/chr_0006_wolfgd.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0005_chen"
+        texturefile = "gfx/leaders/endfield/chr_0005_chen.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0005_chen_small"
+        texturefile = "gfx/leaders/endfield/chr_0005_chen_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0005_chen"
+        texturefile = "gfx/ideas/endfield/chr_0005_chen.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0004_pelica"
+        texturefile = "gfx/leaders/endfield/chr_0004_pelica.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0004_pelica_small"
+        texturefile = "gfx/leaders/endfield/chr_0004_pelica_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0004_pelica"
+        texturefile = "gfx/ideas/endfield/chr_0004_pelica.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0023_antal"
+        texturefile = "gfx/leaders/endfield/chr_0023_antal.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0023_antal_small"
+        texturefile = "gfx/leaders/endfield/chr_0023_antal_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0023_antal"
+        texturefile = "gfx/ideas/endfield/chr_0023_antal.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0022_bounda"
+        texturefile = "gfx/leaders/endfield/chr_0022_bounda.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0022_bounda_small"
+        texturefile = "gfx/leaders/endfield/chr_0022_bounda_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0022_bounda"
+        texturefile = "gfx/ideas/endfield/chr_0022_bounda.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0021_whiten"
+        texturefile = "gfx/leaders/endfield/chr_0021_whiten.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0021_whiten_small"
+        texturefile = "gfx/leaders/endfield/chr_0021_whiten_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0021_whiten"
+        texturefile = "gfx/ideas/endfield/chr_0021_whiten.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0020_meurs"
+        texturefile = "gfx/leaders/endfield/chr_0020_meurs.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0020_meurs_small"
+        texturefile = "gfx/leaders/endfield/chr_0020_meurs_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0020_meurs"
+        texturefile = "gfx/ideas/endfield/chr_0020_meurs.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0019_karin"
+        texturefile = "gfx/leaders/endfield/chr_0019_karin.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0019_karin_small"
+        texturefile = "gfx/leaders/endfield/chr_0019_karin_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0019_karin"
+        texturefile = "gfx/ideas/endfield/chr_0019_karin.dds"
+    }
+}

@@ -1,0 +1,42 @@
+leader_traits = {
+
+	# 佩丽卡 内阁定位：帝江监督（政府顾问）
+	endfield_perlica_advisor_supervisor_t1 = {
+		random = no
+		sprite = 19
+		research_speed_factor = 0.1
+		production_speed_buildings_factor = 0.12
+		production_factory_efficiency_gain_factor = 0.15
+		stability_weekly = 0.002
+		war_support_weekly = 0.002
+		political_power_gain = 0.20
+		production_factory_max_efficiency_factor = 0.1
+		ai_will_do = { factor = 1 }
+	}
+	endfield_perlica_advisor_supervisor_t3 = {
+		random = no
+		sprite = 19
+		research_speed_factor = 0.15
+		production_speed_buildings_factor = 0.16
+		production_factory_efficiency_gain_factor = 0.15
+		stability_weekly = 0.003
+		war_support_weekly = 0.003
+		political_power_gain = 0.30
+		production_factory_max_efficiency_factor = 0.15
+		ai_will_do = { factor = 1 }
+	}
+	endfield_perlica_advisor_supervisor_t5 = {
+		random = no
+		sprite = 19
+		research_speed_factor = 0.2
+		production_speed_buildings_factor = 0.2
+		production_factory_efficiency_gain_factor = 0.2
+		max_command_power = 20
+		stability_weekly = 0.004
+		war_support_weekly = 0.004
+		political_power_gain = 0.40
+		production_factory_max_efficiency_factor = 0.2
+		ai_will_do = { factor = 1 }
+	}
+
+}

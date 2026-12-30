@@ -1,0 +1,2251 @@
+ENDFIELD_recruit_gui_open = {
+	set_country_flag = endfield_recruit_gui_visible
+	set_variable = { endfield_recruit_filter = 0 }
+	set_variable = { endfield_recruit_selected_index = 0 }
+	set_variable = { endfield_recruit_gui_dirty = 1 }
+	ENDFIELD_recruit_gui_rebuild = yes
+}
+
+ENDFIELD_recruit_gui_refresh = {
+	ENDFIELD_recruit_gui_rebuild = yes
+	if = {
+		limit = { check_variable = { endfield_recruit_gui_dirty = 0 } }
+		set_variable = { endfield_recruit_gui_dirty = 1 }
+	}
+	else = {
+		multiply_variable = { endfield_recruit_gui_dirty = -1 }
+	}
+}
+
+ENDFIELD_recruit_gui_rebuild = {
+	clear_array = endfield_recruit_gui_array
+	clear_array = endfield_recruit_gui_recruited_array
+	clear_array = endfield_recruit_gui_adv_unlocked_array
+	clear_array = endfield_recruit_gui_tier2_array
+	clear_array = endfield_recruit_gui_maxed_array
+	if = { limit = { check_variable = { endfield_recruit_filter = 0 } } set_variable = { endfield_tab_0_frame = 2 } }
+	else = { set_variable = { endfield_tab_0_frame = 1 } }
+	if = { limit = { check_variable = { endfield_recruit_filter = 1 } } set_variable = { endfield_tab_1_frame = 2 } }
+	else = { set_variable = { endfield_tab_1_frame = 1 } }
+	if = { limit = { check_variable = { endfield_recruit_filter = 2 } } set_variable = { endfield_tab_2_frame = 2 } }
+	else = { set_variable = { endfield_tab_2_frame = 1 } }
+	if = { limit = { check_variable = { endfield_recruit_filter = 3 } } set_variable = { endfield_tab_3_frame = 2 } }
+	else = { set_variable = { endfield_tab_3_frame = 1 } }
+	if = { limit = { check_variable = { endfield_recruit_filter = 4 } } set_variable = { endfield_tab_4_frame = 2 } }
+	else = { set_variable = { endfield_tab_4_frame = 1 } }
+	if = { limit = { check_variable = { endfield_recruit_filter = 5 } } set_variable = { endfield_tab_5_frame = 2 } }
+	else = { set_variable = { endfield_tab_5_frame = 1 } }
+	if = { limit = { check_variable = { endfield_recruit_filter = 6 } } set_variable = { endfield_tab_6_frame = 2 } }
+	else = { set_variable = { endfield_tab_6_frame = 1 } }
+	if = { limit = { check_variable = { endfield_recruit_filter = 7 } } set_variable = { endfield_tab_7_frame = 2 } }
+	else = { set_variable = { endfield_tab_7_frame = 1 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 1 } } } add_to_array = { array = endfield_recruit_gui_array value = 0 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 1 } } } add_to_array = { array = endfield_recruit_gui_array value = 1 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 1 } } } add_to_array = { array = endfield_recruit_gui_array value = 2 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 1 } } } add_to_array = { array = endfield_recruit_gui_array value = 3 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 1 } } } add_to_array = { array = endfield_recruit_gui_array value = 4 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 1 } } } add_to_array = { array = endfield_recruit_gui_array value = 5 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 2 } } } add_to_array = { array = endfield_recruit_gui_array value = 6 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 2 } } } add_to_array = { array = endfield_recruit_gui_array value = 7 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 2 } } } add_to_array = { array = endfield_recruit_gui_array value = 8 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 2 } } } add_to_array = { array = endfield_recruit_gui_array value = 9 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 2 } } } add_to_array = { array = endfield_recruit_gui_array value = 10 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 2 } } } add_to_array = { array = endfield_recruit_gui_array value = 11 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 3 } } } add_to_array = { array = endfield_recruit_gui_array value = 12 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 3 } } } add_to_array = { array = endfield_recruit_gui_array value = 13 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 3 } } } add_to_array = { array = endfield_recruit_gui_array value = 14 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 3 } } } add_to_array = { array = endfield_recruit_gui_array value = 15 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 3 } } } add_to_array = { array = endfield_recruit_gui_array value = 16 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 3 } } } add_to_array = { array = endfield_recruit_gui_array value = 17 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 4 } } } add_to_array = { array = endfield_recruit_gui_array value = 18 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 4 } } } add_to_array = { array = endfield_recruit_gui_array value = 19 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 4 } } } add_to_array = { array = endfield_recruit_gui_array value = 20 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 4 } } } add_to_array = { array = endfield_recruit_gui_array value = 21 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 4 } } } add_to_array = { array = endfield_recruit_gui_array value = 22 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 4 } } } add_to_array = { array = endfield_recruit_gui_array value = 23 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 5 } } } add_to_array = { array = endfield_recruit_gui_array value = 24 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 5 } } } add_to_array = { array = endfield_recruit_gui_array value = 25 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 5 } } } add_to_array = { array = endfield_recruit_gui_array value = 26 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 5 } } } add_to_array = { array = endfield_recruit_gui_array value = 27 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 5 } } } add_to_array = { array = endfield_recruit_gui_array value = 28 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 5 } } } add_to_array = { array = endfield_recruit_gui_array value = 29 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 6 } } } add_to_array = { array = endfield_recruit_gui_array value = 30 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 6 } } } add_to_array = { array = endfield_recruit_gui_array value = 31 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 6 } } } add_to_array = { array = endfield_recruit_gui_array value = 32 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 6 } } } add_to_array = { array = endfield_recruit_gui_array value = 33 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 6 } } } add_to_array = { array = endfield_recruit_gui_array value = 34 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 6 } } } add_to_array = { array = endfield_recruit_gui_array value = 35 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 7 } } } add_to_array = { array = endfield_recruit_gui_array value = 36 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 7 } } } add_to_array = { array = endfield_recruit_gui_array value = 37 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 7 } } } add_to_array = { array = endfield_recruit_gui_array value = 38 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 7 } } } add_to_array = { array = endfield_recruit_gui_array value = 39 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 7 } } } add_to_array = { array = endfield_recruit_gui_array value = 40 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 7 } } } add_to_array = { array = endfield_recruit_gui_array value = 41 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 7 } } } add_to_array = { array = endfield_recruit_gui_array value = 42 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 7 } } } add_to_array = { array = endfield_recruit_gui_array value = 43 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 7 } } } add_to_array = { array = endfield_recruit_gui_array value = 44 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_perlica } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 0 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_perlica_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_perlica
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 0 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_liino } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 1 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_liino_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_liino
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 1 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_wulfa } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 2 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_wulfa_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_wulfa
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 2 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_jsspsi } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 3 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_jsspsi_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_jsspsi
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 3 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_mimino } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 4 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_mimino_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_mimino
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 4 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_seraph } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 5 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_seraph_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_seraph
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 5 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_azrila } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 6 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_azrila_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_azrila
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 6 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_lastrite } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 7 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_lastrite_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_lastrite
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 7 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_mifu } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 8 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_mifu_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_mifu
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 8 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_minghe } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 9 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_minghe_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_minghe
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 9 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_laevat } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 10 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_laevat_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_laevat
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 10 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_lifeng } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 11 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_lifeng_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_lifeng
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 11 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_purrche } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 12 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_purrche_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_purrche
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 12 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_sweetpie } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 13 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_sweetpie_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_sweetpie
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 13 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_aurora } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 14 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_aurora_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_aurora
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 14 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_bounda } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 15 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_bounda_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_bounda
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 15 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_lizhiyan } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 16 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_lizhiyan_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_lizhiyan
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 16 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_deepfin } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 17 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_deepfin_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_deepfin
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 17 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_whiten } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 18 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_whiten_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_whiten
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 18 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_typhoea } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 19 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_typhoea_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_typhoea
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 19 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_tangtang } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 20 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_tangtang_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_tangtang
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 20 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_aglina } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 21 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_aglina_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_aglina
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 21 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_wolfgd } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 22 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_wolfgd_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_wolfgd
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 22 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_avywen } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 23 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_avywen_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_avywen
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 23 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_camille } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 24 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_camille_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_camille
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 24 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_zhuangfy } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 25 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_zhuangfy_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_zhuangfy
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 25 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_karin } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 26 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_karin_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_karin
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 26 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_endmin } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 27 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_endmin_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_endmin
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 27 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_chen } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 28 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_chen_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_chen
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 28 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_pograni } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 29 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_pograni_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_pograni
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 29 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_yvonne } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 30 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_yvonne_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_yvonne
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 30 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_meurs } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 31 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_meurs_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_meurs
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 31 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_dapan } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 32 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_dapan_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_dapan
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 32 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_antal } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 33 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_antal_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_antal
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 33 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_ikut } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 34 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_ikut_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_ikut
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 34 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_ardelia } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 35 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_ardelia_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_ardelia
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 35 }
+	}
+	if = { limit = { check_variable = { endfield_comp_endfield_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 36 } }
+	if = { limit = { check_variable = { endfield_comp_endfield_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 36 } }
+	if = { limit = { check_variable = { endfield_comp_endfield_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 36 } }
+	if = { limit = { check_variable = { endfield_comp_uwst_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 37 } }
+	if = { limit = { check_variable = { endfield_comp_uwst_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 37 } }
+	if = { limit = { check_variable = { endfield_comp_uwst_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 37 } }
+	if = { limit = { check_variable = { endfield_comp_tgcc_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 38 } }
+	if = { limit = { check_variable = { endfield_comp_tgcc_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 38 } }
+	if = { limit = { check_variable = { endfield_comp_tgcc_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 38 } }
+	if = { limit = { check_variable = { endfield_comp_has_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 39 } }
+	if = { limit = { check_variable = { endfield_comp_has_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 39 } }
+	if = { limit = { check_variable = { endfield_comp_has_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 39 } }
+	if = { limit = { check_variable = { endfield_comp_iron_oath_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 40 } }
+	if = { limit = { check_variable = { endfield_comp_iron_oath_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 40 } }
+	if = { limit = { check_variable = { endfield_comp_iron_oath_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 40 } }
+	if = { limit = { check_variable = { endfield_comp_rhodes_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 41 } }
+	if = { limit = { check_variable = { endfield_comp_rhodes_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 41 } }
+	if = { limit = { check_variable = { endfield_comp_rhodes_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 41 } }
+	if = { limit = { check_variable = { endfield_comp_seshqa_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 42 } }
+	if = { limit = { check_variable = { endfield_comp_seshqa_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 42 } }
+	if = { limit = { check_variable = { endfield_comp_seshqa_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 42 } }
+	if = { limit = { check_variable = { endfield_comp_silent_order_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 43 } }
+	if = { limit = { check_variable = { endfield_comp_silent_order_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 43 } }
+	if = { limit = { check_variable = { endfield_comp_silent_order_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 43 } }
+	if = { limit = { check_variable = { endfield_comp_hannabt_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 44 } }
+	if = { limit = { check_variable = { endfield_comp_hannabt_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 44 } }
+	if = { limit = { check_variable = { endfield_comp_hannabt_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 44 } }
+}
+
+ENDFIELD_recruit_gui_dispatch = {
+	if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 0 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_perlica } } } }
+			ENDFIELD_perlica_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_perlica_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_perlica } }
+					any_country = { any_character = { has_character_flag = endfield_perlica } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_perlica }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_perlica } }
+				add_political_power = -50
+				ENDFIELD_perlica_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 1 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_liino } } } }
+			ENDFIELD_liino_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_liino_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_liino } }
+					any_country = { any_character = { has_character_flag = endfield_liino } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_liino }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_liino } }
+				add_political_power = -50
+				ENDFIELD_liino_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 2 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_wulfa } } } }
+			ENDFIELD_wulfa_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_wulfa_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_wulfa } }
+					any_country = { any_character = { has_character_flag = endfield_wulfa } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_wulfa }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_wulfa } }
+				add_political_power = -50
+				ENDFIELD_wulfa_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 3 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_jsspsi } } } }
+			ENDFIELD_jsspsi_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_jsspsi_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_jsspsi } }
+					any_country = { any_character = { has_character_flag = endfield_jsspsi } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_jsspsi }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_jsspsi } }
+				add_political_power = -50
+				ENDFIELD_jsspsi_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 4 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_mimino } } } }
+			ENDFIELD_mimino_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_mimino_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_mimino } }
+					any_country = { any_character = { has_character_flag = endfield_mimino } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_mimino }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_mimino } }
+				add_political_power = -50
+				ENDFIELD_mimino_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 5 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_seraph } } } }
+			ENDFIELD_seraph_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_seraph_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_seraph } }
+					any_country = { any_character = { has_character_flag = endfield_seraph } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_seraph }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_seraph } }
+				add_political_power = -50
+				ENDFIELD_seraph_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 6 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_azrila } } } }
+			ENDFIELD_azrila_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_azrila_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_azrila } }
+					any_country = { any_character = { has_character_flag = endfield_azrila } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_azrila }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_azrila } }
+				add_political_power = -50
+				ENDFIELD_azrila_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 7 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_lastrite } } } }
+			ENDFIELD_lastrite_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_lastrite_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_lastrite } }
+					any_country = { any_character = { has_character_flag = endfield_lastrite } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_lastrite }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_lastrite } }
+				add_political_power = -50
+				ENDFIELD_lastrite_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 8 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_mifu } } } }
+			ENDFIELD_mifu_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_mifu_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_mifu } }
+					any_country = { any_character = { has_character_flag = endfield_mifu } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_mifu }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_mifu } }
+				add_political_power = -50
+				ENDFIELD_mifu_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 9 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_minghe } } } }
+			ENDFIELD_minghe_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_minghe_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_minghe } }
+					any_country = { any_character = { has_character_flag = endfield_minghe } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_minghe }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_minghe } }
+				add_political_power = -50
+				ENDFIELD_minghe_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 10 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_laevat } } } }
+			ENDFIELD_laevat_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_laevat_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_laevat } }
+					any_country = { any_character = { has_character_flag = endfield_laevat } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_laevat }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_laevat } }
+				add_political_power = -50
+				ENDFIELD_laevat_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 11 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_lifeng } } } }
+			ENDFIELD_lifeng_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_lifeng_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_lifeng } }
+					any_country = { any_character = { has_character_flag = endfield_lifeng } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_lifeng }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_lifeng } }
+				add_political_power = -50
+				ENDFIELD_lifeng_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 12 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_purrche } } } }
+			ENDFIELD_purrche_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_purrche_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_purrche } }
+					any_country = { any_character = { has_character_flag = endfield_purrche } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_purrche }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_purrche } }
+				add_political_power = -50
+				ENDFIELD_purrche_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 13 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_sweetpie } } } }
+			ENDFIELD_sweetpie_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_sweetpie_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_sweetpie } }
+					any_country = { any_character = { has_character_flag = endfield_sweetpie } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_sweetpie }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_sweetpie } }
+				add_political_power = -50
+				ENDFIELD_sweetpie_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 14 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_aurora } } } }
+			ENDFIELD_aurora_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_aurora_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_aurora } }
+					any_country = { any_character = { has_character_flag = endfield_aurora } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_aurora }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_aurora } }
+				add_political_power = -50
+				ENDFIELD_aurora_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 15 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_bounda } } } }
+			ENDFIELD_bounda_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_bounda_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_bounda } }
+					any_country = { any_character = { has_character_flag = endfield_bounda } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_bounda }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_bounda } }
+				add_political_power = -50
+				ENDFIELD_bounda_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 16 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_lizhiyan } } } }
+			ENDFIELD_lizhiyan_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_lizhiyan_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_lizhiyan } }
+					any_country = { any_character = { has_character_flag = endfield_lizhiyan } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_lizhiyan }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_lizhiyan } }
+				add_political_power = -50
+				ENDFIELD_lizhiyan_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 17 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_deepfin } } } }
+			ENDFIELD_deepfin_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_deepfin_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_deepfin } }
+					any_country = { any_character = { has_character_flag = endfield_deepfin } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_deepfin }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_deepfin } }
+				add_political_power = -50
+				ENDFIELD_deepfin_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 18 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_whiten } } } }
+			ENDFIELD_whiten_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_whiten_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_whiten } }
+					any_country = { any_character = { has_character_flag = endfield_whiten } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_whiten }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_whiten } }
+				add_political_power = -50
+				ENDFIELD_whiten_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 19 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_typhoea } } } }
+			ENDFIELD_typhoea_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_typhoea_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_typhoea } }
+					any_country = { any_character = { has_character_flag = endfield_typhoea } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_typhoea }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_typhoea } }
+				add_political_power = -50
+				ENDFIELD_typhoea_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 20 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_tangtang } } } }
+			ENDFIELD_tangtang_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_tangtang_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_tangtang } }
+					any_country = { any_character = { has_character_flag = endfield_tangtang } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_tangtang }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_tangtang } }
+				add_political_power = -50
+				ENDFIELD_tangtang_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 21 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_aglina } } } }
+			ENDFIELD_aglina_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_aglina_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_aglina } }
+					any_country = { any_character = { has_character_flag = endfield_aglina } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_aglina }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_aglina } }
+				add_political_power = -50
+				ENDFIELD_aglina_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 22 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_wolfgd } } } }
+			ENDFIELD_wolfgd_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_wolfgd_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_wolfgd } }
+					any_country = { any_character = { has_character_flag = endfield_wolfgd } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_wolfgd }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_wolfgd } }
+				add_political_power = -50
+				ENDFIELD_wolfgd_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 23 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_avywen } } } }
+			ENDFIELD_avywen_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_avywen_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_avywen } }
+					any_country = { any_character = { has_character_flag = endfield_avywen } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_avywen }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_avywen } }
+				add_political_power = -50
+				ENDFIELD_avywen_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 24 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_camille } } } }
+			ENDFIELD_camille_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_camille_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_camille } }
+					any_country = { any_character = { has_character_flag = endfield_camille } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_camille }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_camille } }
+				add_political_power = -50
+				ENDFIELD_camille_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 25 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_zhuangfy } } } }
+			ENDFIELD_zhuangfy_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_zhuangfy_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_zhuangfy } }
+					any_country = { any_character = { has_character_flag = endfield_zhuangfy } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_zhuangfy }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_zhuangfy } }
+				add_political_power = -50
+				ENDFIELD_zhuangfy_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 26 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_karin } } } }
+			ENDFIELD_karin_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_karin_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_karin } }
+					any_country = { any_character = { has_character_flag = endfield_karin } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_karin }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_karin } }
+				add_political_power = -50
+				ENDFIELD_karin_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 27 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_endmin } } } }
+			ENDFIELD_endmin_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_endmin_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_endmin } }
+					any_country = { any_character = { has_character_flag = endfield_endmin } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_endmin }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_endmin } }
+				add_political_power = -50
+				ENDFIELD_endmin_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 28 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_chen } } } }
+			ENDFIELD_chen_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_chen_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_chen } }
+					any_country = { any_character = { has_character_flag = endfield_chen } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_chen }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_chen } }
+				add_political_power = -50
+				ENDFIELD_chen_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 29 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_pograni } } } }
+			ENDFIELD_pograni_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_pograni_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_pograni } }
+					any_country = { any_character = { has_character_flag = endfield_pograni } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_pograni }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_pograni } }
+				add_political_power = -50
+				ENDFIELD_pograni_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 30 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_yvonne } } } }
+			ENDFIELD_yvonne_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_yvonne_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_yvonne } }
+					any_country = { any_character = { has_character_flag = endfield_yvonne } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_yvonne }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_yvonne } }
+				add_political_power = -50
+				ENDFIELD_yvonne_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 31 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_meurs } } } }
+			ENDFIELD_meurs_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_meurs_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_meurs } }
+					any_country = { any_character = { has_character_flag = endfield_meurs } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_meurs }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_meurs } }
+				add_political_power = -50
+				ENDFIELD_meurs_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 32 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_dapan } } } }
+			ENDFIELD_dapan_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_dapan_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_dapan } }
+					any_country = { any_character = { has_character_flag = endfield_dapan } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_dapan }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_dapan } }
+				add_political_power = -50
+				ENDFIELD_dapan_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 33 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_antal } } } }
+			ENDFIELD_antal_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_antal_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_antal } }
+					any_country = { any_character = { has_character_flag = endfield_antal } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_antal }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_antal } }
+				add_political_power = -50
+				ENDFIELD_antal_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 34 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_ikut } } } }
+			ENDFIELD_ikut_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_ikut_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_ikut } }
+					any_country = { any_character = { has_character_flag = endfield_ikut } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_ikut }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_ikut } }
+				add_political_power = -50
+				ENDFIELD_ikut_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 35 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_ardelia } } } }
+			ENDFIELD_ardelia_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_ardelia_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_ardelia } }
+					any_country = { any_character = { has_character_flag = endfield_ardelia } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_ardelia }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_ardelia } }
+				add_political_power = -50
+				ENDFIELD_ardelia_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 36 } }
+		if = {
+			limit = { NOT = { check_variable = { endfield_comp_endfield_tier > 0 } } }
+			set_variable = { endfield_comp_endfield_tier = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { endfield_comp_endfield_tier = 1 }
+				NOT = { has_political_power < 200 }
+			}
+			add_political_power = -200
+			set_variable = { endfield_comp_endfield_tier = 2 }
+			if = {
+				limit = { has_idea = endfield_company_endfield_t1 }
+				swap_ideas = {
+					remove_idea = endfield_company_endfield_t1
+					add_idea = endfield_company_endfield_t2
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { endfield_comp_endfield_tier = 2 }
+				NOT = { has_political_power < 200 }
+			}
+			add_political_power = -200
+			set_variable = { endfield_comp_endfield_tier = 3 }
+			if = {
+				limit = { has_idea = endfield_company_endfield_t2 }
+				swap_ideas = {
+					remove_idea = endfield_company_endfield_t2
+					add_idea = endfield_company_endfield_t3
+				}
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 37 } }
+		if = {
+			limit = { NOT = { check_variable = { endfield_comp_uwst_tier > 0 } } }
+			set_variable = { endfield_comp_uwst_tier = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { endfield_comp_uwst_tier = 1 }
+				NOT = { has_political_power < 200 }
+			}
+			add_political_power = -200
+			set_variable = { endfield_comp_uwst_tier = 2 }
+			if = {
+				limit = { has_idea = endfield_company_uwst_t1 }
+				swap_ideas = {
+					remove_idea = endfield_company_uwst_t1
+					add_idea = endfield_company_uwst_t2
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { endfield_comp_uwst_tier = 2 }
+				NOT = { has_political_power < 200 }
+			}
+			add_political_power = -200
+			set_variable = { endfield_comp_uwst_tier = 3 }
+			if = {
+				limit = { has_idea = endfield_company_uwst_t2 }
+				swap_ideas = {
+					remove_idea = endfield_company_uwst_t2
+					add_idea = endfield_company_uwst_t3
+				}
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 38 } }
+		if = {
+			limit = { NOT = { check_variable = { endfield_comp_tgcc_tier > 0 } } }
+			set_variable = { endfield_comp_tgcc_tier = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { endfield_comp_tgcc_tier = 1 }
+				NOT = { has_political_power < 200 }
+			}
+			add_political_power = -200
+			set_variable = { endfield_comp_tgcc_tier = 2 }
+			if = {
+				limit = { has_idea = endfield_company_tgcc_t1 }
+				swap_ideas = {
+					remove_idea = endfield_company_tgcc_t1
+					add_idea = endfield_company_tgcc_t2
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { endfield_comp_tgcc_tier = 2 }
+				NOT = { has_political_power < 200 }
+			}
+			add_political_power = -200
+			set_variable = { endfield_comp_tgcc_tier = 3 }
+			if = {
+				limit = { has_idea = endfield_company_tgcc_t2 }
+				swap_ideas = {
+					remove_idea = endfield_company_tgcc_t2
+					add_idea = endfield_company_tgcc_t3
+				}
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 39 } }
+		if = {
+			limit = { NOT = { check_variable = { endfield_comp_has_tier > 0 } } }
+			set_variable = { endfield_comp_has_tier = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { endfield_comp_has_tier = 1 }
+				NOT = { has_political_power < 200 }
+			}
+			add_political_power = -200
+			set_variable = { endfield_comp_has_tier = 2 }
+			if = {
+				limit = { has_idea = endfield_company_has_t1 }
+				swap_ideas = {
+					remove_idea = endfield_company_has_t1
+					add_idea = endfield_company_has_t2
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { endfield_comp_has_tier = 2 }
+				NOT = { has_political_power < 200 }
+			}
+			add_political_power = -200
+			set_variable = { endfield_comp_has_tier = 3 }
+			if = {
+				limit = { has_idea = endfield_company_has_t2 }
+				swap_ideas = {
+					remove_idea = endfield_company_has_t2
+					add_idea = endfield_company_has_t3
+				}
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 40 } }
+		if = {
+			limit = { NOT = { check_variable = { endfield_comp_iron_oath_tier > 0 } } }
+			set_variable = { endfield_comp_iron_oath_tier = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { endfield_comp_iron_oath_tier = 1 }
+				NOT = { has_political_power < 200 }
+			}
+			add_political_power = -200
+			set_variable = { endfield_comp_iron_oath_tier = 2 }
+			if = {
+				limit = { has_idea = endfield_company_iron_oath_t1 }
+				swap_ideas = {
+					remove_idea = endfield_company_iron_oath_t1
+					add_idea = endfield_company_iron_oath_t2
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { endfield_comp_iron_oath_tier = 2 }
+				NOT = { has_political_power < 200 }
+			}
+			add_political_power = -200
+			set_variable = { endfield_comp_iron_oath_tier = 3 }
+			if = {
+				limit = { has_idea = endfield_company_iron_oath_t2 }
+				swap_ideas = {
+					remove_idea = endfield_company_iron_oath_t2
+					add_idea = endfield_company_iron_oath_t3
+				}
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 41 } }
+		if = {
+			limit = { NOT = { check_variable = { endfield_comp_rhodes_tier > 0 } } }
+			set_variable = { endfield_comp_rhodes_tier = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { endfield_comp_rhodes_tier = 1 }
+				NOT = { has_political_power < 200 }
+			}
+			add_political_power = -200
+			set_variable = { endfield_comp_rhodes_tier = 2 }
+			if = {
+				limit = { has_idea = endfield_company_rhodes_t1 }
+				swap_ideas = {
+					remove_idea = endfield_company_rhodes_t1
+					add_idea = endfield_company_rhodes_t2
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { endfield_comp_rhodes_tier = 2 }
+				NOT = { has_political_power < 200 }
+			}
+			add_political_power = -200
+			set_variable = { endfield_comp_rhodes_tier = 3 }
+			if = {
+				limit = { has_idea = endfield_company_rhodes_t2 }
+				swap_ideas = {
+					remove_idea = endfield_company_rhodes_t2
+					add_idea = endfield_company_rhodes_t3
+				}
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 42 } }
+		if = {
+			limit = { NOT = { check_variable = { endfield_comp_seshqa_tier > 0 } } }
+			set_variable = { endfield_comp_seshqa_tier = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { endfield_comp_seshqa_tier = 1 }
+				NOT = { has_political_power < 200 }
+			}
+			add_political_power = -200
+			set_variable = { endfield_comp_seshqa_tier = 2 }
+			if = {
+				limit = { has_idea = endfield_company_seshqa_t1 }
+				swap_ideas = {
+					remove_idea = endfield_company_seshqa_t1
+					add_idea = endfield_company_seshqa_t2
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { endfield_comp_seshqa_tier = 2 }
+				NOT = { has_political_power < 200 }
+			}
+			add_political_power = -200
+			set_variable = { endfield_comp_seshqa_tier = 3 }
+			if = {
+				limit = { has_idea = endfield_company_seshqa_t2 }
+				swap_ideas = {
+					remove_idea = endfield_company_seshqa_t2
+					add_idea = endfield_company_seshqa_t3
+				}
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 43 } }
+		if = {
+			limit = { NOT = { check_variable = { endfield_comp_silent_order_tier > 0 } } }
+			set_variable = { endfield_comp_silent_order_tier = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { endfield_comp_silent_order_tier = 1 }
+				NOT = { has_political_power < 200 }
+			}
+			add_political_power = -200
+			set_variable = { endfield_comp_silent_order_tier = 2 }
+			if = {
+				limit = { has_idea = endfield_company_silent_order_t1 }
+				swap_ideas = {
+					remove_idea = endfield_company_silent_order_t1
+					add_idea = endfield_company_silent_order_t2
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { endfield_comp_silent_order_tier = 2 }
+				NOT = { has_political_power < 200 }
+			}
+			add_political_power = -200
+			set_variable = { endfield_comp_silent_order_tier = 3 }
+			if = {
+				limit = { has_idea = endfield_company_silent_order_t2 }
+				swap_ideas = {
+					remove_idea = endfield_company_silent_order_t2
+					add_idea = endfield_company_silent_order_t3
+				}
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 44 } }
+		if = {
+			limit = { NOT = { check_variable = { endfield_comp_hannabt_tier > 0 } } }
+			set_variable = { endfield_comp_hannabt_tier = 1 }
+		}
+		else_if = {
+			limit = {
+				check_variable = { endfield_comp_hannabt_tier = 1 }
+				NOT = { has_political_power < 200 }
+			}
+			add_political_power = -200
+			set_variable = { endfield_comp_hannabt_tier = 2 }
+			if = {
+				limit = { has_idea = endfield_company_hannabt_t1 }
+				swap_ideas = {
+					remove_idea = endfield_company_hannabt_t1
+					add_idea = endfield_company_hannabt_t2
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				check_variable = { endfield_comp_hannabt_tier = 2 }
+				NOT = { has_political_power < 200 }
+			}
+			add_political_power = -200
+			set_variable = { endfield_comp_hannabt_tier = 3 }
+			if = {
+				limit = { has_idea = endfield_company_hannabt_t2 }
+				swap_ideas = {
+					remove_idea = endfield_company_hannabt_t2
+					add_idea = endfield_company_hannabt_t3
+				}
+			}
+		}
+	}
+	ENDFIELD_recruit_gui_refresh = yes
+}

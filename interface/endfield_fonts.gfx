@@ -1,0 +1,124 @@
+bitmapfonts = {
+	bitmapfont = {
+		name = "endfield_ink_16b"
+		fontfiles = {
+			"gfx/fonts/cg_18b"
+			"gfx/fonts/hoi_16tooltip3"
+		}
+		color = 0xff111827
+
+		textcolors = {
+			G = { 0 150 140 }
+			R = { 210 38 38 }
+			Y = { 176 114 0 }
+			H = { 176 114 0 }
+			O = { 210 85 20 }
+			K = { 17 24 39 }
+			M = { 102 113 126 }
+			T = { 17 24 39 }
+			W = { 255 255 255 }
+		}
+	}
+
+	bitmapfont_override = {
+		name = "endfield_ink_16b"
+		fontfiles = {
+			"gfx/fonts/chinese/cg_18b_1of4EX"
+			"gfx/fonts/chinese/cg_18b_2of4EX"
+			"gfx/fonts/chinese/cg_18b_3of4EX"
+			"gfx/fonts/chinese/cg_18b_4of4EX"
+		}
+		languages = { "l_simp_chinese" }
+	}
+
+	bitmapfont = {
+		name = "endfield_ink_14"
+		fontfiles = {
+			"gfx/fonts/hoi_18"
+			"gfx/fonts/hoi_18_cryllic"
+		}
+		color = 0xff161f2c
+
+		textcolors = {
+			G = { 0 148 138 }
+			R = { 210 38 38 }
+			Y = { 176 114 0 }
+			H = { 176 114 0 }
+			O = { 210 85 20 }
+			K = { 17 24 39 }
+			M = { 102 113 126 }
+			T = { 22 31 44 }
+			W = { 255 255 255 }
+		}
+	}
+
+	bitmapfont_override = {
+		name = "endfield_ink_14"
+		fontfiles = {
+			"gfx/fonts/chinese/hoi_18_1of4"
+			"gfx/fonts/chinese/hoi_18_2of4"
+			"gfx/fonts/chinese/hoi_18_3of4"
+			"gfx/fonts/chinese/hoi_18_4of4"
+		}
+		languages = { "l_simp_chinese" }
+	}
+
+	bitmapfont = {
+		name = "endfield_amber_14"
+		fontfiles = {
+			"gfx/fonts/hoi_18"
+			"gfx/fonts/hoi_18_cryllic"
+		}
+		color = 0xff784f00
+
+		textcolors = {
+			G = { 0 148 138 }
+			R = { 210 38 38 }
+			Y = { 120 79 0 }
+			H = { 120 79 0 }
+			K = { 17 24 39 }
+			M = { 102 113 126 }
+			T = { 120 79 0 }
+			W = { 255 255 255 }
+		}
+	}
+
+	bitmapfont_override = {
+		name = "endfield_amber_14"
+		fontfiles = {
+			"gfx/fonts/chinese/hoi_18_1of4"
+			"gfx/fonts/chinese/hoi_18_2of4"
+			"gfx/fonts/chinese/hoi_18_3of4"
+			"gfx/fonts/chinese/hoi_18_4of4"
+		}
+		languages = { "l_simp_chinese" }
+	}
+
+	bitmapfont = {
+		name = "endfield_muted_12"
+		path = "gfx/fonts/Arial12"
+		color = 0xff525d6b
+
+		textcolors = {
+			G = { 0 148 138 }
+			R = { 210 38 38 }
+			Y = { 176 114 0 }
+			H = { 176 114 0 }
+			K = { 17 24 39 }
+			M = { 102 113 126 }
+			T = { 82 93 107 }
+			W = { 255 255 255 }
+		}
+	}
+
+	bitmapfont_override = {
+		name = "endfield_muted_12"
+		fontfiles = {
+			"gfx/fonts/chinese/Arial12_1of4"
+			"gfx/fonts/chinese/Arial12_2of4"
+			"gfx/fonts/chinese/Arial12_3of4"
+			"gfx/fonts/chinese/Arial12_4of4"
+		}
+		languages = { "l_simp_chinese" }
+	}
+}

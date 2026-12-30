@@ -1,0 +1,538 @@
+ideas = {
+	industrial_concern = {
+		endfield_company_endfield_t1 = {
+			picture = endfield_company_endfield
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				NOT = { check_variable = { endfield_comp_endfield_tier > 1 } }
+			}
+			available = {
+				custom_trigger_tooltip = {
+					tooltip = endfield_company_need_recruit_tt
+					check_variable = { endfield_comp_endfield_tier > 0 }
+				}
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.10
+				electronics = 0.10
+			}
+			traits = { endfield_company_endfield_trait_t1 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_endfield_t2 = {
+			picture = endfield_company_endfield
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				check_variable = { endfield_comp_endfield_tier = 2 }
+			}
+			available = {
+				check_variable = { endfield_comp_endfield_tier > 1 }
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.15
+				electronics = 0.15
+			}
+			traits = { endfield_company_endfield_trait_t2 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_endfield_t3 = {
+			picture = endfield_company_endfield
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				check_variable = { endfield_comp_endfield_tier = 3 }
+			}
+			available = {
+				check_variable = { endfield_comp_endfield_tier > 2 }
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.20
+				electronics = 0.20
+			}
+			traits = { endfield_company_endfield_trait_t3 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_uwst_t1 = {
+			picture = endfield_company_uwst
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				NOT = { check_variable = { endfield_comp_uwst_tier > 1 } }
+			}
+			available = {
+				custom_trigger_tooltip = {
+					tooltip = endfield_company_need_recruit_tt
+					check_variable = { endfield_comp_uwst_tier > 0 }
+				}
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.15
+			}
+			traits = { endfield_company_uwst_trait_t1 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_uwst_t2 = {
+			picture = endfield_company_uwst
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				check_variable = { endfield_comp_uwst_tier = 2 }
+			}
+			available = {
+				check_variable = { endfield_comp_uwst_tier > 1 }
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.20
+			}
+			traits = { endfield_company_uwst_trait_t2 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_uwst_t3 = {
+			picture = endfield_company_uwst
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				check_variable = { endfield_comp_uwst_tier = 3 }
+			}
+			available = {
+				check_variable = { endfield_comp_uwst_tier > 2 }
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.25
+			}
+			traits = { endfield_company_uwst_trait_t3 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_tgcc_t1 = {
+			picture = endfield_company_tgcc
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				NOT = { check_variable = { endfield_comp_tgcc_tier > 1 } }
+			}
+			available = {
+				custom_trigger_tooltip = {
+					tooltip = endfield_company_need_recruit_tt
+					check_variable = { endfield_comp_tgcc_tier > 0 }
+				}
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.10
+			}
+			traits = { endfield_company_tgcc_trait_t1 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_tgcc_t2 = {
+			picture = endfield_company_tgcc
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				check_variable = { endfield_comp_tgcc_tier = 2 }
+			}
+			available = {
+				check_variable = { endfield_comp_tgcc_tier > 1 }
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.15
+			}
+			traits = { endfield_company_tgcc_trait_t2 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_tgcc_t3 = {
+			picture = endfield_company_tgcc
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				check_variable = { endfield_comp_tgcc_tier = 3 }
+			}
+			available = {
+				check_variable = { endfield_comp_tgcc_tier > 2 }
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.20
+			}
+			traits = { endfield_company_tgcc_trait_t3 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_has_t1 = {
+			picture = endfield_company_has
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				NOT = { check_variable = { endfield_comp_has_tier > 1 } }
+			}
+			available = {
+				custom_trigger_tooltip = {
+					tooltip = endfield_company_need_recruit_tt
+					check_variable = { endfield_comp_has_tier > 0 }
+				}
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				electronics = 0.15
+				synth_resources = 0.10
+				nuclear = 0.10
+			}
+			traits = { endfield_company_has_trait_t1 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_has_t2 = {
+			picture = endfield_company_has
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				check_variable = { endfield_comp_has_tier = 2 }
+			}
+			available = {
+				check_variable = { endfield_comp_has_tier > 1 }
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				electronics = 0.20
+				synth_resources = 0.15
+				nuclear = 0.15
+			}
+			traits = { endfield_company_has_trait_t2 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_has_t3 = {
+			picture = endfield_company_has
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				check_variable = { endfield_comp_has_tier = 3 }
+			}
+			available = {
+				check_variable = { endfield_comp_has_tier > 2 }
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				electronics = 0.25
+				synth_resources = 0.20
+				nuclear = 0.20
+			}
+			traits = { endfield_company_has_trait_t3 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_iron_oath_t1 = {
+			picture = endfield_company_iron_oath
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				NOT = { check_variable = { endfield_comp_iron_oath_tier > 1 } }
+			}
+			available = {
+				custom_trigger_tooltip = {
+					tooltip = endfield_company_need_recruit_tt
+					check_variable = { endfield_comp_iron_oath_tier > 0 }
+				}
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				armor = 0.10
+				artillery = 0.10
+				infantry_weapons = 0.10
+			}
+			traits = { endfield_company_iron_oath_trait_t1 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_iron_oath_t2 = {
+			picture = endfield_company_iron_oath
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				check_variable = { endfield_comp_iron_oath_tier = 2 }
+			}
+			available = {
+				check_variable = { endfield_comp_iron_oath_tier > 1 }
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				armor = 0.15
+				artillery = 0.15
+				infantry_weapons = 0.15
+			}
+			traits = { endfield_company_iron_oath_trait_t2 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_iron_oath_t3 = {
+			picture = endfield_company_iron_oath
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				check_variable = { endfield_comp_iron_oath_tier = 3 }
+			}
+			available = {
+				check_variable = { endfield_comp_iron_oath_tier > 2 }
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				armor = 0.20
+				artillery = 0.20
+				infantry_weapons = 0.20
+			}
+			traits = { endfield_company_iron_oath_trait_t3 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_rhodes_t1 = {
+			picture = endfield_company_rhodes
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				NOT = { check_variable = { endfield_comp_rhodes_tier > 1 } }
+			}
+			available = {
+				custom_trigger_tooltip = {
+					tooltip = endfield_company_need_recruit_tt
+					check_variable = { endfield_comp_rhodes_tier > 0 }
+				}
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				support_tech = 0.15
+				infantry_weapons = 0.10
+			}
+			traits = { endfield_company_rhodes_trait_t1 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_rhodes_t2 = {
+			picture = endfield_company_rhodes
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				check_variable = { endfield_comp_rhodes_tier = 2 }
+			}
+			available = {
+				check_variable = { endfield_comp_rhodes_tier > 1 }
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				support_tech = 0.20
+				infantry_weapons = 0.15
+			}
+			traits = { endfield_company_rhodes_trait_t2 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_rhodes_t3 = {
+			picture = endfield_company_rhodes
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				check_variable = { endfield_comp_rhodes_tier = 3 }
+			}
+			available = {
+				check_variable = { endfield_comp_rhodes_tier > 2 }
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				support_tech = 0.25
+				infantry_weapons = 0.20
+			}
+			traits = { endfield_company_rhodes_trait_t3 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_seshqa_t1 = {
+			picture = endfield_company_seshqa
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				NOT = { check_variable = { endfield_comp_seshqa_tier > 1 } }
+			}
+			available = {
+				custom_trigger_tooltip = {
+					tooltip = endfield_company_need_recruit_tt
+					check_variable = { endfield_comp_seshqa_tier > 0 }
+				}
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				air_equipment = 0.12
+			}
+			traits = { endfield_company_seshqa_trait_t1 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_seshqa_t2 = {
+			picture = endfield_company_seshqa
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				check_variable = { endfield_comp_seshqa_tier = 2 }
+			}
+			available = {
+				check_variable = { endfield_comp_seshqa_tier > 1 }
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				air_equipment = 0.18
+			}
+			traits = { endfield_company_seshqa_trait_t2 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_seshqa_t3 = {
+			picture = endfield_company_seshqa
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				check_variable = { endfield_comp_seshqa_tier = 3 }
+			}
+			available = {
+				check_variable = { endfield_comp_seshqa_tier > 2 }
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				air_equipment = 0.25
+			}
+			traits = { endfield_company_seshqa_trait_t3 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_silent_order_t1 = {
+			picture = endfield_company_silent_order
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				NOT = { check_variable = { endfield_comp_silent_order_tier > 1 } }
+			}
+			available = {
+				custom_trigger_tooltip = {
+					tooltip = endfield_company_need_recruit_tt
+					check_variable = { endfield_comp_silent_order_tier > 0 }
+				}
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				electronics = 0.15
+			}
+			traits = { endfield_company_silent_order_trait_t1 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_silent_order_t2 = {
+			picture = endfield_company_silent_order
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				check_variable = { endfield_comp_silent_order_tier = 2 }
+			}
+			available = {
+				check_variable = { endfield_comp_silent_order_tier > 1 }
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				electronics = 0.22
+			}
+			traits = { endfield_company_silent_order_trait_t2 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_silent_order_t3 = {
+			picture = endfield_company_silent_order
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				check_variable = { endfield_comp_silent_order_tier = 3 }
+			}
+			available = {
+				check_variable = { endfield_comp_silent_order_tier > 2 }
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				electronics = 0.30
+			}
+			traits = { endfield_company_silent_order_trait_t3 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_hannabt_t1 = {
+			picture = endfield_company_hannabt
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				NOT = { check_variable = { endfield_comp_hannabt_tier > 1 } }
+			}
+			available = {
+				custom_trigger_tooltip = {
+					tooltip = endfield_company_need_recruit_tt
+					check_variable = { endfield_comp_hannabt_tier > 0 }
+				}
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.10
+				support_tech = 0.10
+			}
+			traits = { endfield_company_hannabt_trait_t1 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_hannabt_t2 = {
+			picture = endfield_company_hannabt
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				check_variable = { endfield_comp_hannabt_tier = 2 }
+			}
+			available = {
+				check_variable = { endfield_comp_hannabt_tier > 1 }
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.15
+				support_tech = 0.15
+			}
+			traits = { endfield_company_hannabt_trait_t2 }
+			ai_will_do = { factor = 0 }
+		}
+		endfield_company_hannabt_t3 = {
+			picture = endfield_company_hannabt
+			allowed = { always = yes }
+			visible = {
+				is_ai = no
+				check_variable = { endfield_comp_hannabt_tier = 3 }
+			}
+			available = {
+				check_variable = { endfield_comp_hannabt_tier > 2 }
+			}
+			cost = 100
+			removal_cost = 10
+			research_bonus = {
+				industry = 0.20
+				support_tech = 0.20
+			}
+			traits = { endfield_company_hannabt_trait_t3 }
+			ai_will_do = { factor = 0 }
+		}
+	}
+}

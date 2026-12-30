@@ -1,0 +1,54 @@
+spriteTypes = {
+
+	spriteType = {
+		name = "GFX_endfield_perlica_leader"
+		texturefile = "gfx/leaders/endfield/chr_0004_pelica.dds"
+	}
+	spriteType = {
+		name = "GFX_endfield_perlica_small"
+		texturefile = "gfx/leaders/endfield/chr_0004_pelica_small.dds"
+	}
+	spriteType = {
+		name = "GFX_endfield_perlica_advisor"
+		texturefile = "gfx/ideas/endfield/chr_0004_pelica.dds"
+	}
+
+	# 将领 / 元帅特质图标：3 个特质 × 3 档，全部来自佩丽卡 Wiki 技能图标。
+	spriteType = {
+		name = "GFX_trait_endfield_perlica_general_oversight_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_perlica_general_oversight_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_perlica_general_oversight_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_perlica_general_oversight_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_perlica_general_oversight_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_perlica_general_oversight_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_perlica_general_crisis_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_perlica_general_crisis_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_perlica_general_crisis_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_perlica_general_crisis_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_perlica_general_crisis_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_perlica_general_crisis_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_perlica_general_orbital_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_perlica_general_orbital_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_perlica_general_orbital_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_perlica_general_orbital_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_perlica_general_orbital_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_perlica_general_orbital_t5.dds"
+	}
+
+}

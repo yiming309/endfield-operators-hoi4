@@ -1,0 +1,340 @@
+guiTypes = {
+	containerWindowType = {
+		name = "endfield_recruit_gui"
+		position = { x = -530 y = -395 }
+		size = { width = 1060 height = 790 }
+		fade_time = 220
+		fade_type = linear
+		orientation = CENTER
+		moveable = yes
+		background = {
+			name = "Background"
+			spriteType = GFX_endfield_recruit_bg_window
+		}
+		instantTextBoxType = {
+			name = "endfield_recruit_gui_title"
+			position = { x = 62 y = 16 }
+			font = "endfield_ink_16b"
+			text = "endfield_recruit_gui_title"
+			maxWidth = 216 maxHeight = 24 format = left
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "endfield_recruit_help_btn"
+			position = { x = 704 y = 11 }
+			spriteType = GFX_endfield_recruit_btn_cyan_100x30
+			buttonText = "endfield_recruit_help_btn"
+			buttonFont = "endfield_ink_14"
+			format = center
+			pdx_tooltip = "endfield_recruit_help_btn_tooltip"
+		}
+		buttonType = {
+			name = "endfield_recruit_admin_portrait_btn"
+			position = { x = 816 y = 11 }
+			spriteType = GFX_endfield_recruit_btn_admin_180x30
+			buttonText = "endfield_recruit_admin_portrait_btn_text"
+			buttonFont = "endfield_ink_14"
+			format = center
+			pdx_tooltip = "endfield_recruit_admin_portrait_btn_tooltip"
+		}
+		buttonType = {
+			name = "endfield_recruit_gui_close_btn"
+			position = { x = 1012 y = 11 }
+			spriteType = GFX_endfield_recruit_close
+			shortcut = "ESCAPE" clicksound = click_close
+		}
+
+		# 8 Filter Pills inside diagonal-hatched filter bar (3-layer draw: pill -> active yellow fill -> dark ink label)
+		buttonType = {
+			name = "endfield_recruit_filter_all_btn"
+			position = { x = 28 y = 63 }
+			spriteType = GFX_endfield_recruit_tab_btn
+		}
+		iconType = {
+			name = "endfield_recruit_tab_active_0"
+			position = { x = 28 y = 63 }
+			spriteType = GFX_endfield_recruit_tab_active
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "endfield_recruit_tab_label_0"
+			position = { x = 36 y = 70 }
+			font = "endfield_ink_14"
+			text = "endfield_recruit_filter_all"
+			maxWidth = 106 maxHeight = 18 format = center
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "endfield_recruit_filter_government_btn"
+			position = { x = 154 y = 63 }
+			spriteType = GFX_endfield_recruit_tab_btn
+		}
+		iconType = {
+			name = "endfield_recruit_tab_active_1"
+			position = { x = 154 y = 63 }
+			spriteType = GFX_endfield_recruit_tab_active
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "endfield_recruit_tab_label_1"
+			position = { x = 162 y = 70 }
+			font = "endfield_ink_14"
+			text = "endfield_recruit_filter_government"
+			maxWidth = 106 maxHeight = 18 format = center
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "endfield_recruit_filter_army_btn"
+			position = { x = 280 y = 63 }
+			spriteType = GFX_endfield_recruit_tab_btn
+		}
+		iconType = {
+			name = "endfield_recruit_tab_active_2"
+			position = { x = 280 y = 63 }
+			spriteType = GFX_endfield_recruit_tab_active
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "endfield_recruit_tab_label_2"
+			position = { x = 288 y = 70 }
+			font = "endfield_ink_14"
+			text = "endfield_recruit_filter_army"
+			maxWidth = 106 maxHeight = 18 format = center
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "endfield_recruit_filter_navy_btn"
+			position = { x = 406 y = 63 }
+			spriteType = GFX_endfield_recruit_tab_btn
+		}
+		iconType = {
+			name = "endfield_recruit_tab_active_3"
+			position = { x = 406 y = 63 }
+			spriteType = GFX_endfield_recruit_tab_active
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "endfield_recruit_tab_label_3"
+			position = { x = 414 y = 70 }
+			font = "endfield_ink_14"
+			text = "endfield_recruit_filter_navy"
+			maxWidth = 106 maxHeight = 18 format = center
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "endfield_recruit_filter_air_btn"
+			position = { x = 532 y = 63 }
+			spriteType = GFX_endfield_recruit_tab_btn
+		}
+		iconType = {
+			name = "endfield_recruit_tab_active_4"
+			position = { x = 532 y = 63 }
+			spriteType = GFX_endfield_recruit_tab_active
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "endfield_recruit_tab_label_4"
+			position = { x = 540 y = 70 }
+			font = "endfield_ink_14"
+			text = "endfield_recruit_filter_air"
+			maxWidth = 106 maxHeight = 18 format = center
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "endfield_recruit_filter_high_btn"
+			position = { x = 658 y = 63 }
+			spriteType = GFX_endfield_recruit_tab_btn
+		}
+		iconType = {
+			name = "endfield_recruit_tab_active_5"
+			position = { x = 658 y = 63 }
+			spriteType = GFX_endfield_recruit_tab_active
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "endfield_recruit_tab_label_5"
+			position = { x = 666 y = 70 }
+			font = "endfield_ink_14"
+			text = "endfield_recruit_filter_high"
+			maxWidth = 106 maxHeight = 18 format = center
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "endfield_recruit_filter_theorist_btn"
+			position = { x = 784 y = 63 }
+			spriteType = GFX_endfield_recruit_tab_btn
+		}
+		iconType = {
+			name = "endfield_recruit_tab_active_6"
+			position = { x = 784 y = 63 }
+			spriteType = GFX_endfield_recruit_tab_active
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "endfield_recruit_tab_label_6"
+			position = { x = 792 y = 70 }
+			font = "endfield_ink_14"
+			text = "endfield_recruit_filter_theorist"
+			maxWidth = 106 maxHeight = 18 format = center
+			alwaystransparent = yes
+		}
+
+		buttonType = {
+			name = "endfield_recruit_filter_company_btn"
+			position = { x = 910 y = 63 }
+			spriteType = GFX_endfield_recruit_tab_btn
+		}
+		iconType = {
+			name = "endfield_recruit_tab_active_7"
+			position = { x = 910 y = 63 }
+			spriteType = GFX_endfield_recruit_tab_active
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "endfield_recruit_tab_label_7"
+			position = { x = 918 y = 70 }
+			font = "endfield_ink_14"
+			text = "endfield_recruit_filter_company"
+			maxWidth = 106 maxHeight = 18 format = center
+			alwaystransparent = yes
+		}
+
+		containerWindowType = {
+			name = "endfield_recruit_detail_panel"
+			position = { x = 20 y = 105 }
+			size = { width = 1020 height = 102 }
+			background = {
+				name = "Background"
+				spriteType = GFX_endfield_recruit_detail_panel
+			}
+			instantTextBoxType = {
+				name = "endfield_recruit_detail_label"
+				position = { x = 100 y = 7 }
+				font = "endfield_muted_12"
+				text = "endfield_recruit_detail_label"
+				maxWidth = 110 maxHeight = 18 format = left
+				alwaystransparent = yes
+			}
+			instantTextBoxType = {
+				name = "endfield_recruit_detail_hint"
+				position = { x = 720 y = 7 }
+				font = "endfield_muted_12"
+				text = "endfield_recruit_detail_hint"
+				maxWidth = 282 maxHeight = 18 format = right
+				alwaystransparent = yes
+			}
+			instantTextBoxType = {
+				name = "endfield_recruit_detail_name"
+				position = { x = 18 y = 32 }
+				font = "endfield_ink_16b"
+				text = "endfield_recruit_detail_name"
+				maxWidth = 262 maxHeight = 22 format = left
+				alwaystransparent = yes
+			}
+			instantTextBoxType = {
+				name = "endfield_recruit_detail_role"
+				position = { x = 292 y = 34 }
+				font = "endfield_amber_14"
+				text = "endfield_recruit_detail_role"
+				maxWidth = 372 maxHeight = 20 format = left
+				alwaystransparent = yes
+			}
+			instantTextBoxType = {
+				name = "endfield_recruit_detail_bio"
+				position = { x = 18 y = 58 }
+				font = "endfield_ink_14"
+				text = "endfield_recruit_detail_bio"
+				maxWidth = 980 maxHeight = 40 format = left
+				alwaystransparent = yes
+			}
+		}
+
+		containerWindowType = {
+			name = "endfield_recruit_grid_container"
+			position = { x = 20 y = 213 }
+			size = { width = 1020 height = 552 }
+			margin = { top = 10 left = 13 bottom = 10 right = 22 }
+			verticalScrollbar = right_vertical_slider
+			background = {
+				name = "Background"
+				spriteType = GFX_endfield_recruit_bg_panel
+			}
+			gridBoxType = {
+				name = "endfield_recruit_grid"
+				position = { x = 0 y = 0 }
+				size = { width = 163 height = 260 }
+				slotsize = { width = 163 height = 260 }
+				max_slots_horizontal = 6
+			}
+		}
+	}
+
+	containerWindowType = {
+		name = "endfield_recruit_entry"
+		position = { x = 0 y = 0 }
+		size = { width = 163 height = 260 }
+		iconType = {
+			name = "endfield_recruit_entry_bg"
+			position = { x = 4 y = 4 }
+			spriteType = GFX_endfield_recruit_card_bg
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "endfield_recruit_entry_portrait_btn"
+			position = { x = 26 y = 13 }
+			scale = 0.7
+			spriteType = GFX_endfield_recruit_portrait_0
+			pdx_tooltip = "endfield_recruit_portrait_btn_tt"
+		}
+		iconType = {
+			name = "endfield_recruit_entry_frame"
+			position = { x = 24 y = 11 }
+			spriteType = GFX_endfield_recruit_card_frame
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "endfield_recruit_entry_name"
+			position = { x = 9 y = 167 }
+			font = "endfield_ink_16b"
+			text = "endfield_recruit_entry_name"
+			maxWidth = 144 maxHeight = 20 format = center
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "endfield_recruit_entry_role"
+			position = { x = 14 y = 190 }
+			font = "endfield_muted_12"
+			text = "endfield_recruit_entry_role"
+			maxWidth = 136 maxHeight = 16 format = center
+			alwaystransparent = yes
+		}
+		instantTextBoxType = {
+			name = "endfield_recruit_entry_status"
+			position = { x = 9 y = 208 }
+			font = "endfield_ink_14"
+			text = "endfield_recruit_entry_status"
+			maxWidth = 144 maxHeight = 18 format = center
+			alwaystransparent = yes
+		}
+		buttonType = {
+			name = "endfield_recruit_entry_recruit_btn"
+			position = { x = 18 y = 225 }
+			spriteType = GFX_endfield_recruit_btn_gold_100x30
+			pdx_tooltip = "endfield_recruit_action_btn_tt"
+		}
+		instantTextBoxType = {
+			name = "endfield_recruit_entry_btn_label"
+			position = { x = 22 y = 228 }
+			font = "hoi_16mbs"
+			text = "endfield_recruit_entry_btn_label"
+			maxWidth = 120 maxHeight = 20 format = center
+			alwaystransparent = yes
+		}
+	}
+}

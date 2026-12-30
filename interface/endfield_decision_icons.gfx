@@ -1,0 +1,9 @@
+spriteTypes = {
+	spriteType = { name = "GFX_decision_category_endfield_roster" textureFile = "gfx/interface/decisions/endfield_category_roster.dds" }
+	spriteType = { name = "GFX_decision_category_endfield_recruit_gui" textureFile = "gfx/interface/decisions/endfield_category_recruit_gui.dds" }
+	spriteType = { name = "GFX_decision_icon_endfield_recruit" textureFile = "gfx/interface/decisions/endfield_decision_recruit.dds" }
+	spriteType = { name = "GFX_decision_icon_endfield_unlock" textureFile = "gfx/interface/decisions/endfield_decision_unlock.dds" }
+	spriteType = { name = "GFX_decision_icon_endfield_gui" textureFile = "gfx/interface/decisions/endfield_decision_gui.dds" }
+	spriteType = { name = "GFX_decision_cat_picture_endfield_recruit" textureFile = "gfx/interface/decisions/endfield_cat_picture_recruit.dds" }
+	spriteType = { name = "GFX_decision_cat_picture_endfield_roster" textureFile = "gfx/interface/decisions/endfield_cat_picture_roster.dds" }
+}

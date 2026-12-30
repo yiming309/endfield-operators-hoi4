@@ -1,0 +1,10 @@
+spriteTypes = {
+
+	# 覆盖原版 GFX_idea_traits_strip：原版 1-18 帧 + 佩丽卡 19 帧 + 其他 35 名干员 20-54 帧。
+	SpriteType = {
+		name = "GFX_idea_traits_strip"
+		texturefile = "gfx/interface/ideas/endfield_idea_traits_strip.dds"
+		noOfFrames = 54
+	}
+
+}

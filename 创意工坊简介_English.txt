@@ -1,0 +1,42 @@
+Endfield Operators: Generals & Cabinet
+
+A fan-made Hearts of Iron IV character pack featuring 36 operators from Arknights: Endfield — Perlica plus 35 other operators. It works for any player country: no END tag, no host mod required.
+
+Cabinet roles (6 operators each):
+- Government Advisors: Perlica, Wulfa, Si, Liino, Mimino, Seraph
+- Army Advisors: Minghe, Mifu, Lastrite, Laevat, Lifeng, Azrila
+- Navy Advisors: Deepfin, Aurora, Sweetpie, Lizhiyan, Bounda, Purrche
+- Air Advisors: Typhoea, Tangtang, Avywen, Aglina, Wolfgd, Whiten
+- High Command: Endmin (Administrator), Pograni, Zhuangfy, Karin, Camille, Chen
+- Theorists: Yvonne, Ardelia, Dapan, Antal, Ikut, Meurs
+
+Gameplay:
+- Recruit an operator as a general for 0 PP, unlock their advisor qualification for 50 PP, and appoint them to their cabinet role for 100 PP.
+- Each operator has 1 cabinet trait and 3 general traits, each with I/II/III tiers. Traits upgrade at general level 3 and 5.
+- While appointed as an advisor, the operator gains 6/9/12 general XP per day (I/II/III). Army/navy/air advisors also grant the matching branch experience.
+- Land generals use the four standard stats: Attack, Defense, Planning, Logistics. Traits use multi-modifier packages instead of direct stat increases.
+- The six army advisors specialize by unit type: Minghe (infantry/armor), Mifu (infantry/mechanized), Lastrite (armor/motorized), Laevat (artillery/infantry), Lifeng (motorized/mechanized), Azrila (mechanized/armor).
+- Non-Perlica government advisors use 15%/20%/30% for percentage modifiers at tiers I/II/III; count/flat modifiers such as volunteer size and decryption power keep their original values.
+- Perlica uses weekly stability and war support (+0.20/0.30/0.40), daily political power gain (+0.20/0.30/0.40), and production efficiency cap (+10%/15%/20%).
+- Perlica is integrated into the main roster; she no longer has a separate decision category.
+- All 36 operators have profiles sourced from the Endfield Talos Wiki. Click a portrait in the recruitment window to view the operator's qualification and profile.
+- The recruitment window, cards, buttons, decision/category icons, and 65x67 framed cabinet portraits are custom Endfield-style assets.
+
+Interface:
+- Open the recruitment window from the "Endfield: Operator Recruitment" decision category.
+- The top-right Help button explains trait upgrades and advisor XP; the administrator portrait-switch button is also there.
+- The "Endfield: Operator Roster" category contains direct recruitment, qualification unlock, and recall decisions.
+
+Compatibility:
+- 1.1 adds load-order dependencies on 【OMEGA】Celestialreich：天兆之国 and 哈布斯堡的黄昏（The Habsburg Twilight）(3011069378) so their replace_path rules do not wipe this pack's decisions, scripted effects, or localisation. Dependencies only control load order and do not require either overhaul mod to be installed or enabled.
+- Hearts of Iron IV 1.20.2.1 (descriptor supports 1.20.*).
+- No DLC required, no host mod, no country-tag edits.
+- Best used with a new game or newly recruited operators. The current base-stat reductions do not retroactively change characters already generated in old saves, but new trait definitions apply immediately.
+- Chinese is complete; English interface, decisions, and profiles are included, though some trait names remain in Chinese.
+
+Credits and legal:
+- Fan-made, non-commercial project; not affiliated with Hypergryph or Paradox Interactive.
+- Arknights: Endfield names, characters, artwork, and icons belong to their respective rights holders. Confirm that you have permission to redistribute the assets before publishing; remove them if the rights holder requests it.
+- Operator profiles are sourced from the Endfield Talos Wiki. UI structure was inspired by Arknights and Blue Archive mod layouts, but the window, buttons, card frames, icons, and cabinet portraits were recreated for this pack; BA trait archetypes were not copied.
+
+Version 1.1 - adds load-order compatibility for Celestialreich & The Habsburg Twilight, 9 Endfield faction industrial concerns, 2-step GUI advisor unlock, and authentic Endfield architectural UI overhaul.

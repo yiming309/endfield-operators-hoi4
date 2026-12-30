@@ -1,0 +1,7 @@
+endfield_roster_category = {
+	icon = GFX_decision_category_endfield_roster
+	picture = GFX_decision_cat_picture_endfield_roster
+	allowed = { always = yes }
+	visible = { is_ai = no }
+	priority = 9
+}
