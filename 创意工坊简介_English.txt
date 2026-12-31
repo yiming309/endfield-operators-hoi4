@@ -15,7 +15,7 @@ Gameplay:
 - Each operator has 1 cabinet trait and 3 general traits, each with I/II/III tiers. Traits upgrade at general level 3 and 5.
 - While appointed as an advisor, the operator gains 6/9/12 general XP per day (I/II/III). Army/navy/air advisors also grant the matching branch experience.
 - Land generals use the four standard stats: Attack, Defense, Planning, Logistics. Traits use multi-modifier packages instead of direct stat increases.
-- The six army advisors specialize by unit type: Minghe (infantry/armor), Mifu (infantry/mechanized), Lastrite (armor/motorized), Laevat (artillery/infantry), Lifeng (motorized/mechanized), Azrila (mechanized/armor).
+- All 8 Army Advisors feature sharply differentiated strategic archetypes: Azrila (pure bastion defense & entrenchment), Laevat (all-out offense & breakthrough), Lastrite (armor + mechanized/motorized combined arms & production discount), Nanqi (heavy artillery firepower & cost reduction), Mifu (regular infantry backbone, organization & reinforce rate), Minghe (high-speed maneuver, recon & night raids), Lifeng (mass mobilization, fast training & expeditionary logistics), and Warfarin (special forces elite, division HP & field medical manpower recovery).
 - Non-Perlica government advisors use 15%/20%/30% for percentage modifiers at tiers I/II/III; count/flat modifiers such as volunteer size and decryption power keep their original values.
 - Perlica uses weekly stability and war support (+0.20/0.30/0.40), daily political power gain (+0.20/0.30/0.40), and production efficiency cap (+10%/15%/20%).
 - Perlica is integrated into the main roster; she no longer has a separate decision category.

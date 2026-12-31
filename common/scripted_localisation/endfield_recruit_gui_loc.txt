@@ -58,14 +58,14 @@ defined_text = {
 	text = { trigger = { check_variable = { v = 3 } } localization_key = endfield_role_government }
 	text = { trigger = { check_variable = { v = 4 } } localization_key = endfield_role_government }
 	text = { trigger = { check_variable = { v = 5 } } localization_key = endfield_role_government }
-	text = { trigger = { check_variable = { v = 6 } } localization_key = endfield_role_army }
-	text = { trigger = { check_variable = { v = 7 } } localization_key = endfield_role_army }
-	text = { trigger = { check_variable = { v = 8 } } localization_key = endfield_role_army }
-	text = { trigger = { check_variable = { v = 9 } } localization_key = endfield_role_army }
-	text = { trigger = { check_variable = { v = 10 } } localization_key = endfield_role_army }
-	text = { trigger = { check_variable = { v = 11 } } localization_key = endfield_role_army }
-	text = { trigger = { check_variable = { v = 12 } } localization_key = endfield_role_army }
-	text = { trigger = { check_variable = { v = 13 } } localization_key = endfield_role_army }
+	text = { trigger = { check_variable = { v = 6 } } localization_key = endfield_role_army_azrila }
+	text = { trigger = { check_variable = { v = 7 } } localization_key = endfield_role_army_lastrite }
+	text = { trigger = { check_variable = { v = 8 } } localization_key = endfield_role_army_mifu }
+	text = { trigger = { check_variable = { v = 9 } } localization_key = endfield_role_army_minghe }
+	text = { trigger = { check_variable = { v = 10 } } localization_key = endfield_role_army_laevat }
+	text = { trigger = { check_variable = { v = 11 } } localization_key = endfield_role_army_lifeng }
+	text = { trigger = { check_variable = { v = 12 } } localization_key = endfield_role_army_nanqi }
+	text = { trigger = { check_variable = { v = 13 } } localization_key = endfield_role_army_warfarin }
 	text = { trigger = { check_variable = { v = 14 } } localization_key = endfield_role_navy }
 	text = { trigger = { check_variable = { v = 15 } } localization_key = endfield_role_navy }
 	text = { trigger = { check_variable = { v = 16 } } localization_key = endfield_role_navy }
@@ -237,14 +237,14 @@ defined_text = {
 	text = { trigger = { check_variable = { endfield_recruit_selected_index = 3 } } localization_key = endfield_qualification_government }
 	text = { trigger = { check_variable = { endfield_recruit_selected_index = 4 } } localization_key = endfield_qualification_government }
 	text = { trigger = { check_variable = { endfield_recruit_selected_index = 5 } } localization_key = endfield_qualification_government }
-	text = { trigger = { check_variable = { endfield_recruit_selected_index = 6 } } localization_key = endfield_qualification_army }
-	text = { trigger = { check_variable = { endfield_recruit_selected_index = 7 } } localization_key = endfield_qualification_army }
-	text = { trigger = { check_variable = { endfield_recruit_selected_index = 8 } } localization_key = endfield_qualification_army }
-	text = { trigger = { check_variable = { endfield_recruit_selected_index = 9 } } localization_key = endfield_qualification_army }
-	text = { trigger = { check_variable = { endfield_recruit_selected_index = 10 } } localization_key = endfield_qualification_army }
-	text = { trigger = { check_variable = { endfield_recruit_selected_index = 11 } } localization_key = endfield_qualification_army }
-	text = { trigger = { check_variable = { endfield_recruit_selected_index = 12 } } localization_key = endfield_qualification_army }
-	text = { trigger = { check_variable = { endfield_recruit_selected_index = 13 } } localization_key = endfield_qualification_army }
+	text = { trigger = { check_variable = { endfield_recruit_selected_index = 6 } } localization_key = endfield_qualification_army_azrila }
+	text = { trigger = { check_variable = { endfield_recruit_selected_index = 7 } } localization_key = endfield_qualification_army_lastrite }
+	text = { trigger = { check_variable = { endfield_recruit_selected_index = 8 } } localization_key = endfield_qualification_army_mifu }
+	text = { trigger = { check_variable = { endfield_recruit_selected_index = 9 } } localization_key = endfield_qualification_army_minghe }
+	text = { trigger = { check_variable = { endfield_recruit_selected_index = 10 } } localization_key = endfield_qualification_army_laevat }
+	text = { trigger = { check_variable = { endfield_recruit_selected_index = 11 } } localization_key = endfield_qualification_army_lifeng }
+	text = { trigger = { check_variable = { endfield_recruit_selected_index = 12 } } localization_key = endfield_qualification_army_nanqi }
+	text = { trigger = { check_variable = { endfield_recruit_selected_index = 13 } } localization_key = endfield_qualification_army_warfarin }
 	text = { trigger = { check_variable = { endfield_recruit_selected_index = 14 } } localization_key = endfield_qualification_navy }
 	text = { trigger = { check_variable = { endfield_recruit_selected_index = 15 } } localization_key = endfield_qualification_navy }
 	text = { trigger = { check_variable = { endfield_recruit_selected_index = 16 } } localization_key = endfield_qualification_navy }
