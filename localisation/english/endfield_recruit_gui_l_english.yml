@@ -30,7 +30,7 @@
  endfield_role_high_command:0 "// High Command"
  endfield_role_theorist:0 "// Theorist"
  endfield_recruit_gui_category:0 "「ENDFIELD」Personnel & Concerns"
- endfield_recruit_gui_category_desc:0 "Open the Endfield AIC Terminal: recruit 36 operators (0 PP), unlock advisor roles directly (50 PP), and recruit/upgrade 9 Endfield faction industrial concerns."
+ endfield_recruit_gui_category_desc:0 "Open the Endfield AIC Terminal: recruit 38 operators (0 PP), unlock advisor roles directly (50 PP), and recruit/upgrade 9 Endfield faction industrial concerns."
  endfield_open_recruit_gui:0 "「AIC Terminal」Open Recruitment & Concerns"
  endfield_open_recruit_gui_desc:0 "Open the Endfield Terminal: recruit operators at 0 PP, unlock advisor roles right on each card for 50 PP, and unlock/upgrade faction industrial concerns."
  endfield_qualification_government:0 "Government Advisor (50 PP Unlock / 100 PP Hire)"

@@ -7285,6 +7285,423 @@ ENDFIELD_karin_advisor_daily = {
 	}
 }
 
+
+# ---------- 南契 (nanqi) ----------
+ENDFIELD_nanqi_recruit_general = {
+	meta_effect = {
+		text = {
+			generate_character = {
+				token_base = ENDFIELD_nanqi
+				name = ENDFIELD_nanqi
+				portraits = {
+					army = {
+						large = GFX_endfield_leader_chr_0041_nanqi
+						small = GFX_endfield_leader_chr_0041_nanqi_small
+					}
+					civilian = {
+						large = GFX_endfield_leader_chr_0041_nanqi
+						small = GFX_endfield_leader_chr_0041_nanqi_small
+					}
+				}
+				corps_commander = {
+					traits = {
+						endfield_nanqi_general_1_t1
+						endfield_nanqi_general_2_t1
+						endfield_nanqi_general_3_t1
+					}
+					skill = 2
+					attack_skill = 3
+					defense_skill = 2
+					planning_skill = 3
+					logistics_skill = 2
+				}
+			}
+		}
+	}
+	random_character = {
+		limit = { has_trait = endfield_nanqi_general_1_t1 }
+		set_character_flag = endfield_nanqi
+		set_character_flag = endfield_roster_operator
+		set_variable = { endfield_general_tier = 1 }
+	}
+	set_country_flag = endfield_nanqi_recruited
+	set_country_flag = endfield_roster_recruited
+}
+
+ENDFIELD_nanqi_unlock_advisor = {
+	random_character = {
+		limit = { has_character_flag = endfield_nanqi }
+		add_advisor_role = {
+			advisor = {
+				slot = army_chief
+				cost = 100
+				idea_token = endfield_nanqi_advisor
+				traits = { endfield_nanqi_advisor_t1 }
+			}
+		}
+	}
+	set_country_flag = endfield_nanqi_advisor_unlocked
+}
+
+ENDFIELD_nanqi_ensure_general_traits = {
+	if = {
+		limit = { has_character_flag = endfield_nanqi }
+		if = {
+			limit = { skill > 4 }
+			set_variable = { endfield_general_tier = 3 }
+		}
+		else_if = {
+			limit = { skill > 2 }
+			if = {
+				limit = { check_variable = { endfield_general_tier < 2 } }
+				set_variable = { endfield_general_tier = 2 }
+			}
+		}
+		else_if = {
+			limit = { check_variable = { endfield_general_tier < 1 } }
+			set_variable = { endfield_general_tier = 1 }
+		}
+		if = {
+			limit = { check_variable = { endfield_general_tier > 2 } }
+			if = { limit = { NOT = { has_trait = endfield_nanqi_general_1_t5 } } add_trait = { trait = endfield_nanqi_general_1_t5 } }
+			if = { limit = { has_trait = endfield_nanqi_general_1_t1 } remove_trait = { trait = endfield_nanqi_general_1_t1 } }
+			if = { limit = { has_trait = endfield_nanqi_general_1_t3 } remove_trait = { trait = endfield_nanqi_general_1_t3 } }
+		}
+		else_if = {
+			limit = { check_variable = { endfield_general_tier > 1 } }
+			if = { limit = { NOT = { has_trait = endfield_nanqi_general_1_t3 } NOT = { has_trait = endfield_nanqi_general_1_t5 } } add_trait = { trait = endfield_nanqi_general_1_t3 } }
+			if = { limit = { has_trait = endfield_nanqi_general_1_t1 } remove_trait = { trait = endfield_nanqi_general_1_t1 } }
+		}
+		else = {
+			if = { limit = { NOT = { has_trait = endfield_nanqi_general_1_t1 } NOT = { has_trait = endfield_nanqi_general_1_t3 } NOT = { has_trait = endfield_nanqi_general_1_t5 } } add_trait = { trait = endfield_nanqi_general_1_t1 } }
+		}
+		if = {
+			limit = { check_variable = { endfield_general_tier > 2 } }
+			if = { limit = { NOT = { has_trait = endfield_nanqi_general_2_t5 } } add_trait = { trait = endfield_nanqi_general_2_t5 } }
+			if = { limit = { has_trait = endfield_nanqi_general_2_t1 } remove_trait = { trait = endfield_nanqi_general_2_t1 } }
+			if = { limit = { has_trait = endfield_nanqi_general_2_t3 } remove_trait = { trait = endfield_nanqi_general_2_t3 } }
+		}
+		else_if = {
+			limit = { check_variable = { endfield_general_tier > 1 } }
+			if = { limit = { NOT = { has_trait = endfield_nanqi_general_2_t3 } NOT = { has_trait = endfield_nanqi_general_2_t5 } } add_trait = { trait = endfield_nanqi_general_2_t3 } }
+			if = { limit = { has_trait = endfield_nanqi_general_2_t1 } remove_trait = { trait = endfield_nanqi_general_2_t1 } }
+		}
+		else = {
+			if = { limit = { NOT = { has_trait = endfield_nanqi_general_2_t1 } NOT = { has_trait = endfield_nanqi_general_2_t3 } NOT = { has_trait = endfield_nanqi_general_2_t5 } } add_trait = { trait = endfield_nanqi_general_2_t1 } }
+		}
+		if = {
+			limit = { check_variable = { endfield_general_tier > 2 } }
+			if = { limit = { NOT = { has_trait = endfield_nanqi_general_3_t5 } } add_trait = { trait = endfield_nanqi_general_3_t5 } }
+			if = { limit = { has_trait = endfield_nanqi_general_3_t1 } remove_trait = { trait = endfield_nanqi_general_3_t1 } }
+			if = { limit = { has_trait = endfield_nanqi_general_3_t3 } remove_trait = { trait = endfield_nanqi_general_3_t3 } }
+		}
+		else_if = {
+			limit = { check_variable = { endfield_general_tier > 1 } }
+			if = { limit = { NOT = { has_trait = endfield_nanqi_general_3_t3 } NOT = { has_trait = endfield_nanqi_general_3_t5 } } add_trait = { trait = endfield_nanqi_general_3_t3 } }
+			if = { limit = { has_trait = endfield_nanqi_general_3_t1 } remove_trait = { trait = endfield_nanqi_general_3_t1 } }
+		}
+		else = {
+			if = { limit = { NOT = { has_trait = endfield_nanqi_general_3_t1 } NOT = { has_trait = endfield_nanqi_general_3_t3 } NOT = { has_trait = endfield_nanqi_general_3_t5 } } add_trait = { trait = endfield_nanqi_general_3_t1 } }
+		}
+	}
+}
+
+ENDFIELD_nanqi_advisor_daily = {
+	ENDFIELD_nanqi_ensure_general_traits = yes
+
+	if = {
+		limit = { is_hired_as_advisor = yes ROOT = { has_idea = endfield_nanqi_advisor } }
+		set_character_flag = endfield_roster_advisor_was_hired
+	}
+	else = {
+		clr_character_flag = endfield_roster_advisor_was_hired
+	}
+	if = {
+		limit = { is_hired_as_advisor = yes }
+		if = {
+			limit = { skill > 4 }
+			gain_xp = 12
+		}
+		else_if = {
+			limit = { skill > 2 }
+			gain_xp = 9
+		}
+		else = {
+			gain_xp = 6
+		}
+	}
+	if = {
+		limit = { is_character_slot = army_chief }
+		if = {
+			limit = { check_variable = { endfield_general_tier > 2 } }
+			if = {
+				limit = { NOT = { has_trait = endfield_nanqi_advisor_t5 } }
+				remove_advisor_role = { slot = army_chief }
+				add_advisor_role = {
+					advisor = {
+						slot = army_chief
+						cost = 100
+						idea_token = endfield_nanqi_advisor
+						traits = { endfield_nanqi_advisor_t5 }
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = { check_variable = { endfield_general_tier > 1 } }
+			if = {
+				limit = {
+					NOT = { has_trait = endfield_nanqi_advisor_t3 }
+					NOT = { has_trait = endfield_nanqi_advisor_t5 }
+				}
+				remove_advisor_role = { slot = army_chief }
+				add_advisor_role = {
+					advisor = {
+						slot = army_chief
+						cost = 100
+						idea_token = endfield_nanqi_advisor
+						traits = { endfield_nanqi_advisor_t3 }
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_trait = endfield_nanqi_advisor_t1 }
+				NOT = { has_trait = endfield_nanqi_advisor_t3 }
+				NOT = { has_trait = endfield_nanqi_advisor_t5 }
+			}
+			remove_advisor_role = { slot = army_chief }
+			add_advisor_role = {
+				advisor = {
+					slot = army_chief
+					cost = 100
+					idea_token = endfield_nanqi_advisor
+					traits = { endfield_nanqi_advisor_t1 }
+				}
+			}
+		}
+	}
+
+	if = {
+		limit = { has_character_flag = endfield_roster_advisor_was_hired }
+		ROOT = {
+			if = {
+				limit = { NOT = { has_idea = endfield_nanqi_advisor } }
+				add_ideas = endfield_nanqi_advisor
+			}
+		}
+	}
+}
+
+# ---------- 华法琳 (warfarin) ----------
+ENDFIELD_warfarin_recruit_general = {
+	meta_effect = {
+		text = {
+			generate_character = {
+				token_base = ENDFIELD_warfarin
+				name = ENDFIELD_warfarin
+				portraits = {
+					army = {
+						large = GFX_endfield_leader_chr_0042_warfarin
+						small = GFX_endfield_leader_chr_0042_warfarin_small
+					}
+					civilian = {
+						large = GFX_endfield_leader_chr_0042_warfarin
+						small = GFX_endfield_leader_chr_0042_warfarin_small
+					}
+				}
+				corps_commander = {
+					traits = {
+						endfield_warfarin_general_1_t1
+						endfield_warfarin_general_2_t1
+						endfield_warfarin_general_3_t1
+					}
+					skill = 2
+					attack_skill = 4
+					defense_skill = 2
+					planning_skill = 3
+					logistics_skill = 1
+				}
+			}
+		}
+	}
+	random_character = {
+		limit = { has_trait = endfield_warfarin_general_1_t1 }
+		set_character_flag = endfield_warfarin
+		set_character_flag = endfield_roster_operator
+		set_variable = { endfield_general_tier = 1 }
+	}
+	set_country_flag = endfield_warfarin_recruited
+	set_country_flag = endfield_roster_recruited
+}
+
+ENDFIELD_warfarin_unlock_advisor = {
+	random_character = {
+		limit = { has_character_flag = endfield_warfarin }
+		add_advisor_role = {
+			advisor = {
+				slot = army_chief
+				cost = 100
+				idea_token = endfield_warfarin_advisor
+				traits = { endfield_warfarin_advisor_t1 }
+			}
+		}
+	}
+	set_country_flag = endfield_warfarin_advisor_unlocked
+}
+
+ENDFIELD_warfarin_ensure_general_traits = {
+	if = {
+		limit = { has_character_flag = endfield_warfarin }
+		if = {
+			limit = { skill > 4 }
+			set_variable = { endfield_general_tier = 3 }
+		}
+		else_if = {
+			limit = { skill > 2 }
+			if = {
+				limit = { check_variable = { endfield_general_tier < 2 } }
+				set_variable = { endfield_general_tier = 2 }
+			}
+		}
+		else_if = {
+			limit = { check_variable = { endfield_general_tier < 1 } }
+			set_variable = { endfield_general_tier = 1 }
+		}
+		if = {
+			limit = { check_variable = { endfield_general_tier > 2 } }
+			if = { limit = { NOT = { has_trait = endfield_warfarin_general_1_t5 } } add_trait = { trait = endfield_warfarin_general_1_t5 } }
+			if = { limit = { has_trait = endfield_warfarin_general_1_t1 } remove_trait = { trait = endfield_warfarin_general_1_t1 } }
+			if = { limit = { has_trait = endfield_warfarin_general_1_t3 } remove_trait = { trait = endfield_warfarin_general_1_t3 } }
+		}
+		else_if = {
+			limit = { check_variable = { endfield_general_tier > 1 } }
+			if = { limit = { NOT = { has_trait = endfield_warfarin_general_1_t3 } NOT = { has_trait = endfield_warfarin_general_1_t5 } } add_trait = { trait = endfield_warfarin_general_1_t3 } }
+			if = { limit = { has_trait = endfield_warfarin_general_1_t1 } remove_trait = { trait = endfield_warfarin_general_1_t1 } }
+		}
+		else = {
+			if = { limit = { NOT = { has_trait = endfield_warfarin_general_1_t1 } NOT = { has_trait = endfield_warfarin_general_1_t3 } NOT = { has_trait = endfield_warfarin_general_1_t5 } } add_trait = { trait = endfield_warfarin_general_1_t1 } }
+		}
+		if = {
+			limit = { check_variable = { endfield_general_tier > 2 } }
+			if = { limit = { NOT = { has_trait = endfield_warfarin_general_2_t5 } } add_trait = { trait = endfield_warfarin_general_2_t5 } }
+			if = { limit = { has_trait = endfield_warfarin_general_2_t1 } remove_trait = { trait = endfield_warfarin_general_2_t1 } }
+			if = { limit = { has_trait = endfield_warfarin_general_2_t3 } remove_trait = { trait = endfield_warfarin_general_2_t3 } }
+		}
+		else_if = {
+			limit = { check_variable = { endfield_general_tier > 1 } }
+			if = { limit = { NOT = { has_trait = endfield_warfarin_general_2_t3 } NOT = { has_trait = endfield_warfarin_general_2_t5 } } add_trait = { trait = endfield_warfarin_general_2_t3 } }
+			if = { limit = { has_trait = endfield_warfarin_general_2_t1 } remove_trait = { trait = endfield_warfarin_general_2_t1 } }
+		}
+		else = {
+			if = { limit = { NOT = { has_trait = endfield_warfarin_general_2_t1 } NOT = { has_trait = endfield_warfarin_general_2_t3 } NOT = { has_trait = endfield_warfarin_general_2_t5 } } add_trait = { trait = endfield_warfarin_general_2_t1 } }
+		}
+		if = {
+			limit = { check_variable = { endfield_general_tier > 2 } }
+			if = { limit = { NOT = { has_trait = endfield_warfarin_general_3_t5 } } add_trait = { trait = endfield_warfarin_general_3_t5 } }
+			if = { limit = { has_trait = endfield_warfarin_general_3_t1 } remove_trait = { trait = endfield_warfarin_general_3_t1 } }
+			if = { limit = { has_trait = endfield_warfarin_general_3_t3 } remove_trait = { trait = endfield_warfarin_general_3_t3 } }
+		}
+		else_if = {
+			limit = { check_variable = { endfield_general_tier > 1 } }
+			if = { limit = { NOT = { has_trait = endfield_warfarin_general_3_t3 } NOT = { has_trait = endfield_warfarin_general_3_t5 } } add_trait = { trait = endfield_warfarin_general_3_t3 } }
+			if = { limit = { has_trait = endfield_warfarin_general_3_t1 } remove_trait = { trait = endfield_warfarin_general_3_t1 } }
+		}
+		else = {
+			if = { limit = { NOT = { has_trait = endfield_warfarin_general_3_t1 } NOT = { has_trait = endfield_warfarin_general_3_t3 } NOT = { has_trait = endfield_warfarin_general_3_t5 } } add_trait = { trait = endfield_warfarin_general_3_t1 } }
+		}
+	}
+}
+
+ENDFIELD_warfarin_advisor_daily = {
+	ENDFIELD_warfarin_ensure_general_traits = yes
+
+	if = {
+		limit = { is_hired_as_advisor = yes ROOT = { has_idea = endfield_warfarin_advisor } }
+		set_character_flag = endfield_roster_advisor_was_hired
+	}
+	else = {
+		clr_character_flag = endfield_roster_advisor_was_hired
+	}
+	if = {
+		limit = { is_hired_as_advisor = yes }
+		if = {
+			limit = { skill > 4 }
+			gain_xp = 12
+		}
+		else_if = {
+			limit = { skill > 2 }
+			gain_xp = 9
+		}
+		else = {
+			gain_xp = 6
+		}
+	}
+	if = {
+		limit = { is_character_slot = army_chief }
+		if = {
+			limit = { check_variable = { endfield_general_tier > 2 } }
+			if = {
+				limit = { NOT = { has_trait = endfield_warfarin_advisor_t5 } }
+				remove_advisor_role = { slot = army_chief }
+				add_advisor_role = {
+					advisor = {
+						slot = army_chief
+						cost = 100
+						idea_token = endfield_warfarin_advisor
+						traits = { endfield_warfarin_advisor_t5 }
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = { check_variable = { endfield_general_tier > 1 } }
+			if = {
+				limit = {
+					NOT = { has_trait = endfield_warfarin_advisor_t3 }
+					NOT = { has_trait = endfield_warfarin_advisor_t5 }
+				}
+				remove_advisor_role = { slot = army_chief }
+				add_advisor_role = {
+					advisor = {
+						slot = army_chief
+						cost = 100
+						idea_token = endfield_warfarin_advisor
+						traits = { endfield_warfarin_advisor_t3 }
+					}
+				}
+			}
+		}
+		else_if = {
+			limit = {
+				NOT = { has_trait = endfield_warfarin_advisor_t1 }
+				NOT = { has_trait = endfield_warfarin_advisor_t3 }
+				NOT = { has_trait = endfield_warfarin_advisor_t5 }
+			}
+			remove_advisor_role = { slot = army_chief }
+			add_advisor_role = {
+				advisor = {
+					slot = army_chief
+					cost = 100
+					idea_token = endfield_warfarin_advisor
+					traits = { endfield_warfarin_advisor_t1 }
+				}
+			}
+		}
+	}
+
+	if = {
+		limit = { has_character_flag = endfield_roster_advisor_was_hired }
+		ROOT = {
+			if = {
+				limit = { NOT = { has_idea = endfield_warfarin_advisor } }
+				add_ideas = endfield_warfarin_advisor
+			}
+		}
+	}
+}
+
 ENDFIELD_roster_country_daily = {
 	every_character = {
 		limit = { has_character_flag = endfield_roster_operator }
@@ -7427,6 +7844,14 @@ ENDFIELD_roster_country_daily = {
 		else_if = {
 			limit = { has_character_flag = endfield_karin }
 			ENDFIELD_karin_advisor_daily = yes
+		}
+		else_if = {
+			limit = { has_character_flag = endfield_nanqi }
+			ENDFIELD_nanqi_advisor_daily = yes
+		}
+		else_if = {
+			limit = { has_character_flag = endfield_warfarin }
+			ENDFIELD_warfarin_advisor_daily = yes
 		}
 	}
 }
@@ -7571,6 +7996,14 @@ ENDFIELD_roster_ensure_general_traits = {
 	else_if = {
 		limit = { has_character_flag = endfield_karin }
 		ENDFIELD_karin_ensure_general_traits = yes
+	}
+	else_if = {
+		limit = { has_character_flag = endfield_nanqi }
+		ENDFIELD_nanqi_ensure_general_traits = yes
+	}
+	else_if = {
+		limit = { has_character_flag = endfield_warfarin }
+		ENDFIELD_warfarin_ensure_general_traits = yes
 	}
 }
 

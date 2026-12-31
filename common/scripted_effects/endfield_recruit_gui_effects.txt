@@ -51,32 +51,32 @@ ENDFIELD_recruit_gui_rebuild = {
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 2 } } } add_to_array = { array = endfield_recruit_gui_array value = 9 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 2 } } } add_to_array = { array = endfield_recruit_gui_array value = 10 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 2 } } } add_to_array = { array = endfield_recruit_gui_array value = 11 } }
-	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 3 } } } add_to_array = { array = endfield_recruit_gui_array value = 12 } }
-	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 3 } } } add_to_array = { array = endfield_recruit_gui_array value = 13 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 2 } } } add_to_array = { array = endfield_recruit_gui_array value = 12 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 2 } } } add_to_array = { array = endfield_recruit_gui_array value = 13 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 3 } } } add_to_array = { array = endfield_recruit_gui_array value = 14 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 3 } } } add_to_array = { array = endfield_recruit_gui_array value = 15 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 3 } } } add_to_array = { array = endfield_recruit_gui_array value = 16 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 3 } } } add_to_array = { array = endfield_recruit_gui_array value = 17 } }
-	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 4 } } } add_to_array = { array = endfield_recruit_gui_array value = 18 } }
-	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 4 } } } add_to_array = { array = endfield_recruit_gui_array value = 19 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 3 } } } add_to_array = { array = endfield_recruit_gui_array value = 18 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 3 } } } add_to_array = { array = endfield_recruit_gui_array value = 19 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 4 } } } add_to_array = { array = endfield_recruit_gui_array value = 20 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 4 } } } add_to_array = { array = endfield_recruit_gui_array value = 21 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 4 } } } add_to_array = { array = endfield_recruit_gui_array value = 22 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 4 } } } add_to_array = { array = endfield_recruit_gui_array value = 23 } }
-	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 5 } } } add_to_array = { array = endfield_recruit_gui_array value = 24 } }
-	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 5 } } } add_to_array = { array = endfield_recruit_gui_array value = 25 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 4 } } } add_to_array = { array = endfield_recruit_gui_array value = 24 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 4 } } } add_to_array = { array = endfield_recruit_gui_array value = 25 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 5 } } } add_to_array = { array = endfield_recruit_gui_array value = 26 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 5 } } } add_to_array = { array = endfield_recruit_gui_array value = 27 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 5 } } } add_to_array = { array = endfield_recruit_gui_array value = 28 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 5 } } } add_to_array = { array = endfield_recruit_gui_array value = 29 } }
-	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 6 } } } add_to_array = { array = endfield_recruit_gui_array value = 30 } }
-	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 6 } } } add_to_array = { array = endfield_recruit_gui_array value = 31 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 5 } } } add_to_array = { array = endfield_recruit_gui_array value = 30 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 5 } } } add_to_array = { array = endfield_recruit_gui_array value = 31 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 6 } } } add_to_array = { array = endfield_recruit_gui_array value = 32 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 6 } } } add_to_array = { array = endfield_recruit_gui_array value = 33 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 6 } } } add_to_array = { array = endfield_recruit_gui_array value = 34 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 6 } } } add_to_array = { array = endfield_recruit_gui_array value = 35 } }
-	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 7 } } } add_to_array = { array = endfield_recruit_gui_array value = 36 } }
-	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 7 } } } add_to_array = { array = endfield_recruit_gui_array value = 37 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 6 } } } add_to_array = { array = endfield_recruit_gui_array value = 36 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 6 } } } add_to_array = { array = endfield_recruit_gui_array value = 37 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 7 } } } add_to_array = { array = endfield_recruit_gui_array value = 38 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 7 } } } add_to_array = { array = endfield_recruit_gui_array value = 39 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 7 } } } add_to_array = { array = endfield_recruit_gui_array value = 40 } }
@@ -84,6 +84,8 @@ ENDFIELD_recruit_gui_rebuild = {
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 7 } } } add_to_array = { array = endfield_recruit_gui_array value = 42 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 7 } } } add_to_array = { array = endfield_recruit_gui_array value = 43 } }
 	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 7 } } } add_to_array = { array = endfield_recruit_gui_array value = 44 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 7 } } } add_to_array = { array = endfield_recruit_gui_array value = 45 } }
+	if = { limit = { OR = { check_variable = { endfield_recruit_filter = 0 } check_variable = { endfield_recruit_filter = 7 } } } add_to_array = { array = endfield_recruit_gui_array value = 46 } }
 	if = { limit = { any_country = { any_character = { has_character_flag = endfield_perlica } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 0 } }
 	if = {
 		limit = {
@@ -324,7 +326,47 @@ ENDFIELD_recruit_gui_rebuild = {
 		}
 		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 11 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_purrche } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 12 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_nanqi } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 12 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_nanqi_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_nanqi
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 12 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_warfarin } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 13 } }
+	if = {
+		limit = {
+			OR = {
+				has_country_flag = endfield_warfarin_advisor_unlocked
+				any_character = {
+					has_character_flag = endfield_warfarin
+					OR = {
+						is_character_slot = political_advisor
+						is_character_slot = army_chief
+						is_character_slot = navy_chief
+						is_character_slot = air_chief
+						is_character_slot = high_command
+						is_character_slot = theorist
+					}
+				}
+			}
+		}
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 13 }
+	}
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_purrche } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 14 } }
 	if = {
 		limit = {
 			OR = {
@@ -342,9 +384,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 12 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 14 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_sweetpie } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 13 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_sweetpie } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 15 } }
 	if = {
 		limit = {
 			OR = {
@@ -362,9 +404,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 13 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 15 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_aurora } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 14 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_aurora } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 16 } }
 	if = {
 		limit = {
 			OR = {
@@ -382,9 +424,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 14 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 16 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_bounda } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 15 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_bounda } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 17 } }
 	if = {
 		limit = {
 			OR = {
@@ -402,9 +444,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 15 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 17 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_lizhiyan } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 16 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_lizhiyan } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 18 } }
 	if = {
 		limit = {
 			OR = {
@@ -422,9 +464,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 16 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 18 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_deepfin } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 17 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_deepfin } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 19 } }
 	if = {
 		limit = {
 			OR = {
@@ -442,9 +484,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 17 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 19 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_whiten } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 18 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_whiten } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 20 } }
 	if = {
 		limit = {
 			OR = {
@@ -462,9 +504,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 18 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 20 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_typhoea } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 19 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_typhoea } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 21 } }
 	if = {
 		limit = {
 			OR = {
@@ -482,9 +524,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 19 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 21 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_tangtang } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 20 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_tangtang } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 22 } }
 	if = {
 		limit = {
 			OR = {
@@ -502,9 +544,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 20 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 22 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_aglina } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 21 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_aglina } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 23 } }
 	if = {
 		limit = {
 			OR = {
@@ -522,9 +564,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 21 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 23 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_wolfgd } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 22 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_wolfgd } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 24 } }
 	if = {
 		limit = {
 			OR = {
@@ -542,9 +584,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 22 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 24 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_avywen } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 23 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_avywen } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 25 } }
 	if = {
 		limit = {
 			OR = {
@@ -562,9 +604,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 23 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 25 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_camille } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 24 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_camille } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 26 } }
 	if = {
 		limit = {
 			OR = {
@@ -582,9 +624,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 24 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 26 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_zhuangfy } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 25 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_zhuangfy } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 27 } }
 	if = {
 		limit = {
 			OR = {
@@ -602,9 +644,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 25 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 27 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_karin } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 26 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_karin } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 28 } }
 	if = {
 		limit = {
 			OR = {
@@ -622,9 +664,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 26 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 28 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_endmin } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 27 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_endmin } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 29 } }
 	if = {
 		limit = {
 			OR = {
@@ -642,9 +684,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 27 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 29 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_chen } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 28 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_chen } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 30 } }
 	if = {
 		limit = {
 			OR = {
@@ -662,9 +704,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 28 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 30 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_pograni } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 29 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_pograni } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 31 } }
 	if = {
 		limit = {
 			OR = {
@@ -682,9 +724,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 29 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 31 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_yvonne } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 30 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_yvonne } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 32 } }
 	if = {
 		limit = {
 			OR = {
@@ -702,9 +744,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 30 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 32 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_meurs } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 31 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_meurs } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 33 } }
 	if = {
 		limit = {
 			OR = {
@@ -722,9 +764,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 31 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 33 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_dapan } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 32 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_dapan } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 34 } }
 	if = {
 		limit = {
 			OR = {
@@ -742,9 +784,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 32 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 34 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_antal } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 33 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_antal } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 35 } }
 	if = {
 		limit = {
 			OR = {
@@ -762,9 +804,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 33 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 35 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_ikut } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 34 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_ikut } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 36 } }
 	if = {
 		limit = {
 			OR = {
@@ -782,9 +824,9 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 34 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 36 }
 	}
-	if = { limit = { any_country = { any_character = { has_character_flag = endfield_ardelia } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 35 } }
+	if = { limit = { any_country = { any_character = { has_character_flag = endfield_ardelia } } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 37 } }
 	if = {
 		limit = {
 			OR = {
@@ -802,35 +844,35 @@ ENDFIELD_recruit_gui_rebuild = {
 				}
 			}
 		}
-		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 35 }
+		add_to_array = { array = endfield_recruit_gui_adv_unlocked_array value = 37 }
 	}
-	if = { limit = { check_variable = { endfield_comp_endfield_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 36 } }
-	if = { limit = { check_variable = { endfield_comp_endfield_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 36 } }
-	if = { limit = { check_variable = { endfield_comp_endfield_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 36 } }
-	if = { limit = { check_variable = { endfield_comp_uwst_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 37 } }
-	if = { limit = { check_variable = { endfield_comp_uwst_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 37 } }
-	if = { limit = { check_variable = { endfield_comp_uwst_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 37 } }
-	if = { limit = { check_variable = { endfield_comp_tgcc_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 38 } }
-	if = { limit = { check_variable = { endfield_comp_tgcc_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 38 } }
-	if = { limit = { check_variable = { endfield_comp_tgcc_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 38 } }
-	if = { limit = { check_variable = { endfield_comp_has_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 39 } }
-	if = { limit = { check_variable = { endfield_comp_has_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 39 } }
-	if = { limit = { check_variable = { endfield_comp_has_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 39 } }
-	if = { limit = { check_variable = { endfield_comp_iron_oath_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 40 } }
-	if = { limit = { check_variable = { endfield_comp_iron_oath_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 40 } }
-	if = { limit = { check_variable = { endfield_comp_iron_oath_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 40 } }
-	if = { limit = { check_variable = { endfield_comp_rhodes_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 41 } }
-	if = { limit = { check_variable = { endfield_comp_rhodes_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 41 } }
-	if = { limit = { check_variable = { endfield_comp_rhodes_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 41 } }
-	if = { limit = { check_variable = { endfield_comp_seshqa_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 42 } }
-	if = { limit = { check_variable = { endfield_comp_seshqa_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 42 } }
-	if = { limit = { check_variable = { endfield_comp_seshqa_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 42 } }
-	if = { limit = { check_variable = { endfield_comp_silent_order_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 43 } }
-	if = { limit = { check_variable = { endfield_comp_silent_order_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 43 } }
-	if = { limit = { check_variable = { endfield_comp_silent_order_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 43 } }
-	if = { limit = { check_variable = { endfield_comp_hannabt_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 44 } }
-	if = { limit = { check_variable = { endfield_comp_hannabt_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 44 } }
-	if = { limit = { check_variable = { endfield_comp_hannabt_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 44 } }
+	if = { limit = { check_variable = { endfield_comp_endfield_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 38 } }
+	if = { limit = { check_variable = { endfield_comp_endfield_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 38 } }
+	if = { limit = { check_variable = { endfield_comp_endfield_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 38 } }
+	if = { limit = { check_variable = { endfield_comp_uwst_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 39 } }
+	if = { limit = { check_variable = { endfield_comp_uwst_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 39 } }
+	if = { limit = { check_variable = { endfield_comp_uwst_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 39 } }
+	if = { limit = { check_variable = { endfield_comp_tgcc_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 40 } }
+	if = { limit = { check_variable = { endfield_comp_tgcc_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 40 } }
+	if = { limit = { check_variable = { endfield_comp_tgcc_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 40 } }
+	if = { limit = { check_variable = { endfield_comp_has_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 41 } }
+	if = { limit = { check_variable = { endfield_comp_has_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 41 } }
+	if = { limit = { check_variable = { endfield_comp_has_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 41 } }
+	if = { limit = { check_variable = { endfield_comp_iron_oath_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 42 } }
+	if = { limit = { check_variable = { endfield_comp_iron_oath_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 42 } }
+	if = { limit = { check_variable = { endfield_comp_iron_oath_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 42 } }
+	if = { limit = { check_variable = { endfield_comp_rhodes_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 43 } }
+	if = { limit = { check_variable = { endfield_comp_rhodes_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 43 } }
+	if = { limit = { check_variable = { endfield_comp_rhodes_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 43 } }
+	if = { limit = { check_variable = { endfield_comp_seshqa_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 44 } }
+	if = { limit = { check_variable = { endfield_comp_seshqa_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 44 } }
+	if = { limit = { check_variable = { endfield_comp_seshqa_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 44 } }
+	if = { limit = { check_variable = { endfield_comp_silent_order_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 45 } }
+	if = { limit = { check_variable = { endfield_comp_silent_order_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 45 } }
+	if = { limit = { check_variable = { endfield_comp_silent_order_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 45 } }
+	if = { limit = { check_variable = { endfield_comp_hannabt_tier > 0 } } add_to_array = { array = endfield_recruit_gui_recruited_array value = 46 } }
+	if = { limit = { check_variable = { endfield_comp_hannabt_tier = 2 } } add_to_array = { array = endfield_recruit_gui_tier2_array value = 46 } }
+	if = { limit = { check_variable = { endfield_comp_hannabt_tier > 2 } } add_to_array = { array = endfield_recruit_gui_maxed_array value = 46 } }
 }
 
 ENDFIELD_recruit_gui_dispatch = {
@@ -1197,6 +1239,66 @@ ENDFIELD_recruit_gui_dispatch = {
 	else_if = {
 		limit = { check_variable = { endfield_recruit_clicked_index = 12 } }
 		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_nanqi } } } }
+			ENDFIELD_nanqi_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_nanqi_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_nanqi } }
+					any_country = { any_character = { has_character_flag = endfield_nanqi } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_nanqi }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_nanqi } }
+				add_political_power = -50
+				ENDFIELD_nanqi_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 13 } }
+		if = {
+			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_warfarin } } } }
+			ENDFIELD_warfarin_recruit_general = yes
+		}
+		else_if = {
+			limit = {
+				NOT = { has_country_flag = endfield_warfarin_advisor_unlocked }
+				NOT = { has_political_power < 50 }
+			}
+			if = {
+				limit = {
+					NOT = { any_character = { has_character_flag = endfield_warfarin } }
+					any_country = { any_character = { has_character_flag = endfield_warfarin } }
+				}
+				every_country = {
+					every_character = {
+						limit = { has_character_flag = endfield_warfarin }
+						set_nationality = ROOT
+					}
+				}
+			}
+			if = {
+				limit = { any_character = { has_character_flag = endfield_warfarin } }
+				add_political_power = -50
+				ENDFIELD_warfarin_unlock_advisor = yes
+			}
+		}
+	}
+	else_if = {
+		limit = { check_variable = { endfield_recruit_clicked_index = 14 } }
+		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_purrche } } } }
 			ENDFIELD_purrche_recruit_general = yes
 		}
@@ -1225,7 +1327,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 13 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 15 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_sweetpie } } } }
 			ENDFIELD_sweetpie_recruit_general = yes
@@ -1255,7 +1357,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 14 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 16 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_aurora } } } }
 			ENDFIELD_aurora_recruit_general = yes
@@ -1285,7 +1387,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 15 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 17 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_bounda } } } }
 			ENDFIELD_bounda_recruit_general = yes
@@ -1315,7 +1417,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 16 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 18 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_lizhiyan } } } }
 			ENDFIELD_lizhiyan_recruit_general = yes
@@ -1345,7 +1447,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 17 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 19 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_deepfin } } } }
 			ENDFIELD_deepfin_recruit_general = yes
@@ -1375,7 +1477,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 18 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 20 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_whiten } } } }
 			ENDFIELD_whiten_recruit_general = yes
@@ -1405,7 +1507,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 19 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 21 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_typhoea } } } }
 			ENDFIELD_typhoea_recruit_general = yes
@@ -1435,7 +1537,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 20 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 22 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_tangtang } } } }
 			ENDFIELD_tangtang_recruit_general = yes
@@ -1465,7 +1567,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 21 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 23 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_aglina } } } }
 			ENDFIELD_aglina_recruit_general = yes
@@ -1495,7 +1597,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 22 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 24 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_wolfgd } } } }
 			ENDFIELD_wolfgd_recruit_general = yes
@@ -1525,7 +1627,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 23 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 25 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_avywen } } } }
 			ENDFIELD_avywen_recruit_general = yes
@@ -1555,7 +1657,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 24 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 26 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_camille } } } }
 			ENDFIELD_camille_recruit_general = yes
@@ -1585,7 +1687,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 25 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 27 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_zhuangfy } } } }
 			ENDFIELD_zhuangfy_recruit_general = yes
@@ -1615,7 +1717,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 26 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 28 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_karin } } } }
 			ENDFIELD_karin_recruit_general = yes
@@ -1645,7 +1747,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 27 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 29 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_endmin } } } }
 			ENDFIELD_endmin_recruit_general = yes
@@ -1675,7 +1777,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 28 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 30 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_chen } } } }
 			ENDFIELD_chen_recruit_general = yes
@@ -1705,7 +1807,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 29 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 31 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_pograni } } } }
 			ENDFIELD_pograni_recruit_general = yes
@@ -1735,7 +1837,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 30 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 32 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_yvonne } } } }
 			ENDFIELD_yvonne_recruit_general = yes
@@ -1765,7 +1867,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 31 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 33 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_meurs } } } }
 			ENDFIELD_meurs_recruit_general = yes
@@ -1795,7 +1897,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 32 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 34 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_dapan } } } }
 			ENDFIELD_dapan_recruit_general = yes
@@ -1825,7 +1927,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 33 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 35 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_antal } } } }
 			ENDFIELD_antal_recruit_general = yes
@@ -1855,7 +1957,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 34 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 36 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_ikut } } } }
 			ENDFIELD_ikut_recruit_general = yes
@@ -1885,7 +1987,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 35 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 37 } }
 		if = {
 			limit = { NOT = { any_country = { any_character = { has_character_flag = endfield_ardelia } } } }
 			ENDFIELD_ardelia_recruit_general = yes
@@ -1915,7 +2017,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 36 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 38 } }
 		if = {
 			limit = { NOT = { check_variable = { endfield_comp_endfield_tier > 0 } } }
 			set_variable = { endfield_comp_endfield_tier = 1 }
@@ -1952,7 +2054,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 37 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 39 } }
 		if = {
 			limit = { NOT = { check_variable = { endfield_comp_uwst_tier > 0 } } }
 			set_variable = { endfield_comp_uwst_tier = 1 }
@@ -1989,7 +2091,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 38 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 40 } }
 		if = {
 			limit = { NOT = { check_variable = { endfield_comp_tgcc_tier > 0 } } }
 			set_variable = { endfield_comp_tgcc_tier = 1 }
@@ -2026,7 +2128,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 39 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 41 } }
 		if = {
 			limit = { NOT = { check_variable = { endfield_comp_has_tier > 0 } } }
 			set_variable = { endfield_comp_has_tier = 1 }
@@ -2063,7 +2165,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 40 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 42 } }
 		if = {
 			limit = { NOT = { check_variable = { endfield_comp_iron_oath_tier > 0 } } }
 			set_variable = { endfield_comp_iron_oath_tier = 1 }
@@ -2100,7 +2202,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 41 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 43 } }
 		if = {
 			limit = { NOT = { check_variable = { endfield_comp_rhodes_tier > 0 } } }
 			set_variable = { endfield_comp_rhodes_tier = 1 }
@@ -2137,7 +2239,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 42 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 44 } }
 		if = {
 			limit = { NOT = { check_variable = { endfield_comp_seshqa_tier > 0 } } }
 			set_variable = { endfield_comp_seshqa_tier = 1 }
@@ -2174,7 +2276,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 43 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 45 } }
 		if = {
 			limit = { NOT = { check_variable = { endfield_comp_silent_order_tier > 0 } } }
 			set_variable = { endfield_comp_silent_order_tier = 1 }
@@ -2211,7 +2313,7 @@ ENDFIELD_recruit_gui_dispatch = {
 		}
 	}
 	else_if = {
-		limit = { check_variable = { endfield_recruit_clicked_index = 44 } }
+		limit = { check_variable = { endfield_recruit_clicked_index = 46 } }
 		if = {
 			limit = { NOT = { check_variable = { endfield_comp_hannabt_tier > 0 } } }
 			set_variable = { endfield_comp_hannabt_tier = 1 }

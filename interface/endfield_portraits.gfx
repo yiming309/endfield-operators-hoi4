@@ -443,4 +443,28 @@ spriteTypes = {
         name = "GFX_endfield_idea_chr_0019_karin"
         texturefile = "gfx/ideas/endfield/chr_0019_karin.dds"
     }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0041_nanqi"
+        texturefile = "gfx/leaders/endfield/chr_0041_nanqi.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0041_nanqi_small"
+        texturefile = "gfx/leaders/endfield/chr_0041_nanqi_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0041_nanqi"
+        texturefile = "gfx/ideas/endfield/chr_0041_nanqi.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0042_warfarin"
+        texturefile = "gfx/leaders/endfield/chr_0042_warfarin.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_leader_chr_0042_warfarin_small"
+        texturefile = "gfx/leaders/endfield/chr_0042_warfarin_small.dds"
+    }
+    spriteType = {
+        name = "GFX_endfield_idea_chr_0042_warfarin"
+        texturefile = "gfx/ideas/endfield/chr_0042_warfarin.dds"
+    }
 }

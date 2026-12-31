@@ -133,6 +133,28 @@
  },
  {
   "index": 12,
+  "id": "nanqi",
+  "name": "南契",
+  "role": "陆军顾问",
+  "role_code": 2,
+  "portrait_id": "chr_0041_nanqi",
+  "flag": "endfield_nanqi",
+  "name_key": "ENDFIELD_nanqi",
+  "recruit_effect": "ENDFIELD_nanqi_recruit_general"
+ },
+ {
+  "index": 13,
+  "id": "warfarin",
+  "name": "华法琳",
+  "role": "陆军顾问",
+  "role_code": 2,
+  "portrait_id": "chr_0042_warfarin",
+  "flag": "endfield_warfarin",
+  "name_key": "ENDFIELD_warfarin",
+  "recruit_effect": "ENDFIELD_warfarin_recruit_general"
+ },
+ {
+  "index": 14,
   "id": "purrche",
   "name": "噗切娜",
   "role": "海军顾问",
@@ -143,7 +165,7 @@
   "recruit_effect": "ENDFIELD_purrche_recruit_general"
  },
  {
-  "index": 13,
+  "index": 15,
   "id": "sweetpie",
   "name": "小刻",
   "role": "海军顾问",
@@ -154,7 +176,7 @@
   "recruit_effect": "ENDFIELD_sweetpie_recruit_general"
  },
  {
-  "index": 14,
+  "index": 16,
   "id": "aurora",
   "name": "昼雪",
   "role": "海军顾问",
@@ -165,7 +187,7 @@
   "recruit_effect": "ENDFIELD_aurora_recruit_general"
  },
  {
-  "index": 15,
+  "index": 17,
   "id": "bounda",
   "name": "萤石",
   "role": "海军顾问",
@@ -176,7 +198,7 @@
   "recruit_effect": "ENDFIELD_bounda_recruit_general"
  },
  {
-  "index": 16,
+  "index": 18,
   "id": "lizhiyan",
   "name": "诀",
   "role": "海军顾问",
@@ -187,7 +209,7 @@
   "recruit_effect": "ENDFIELD_lizhiyan_recruit_general"
  },
  {
-  "index": 17,
+  "index": 19,
   "id": "deepfin",
   "name": "阿列什",
   "role": "海军顾问",
@@ -198,7 +220,7 @@
   "recruit_effect": "ENDFIELD_deepfin_recruit_general"
  },
  {
-  "index": 18,
+  "index": 20,
   "id": "whiten",
   "name": "埃特拉",
   "role": "空军顾问",
@@ -209,7 +231,7 @@
   "recruit_effect": "ENDFIELD_whiten_recruit_general"
  },
  {
-  "index": 19,
+  "index": 21,
   "id": "typhoea",
   "name": "提弗洛斯",
   "role": "空军顾问",
@@ -220,7 +242,7 @@
   "recruit_effect": "ENDFIELD_typhoea_recruit_general"
  },
  {
-  "index": 20,
+  "index": 22,
   "id": "tangtang",
   "name": "汤汤",
   "role": "空军顾问",
@@ -231,7 +253,7 @@
   "recruit_effect": "ENDFIELD_tangtang_recruit_general"
  },
  {
-  "index": 21,
+  "index": 23,
   "id": "aglina",
   "name": "洁尔佩塔",
   "role": "空军顾问",
@@ -242,7 +264,7 @@
   "recruit_effect": "ENDFIELD_aglina_recruit_general"
  },
  {
-  "index": 22,
+  "index": 24,
   "id": "wolfgd",
   "name": "狼卫",
   "role": "空军顾问",
@@ -253,7 +275,7 @@
   "recruit_effect": "ENDFIELD_wolfgd_recruit_general"
  },
  {
-  "index": 23,
+  "index": 25,
   "id": "avywen",
   "name": "艾维文娜",
   "role": "空军顾问",
@@ -264,7 +286,7 @@
   "recruit_effect": "ENDFIELD_avywen_recruit_general"
  },
  {
-  "index": 24,
+  "index": 26,
   "id": "camille",
   "name": "卡缪",
   "role": "总司令",
@@ -275,7 +297,7 @@
   "recruit_effect": "ENDFIELD_camille_recruit_general"
  },
  {
-  "index": 25,
+  "index": 27,
   "id": "zhuangfy",
   "name": "庄方宜",
   "role": "总司令",
@@ -286,7 +308,7 @@
   "recruit_effect": "ENDFIELD_zhuangfy_recruit_general"
  },
  {
-  "index": 26,
+  "index": 28,
   "id": "karin",
   "name": "秋栗",
   "role": "总司令",
@@ -297,7 +319,7 @@
   "recruit_effect": "ENDFIELD_karin_recruit_general"
  },
  {
-  "index": 27,
+  "index": 29,
   "id": "endmin",
   "name": "管理员",
   "role": "总司令",
@@ -308,7 +330,7 @@
   "recruit_effect": "ENDFIELD_endmin_recruit_general"
  },
  {
-  "index": 28,
+  "index": 30,
   "id": "chen",
   "name": "陈千语",
   "role": "总司令",
@@ -319,7 +341,7 @@
   "recruit_effect": "ENDFIELD_chen_recruit_general"
  },
  {
-  "index": 29,
+  "index": 31,
   "id": "pograni",
   "name": "骏卫",
   "role": "总司令",
@@ -330,7 +352,7 @@
   "recruit_effect": "ENDFIELD_pograni_recruit_general"
  },
  {
-  "index": 30,
+  "index": 32,
   "id": "yvonne",
   "name": "伊冯",
   "role": "理论家",
@@ -341,7 +363,7 @@
   "recruit_effect": "ENDFIELD_yvonne_recruit_general"
  },
  {
-  "index": 31,
+  "index": 33,
   "id": "meurs",
   "name": "卡契尔",
   "role": "理论家",
@@ -352,7 +374,7 @@
   "recruit_effect": "ENDFIELD_meurs_recruit_general"
  },
  {
-  "index": 32,
+  "index": 34,
   "id": "dapan",
   "name": "大潘",
   "role": "理论家",
@@ -363,7 +385,7 @@
   "recruit_effect": "ENDFIELD_dapan_recruit_general"
  },
  {
-  "index": 33,
+  "index": 35,
   "id": "antal",
   "name": "安塔尔",
   "role": "理论家",
@@ -374,7 +396,7 @@
   "recruit_effect": "ENDFIELD_antal_recruit_general"
  },
  {
-  "index": 34,
+  "index": 36,
   "id": "ikut",
   "name": "弧光",
   "role": "理论家",
@@ -385,7 +407,7 @@
   "recruit_effect": "ENDFIELD_ikut_recruit_general"
  },
  {
-  "index": 35,
+  "index": 37,
   "id": "ardelia",
   "name": "艾尔黛拉",
   "role": "理论家",

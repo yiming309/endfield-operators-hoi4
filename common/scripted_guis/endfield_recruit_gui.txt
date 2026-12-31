@@ -39,8 +39,8 @@ scripted_gui = {
 			endfield_recruit_filter_company_btn_click = {
 				set_variable = { endfield_recruit_filter = 7 }
 				if = {
-					limit = { check_variable = { endfield_recruit_selected_index < 36 } }
-					set_variable = { endfield_recruit_selected_index = 36 }
+					limit = { check_variable = { endfield_recruit_selected_index < 38 } }
+					set_variable = { endfield_recruit_selected_index = 38 }
 				}
 				ENDFIELD_recruit_gui_refresh = yes
 			}
@@ -73,7 +73,7 @@ scripted_gui = {
 						}
 					}
 					AND = {
-						check_variable = { v < 36 }
+						check_variable = { v < 38 }
 						NOT = {
 							is_in_array = {
 								array = endfield_recruit_gui_adv_unlocked_array
@@ -83,7 +83,7 @@ scripted_gui = {
 						NOT = { has_political_power < 50 }
 					}
 					AND = {
-						check_variable = { v > 35 }
+						check_variable = { v > 37 }
 						NOT = {
 							is_in_array = {
 								array = endfield_recruit_gui_maxed_array

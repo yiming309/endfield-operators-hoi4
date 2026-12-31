@@ -510,6 +510,87 @@ endfield_roster_category = {
 		ai_will_do = { factor = 0 }
 	}
 
+
+	# 0 PP：招募 南契 为将领
+	endfield_recruit_nanqi = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_nanqi }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_nanqi_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_nanqi_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 南契 的顾问资质
+	endfield_unlock_advisor_nanqi = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_nanqi_recruited any_character = { has_character_flag = endfield_nanqi } }
+			NOT = { has_country_flag = endfield_nanqi_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_nanqi }
+			NOT = { has_country_flag = endfield_nanqi_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_nanqi_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 0 PP：招募 华法琳 为将领
+	endfield_recruit_warfarin = {
+		icon = GFX_decision_icon_endfield_recruit
+		cost = 0
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			NOT = {
+				any_character = { has_character_flag = endfield_warfarin }
+			}
+		}
+		available = {
+			NOT = { has_country_flag = endfield_warfarin_recruited }
+		}
+		complete_effect = {
+			ENDFIELD_warfarin_recruit_general = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
+	# 50 PP：解锁 华法琳 的顾问资质
+	endfield_unlock_advisor_warfarin = {
+		icon = GFX_decision_icon_endfield_unlock
+		cost = 50
+		fire_only_once = yes
+		visible = {
+			is_ai = no
+			OR = { has_country_flag = endfield_warfarin_recruited any_character = { has_character_flag = endfield_warfarin } }
+			NOT = { has_country_flag = endfield_warfarin_advisor_unlocked }
+		}
+		available = {
+			any_character = { has_character_flag = endfield_warfarin }
+			NOT = { has_country_flag = endfield_warfarin_advisor_unlocked }
+		}
+		complete_effect = {
+			ENDFIELD_warfarin_unlock_advisor = yes
+		}
+		ai_will_do = { factor = 0 }
+	}
+
 	# ===== 海军顾问 =====
 
 	# 0 PP：招募 噗切娜 为将领

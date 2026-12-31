@@ -1,10 +1,10 @@
 Endfield Operators: Generals & Cabinet
 
-A fan-made Hearts of Iron IV character pack featuring 36 operators from Arknights: Endfield — Perlica plus 35 other operators. It works for any player country: no END tag, no host mod required.
+A fan-made Hearts of Iron IV character & concern pack featuring 38 operators from Arknights: Endfield (including Nanqi & Warfarin) plus 9 faction industrial concerns. It works for any player country: no END tag, no host mod required.
 
-Cabinet roles (6 operators each):
+Cabinet roles:
 - Government Advisors: Perlica, Wulfa, Si, Liino, Mimino, Seraph
-- Army Advisors: Minghe, Mifu, Lastrite, Laevat, Lifeng, Azrila
+- Army Advisors: Nanqi, Warfarin, Minghe, Mifu, Lastrite, Laevat, Lifeng, Azrila
 - Navy Advisors: Deepfin, Aurora, Sweetpie, Lizhiyan, Bounda, Purrche
 - Air Advisors: Typhoea, Tangtang, Avywen, Aglina, Wolfgd, Whiten
 - High Command: Endmin (Administrator), Pograni, Zhuangfy, Karin, Camille, Chen

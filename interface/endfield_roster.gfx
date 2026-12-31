@@ -1260,4 +1260,78 @@ spriteTypes = {
 		name = "GFX_trait_endfield_karin_general_3_t5"
 		texturefile = "gfx/interface/traits/trait_endfield_karin_general_3_t5.dds"
 	}
+
+	spriteType = {
+		name = "GFX_trait_endfield_nanqi_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_nanqi_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_nanqi_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_nanqi_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_nanqi_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_nanqi_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_nanqi_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_nanqi_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_nanqi_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_nanqi_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_nanqi_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_nanqi_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_nanqi_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_nanqi_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_nanqi_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_nanqi_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_nanqi_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_nanqi_general_3_t5.dds"
+	}
+
+	spriteType = {
+		name = "GFX_trait_endfield_warfarin_general_1_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_warfarin_general_1_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_warfarin_general_1_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_warfarin_general_1_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_warfarin_general_1_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_warfarin_general_1_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_warfarin_general_2_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_warfarin_general_2_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_warfarin_general_2_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_warfarin_general_2_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_warfarin_general_2_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_warfarin_general_2_t5.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_warfarin_general_3_t1"
+		texturefile = "gfx/interface/traits/trait_endfield_warfarin_general_3_t1.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_warfarin_general_3_t3"
+		texturefile = "gfx/interface/traits/trait_endfield_warfarin_general_3_t3.dds"
+	}
+	spriteType = {
+		name = "GFX_trait_endfield_warfarin_general_3_t5"
+		texturefile = "gfx/interface/traits/trait_endfield_warfarin_general_3_t5.dds"
+	}
 }

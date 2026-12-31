@@ -61,7 +61,7 @@ guiTypes = {
 			position = { x = 36 y = 70 }
 			font = "endfield_ink_14"
 			text = "endfield_recruit_filter_all"
-			maxWidth = 106 maxHeight = 18 format = center
+			maxWidth = 106 maxHeight = 20 format = center
 			alwaystransparent = yes
 		}
 
@@ -81,7 +81,7 @@ guiTypes = {
 			position = { x = 162 y = 70 }
 			font = "endfield_ink_14"
 			text = "endfield_recruit_filter_government"
-			maxWidth = 106 maxHeight = 18 format = center
+			maxWidth = 106 maxHeight = 20 format = center
 			alwaystransparent = yes
 		}
 
@@ -101,7 +101,7 @@ guiTypes = {
 			position = { x = 288 y = 70 }
 			font = "endfield_ink_14"
 			text = "endfield_recruit_filter_army"
-			maxWidth = 106 maxHeight = 18 format = center
+			maxWidth = 106 maxHeight = 20 format = center
 			alwaystransparent = yes
 		}
 
@@ -121,7 +121,7 @@ guiTypes = {
 			position = { x = 414 y = 70 }
 			font = "endfield_ink_14"
 			text = "endfield_recruit_filter_navy"
-			maxWidth = 106 maxHeight = 18 format = center
+			maxWidth = 106 maxHeight = 20 format = center
 			alwaystransparent = yes
 		}
 
@@ -141,7 +141,7 @@ guiTypes = {
 			position = { x = 540 y = 70 }
 			font = "endfield_ink_14"
 			text = "endfield_recruit_filter_air"
-			maxWidth = 106 maxHeight = 18 format = center
+			maxWidth = 106 maxHeight = 20 format = center
 			alwaystransparent = yes
 		}
 
@@ -161,7 +161,7 @@ guiTypes = {
 			position = { x = 666 y = 70 }
 			font = "endfield_ink_14"
 			text = "endfield_recruit_filter_high"
-			maxWidth = 106 maxHeight = 18 format = center
+			maxWidth = 106 maxHeight = 20 format = center
 			alwaystransparent = yes
 		}
 
@@ -181,7 +181,7 @@ guiTypes = {
 			position = { x = 792 y = 70 }
 			font = "endfield_ink_14"
 			text = "endfield_recruit_filter_theorist"
-			maxWidth = 106 maxHeight = 18 format = center
+			maxWidth = 106 maxHeight = 20 format = center
 			alwaystransparent = yes
 		}
 
@@ -201,7 +201,7 @@ guiTypes = {
 			position = { x = 918 y = 70 }
 			font = "endfield_ink_14"
 			text = "endfield_recruit_filter_company"
-			maxWidth = 106 maxHeight = 18 format = center
+			maxWidth = 106 maxHeight = 20 format = center
 			alwaystransparent = yes
 		}
 
@@ -216,17 +216,17 @@ guiTypes = {
 			instantTextBoxType = {
 				name = "endfield_recruit_detail_label"
 				position = { x = 100 y = 7 }
-				font = "endfield_muted_12"
+				font = "endfield_slate_14"
 				text = "endfield_recruit_detail_label"
-				maxWidth = 110 maxHeight = 18 format = left
+				maxWidth = 118 maxHeight = 20 format = left
 				alwaystransparent = yes
 			}
 			instantTextBoxType = {
 				name = "endfield_recruit_detail_hint"
-				position = { x = 720 y = 7 }
-				font = "endfield_muted_12"
+				position = { x = 700 y = 7 }
+				font = "endfield_slate_14"
 				text = "endfield_recruit_detail_hint"
-				maxWidth = 282 maxHeight = 18 format = right
+				maxWidth = 302 maxHeight = 20 format = right
 				alwaystransparent = yes
 			}
 			instantTextBoxType = {
@@ -234,15 +234,15 @@ guiTypes = {
 				position = { x = 18 y = 32 }
 				font = "endfield_ink_16b"
 				text = "endfield_recruit_detail_name"
-				maxWidth = 262 maxHeight = 22 format = left
+				maxWidth = 262 maxHeight = 24 format = left
 				alwaystransparent = yes
 			}
 			instantTextBoxType = {
 				name = "endfield_recruit_detail_role"
-				position = { x = 292 y = 34 }
-				font = "endfield_amber_14"
+				position = { x = 294 y = 33 }
+				font = "endfield_gold_14"
 				text = "endfield_recruit_detail_role"
-				maxWidth = 372 maxHeight = 20 format = left
+				maxWidth = 376 maxHeight = 22 format = left
 				alwaystransparent = yes
 			}
 			instantTextBoxType = {
@@ -250,7 +250,7 @@ guiTypes = {
 				position = { x = 18 y = 58 }
 				font = "endfield_ink_14"
 				text = "endfield_recruit_detail_bio"
-				maxWidth = 980 maxHeight = 40 format = left
+				maxWidth = 980 maxHeight = 42 format = left
 				alwaystransparent = yes
 			}
 		}
@@ -300,18 +300,18 @@ guiTypes = {
 		}
 		instantTextBoxType = {
 			name = "endfield_recruit_entry_name"
-			position = { x = 9 y = 167 }
+			position = { x = 9 y = 166 }
 			font = "endfield_ink_16b"
 			text = "endfield_recruit_entry_name"
-			maxWidth = 144 maxHeight = 20 format = center
+			maxWidth = 144 maxHeight = 22 format = center
 			alwaystransparent = yes
 		}
 		instantTextBoxType = {
 			name = "endfield_recruit_entry_role"
-			position = { x = 14 y = 190 }
-			font = "endfield_muted_12"
+			position = { x = 12 y = 189 }
+			font = "endfield_ink_14"
 			text = "endfield_recruit_entry_role"
-			maxWidth = 136 maxHeight = 16 format = center
+			maxWidth = 140 maxHeight = 22 format = center
 			alwaystransparent = yes
 		}
 		instantTextBoxType = {
@@ -319,14 +319,13 @@ guiTypes = {
 			position = { x = 9 y = 208 }
 			font = "endfield_ink_14"
 			text = "endfield_recruit_entry_status"
-			maxWidth = 144 maxHeight = 18 format = center
+			maxWidth = 144 maxHeight = 20 format = center
 			alwaystransparent = yes
 		}
 		buttonType = {
 			name = "endfield_recruit_entry_recruit_btn"
 			position = { x = 18 y = 225 }
 			spriteType = GFX_endfield_recruit_btn_gold_100x30
-			pdx_tooltip = "endfield_recruit_action_btn_tt"
 		}
 		instantTextBoxType = {
 			name = "endfield_recruit_entry_btn_label"
