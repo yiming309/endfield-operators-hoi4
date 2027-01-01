@@ -1,13 +1,88 @@
 on_actions = {
 
-	# 每日：佩丽卡 + 其他 35 名干员（将领/元帅特质保险、内阁经验、档位升级）+ 招募窗口实时刷新
+	# 每日：先自动将旧 Tag / 内战分走的干员、内阁资质、在任顾问与阵营企业同步回玩家国家，再结算经验与档位升级
 	on_daily = {
 		effect = {
+			if = {
+				limit = { is_ai = no }
+				ENDFIELD_sync_player_state = yes
+			}
 			ENDFIELD_perlica_country_daily = yes
 			ENDFIELD_roster_country_daily = yes
 			if = {
 				limit = { has_country_flag = endfield_recruit_gui_visible }
 				ENDFIELD_recruit_gui_refresh = yes
+			}
+		}
+	}
+
+	# 内战爆发 / 宣战当小时立即把被引擎分去 AI 叛军的将领与内阁拉回玩家阵营
+	on_declare_war = {
+		effect = {
+			if = {
+				limit = { ROOT = { is_ai = no } }
+				ROOT = {
+					ENDFIELD_sync_player_state = yes
+					if = {
+						limit = { has_country_flag = endfield_recruit_gui_visible }
+						ENDFIELD_recruit_gui_refresh = yes
+					}
+				}
+			}
+			if = {
+				limit = { FROM = { is_ai = no } }
+				FROM = {
+					ENDFIELD_sync_player_state = yes
+					if = {
+						limit = { has_country_flag = endfield_recruit_gui_visible }
+						ENDFIELD_recruit_gui_refresh = yes
+					}
+				}
+			}
+		}
+	}
+
+	# 吞并事件（如大修模组换 Tag 并吞并旧 Tag）当小时立即同步全部干员与内阁
+	on_annex = {
+		effect = {
+			FROM = {
+				if = {
+					limit = {
+						OR = {
+							has_country_flag = endfield_has_state
+							has_country_flag = endfield_perlica_recruited
+							has_country_flag = endfield_roster_recruited
+							any_character = {
+								OR = {
+									has_character_flag = endfield_perlica
+									has_character_flag = endfield_roster_operator
+								}
+							}
+						}
+					}
+					ENDFIELD_register_owner_country = yes
+				}
+			}
+			every_country = {
+				limit = { is_ai = no }
+				ENDFIELD_sync_player_state = yes
+				if = {
+					limit = { has_country_flag = endfield_recruit_gui_visible }
+					ENDFIELD_recruit_gui_refresh = yes
+				}
+			}
+		}
+	}
+
+	on_civil_war_end = {
+		effect = {
+			if = {
+				limit = { is_ai = no }
+				ENDFIELD_sync_player_state = yes
+				if = {
+					limit = { has_country_flag = endfield_recruit_gui_visible }
+					ENDFIELD_recruit_gui_refresh = yes
+				}
 			}
 		}
 	}

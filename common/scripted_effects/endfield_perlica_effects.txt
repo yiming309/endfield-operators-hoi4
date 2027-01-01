@@ -7,74 +7,110 @@
 
 # 决议 1（0 PP）：招募佩丽卡为将领
 ENDFIELD_perlica_recruit_general = {
-	meta_effect = {
-		text = {
-			generate_character = {
-				token_base = ENDFIELD_perlica
-				name = ENDFIELD_perlica
-				portraits = {
-					army = {
-						large = GFX_endfield_perlica_leader
-						small = GFX_endfield_perlica_small
+	if = {
+		limit = { is_ai = no }
+		ENDFIELD_sync_player_state = yes
+	}
+	if = {
+		limit = { NOT = { any_character = { has_character_flag = endfield_perlica } } }
+		meta_effect = {
+			text = {
+				generate_character = {
+					token_base = ENDFIELD_perlica
+					name = ENDFIELD_perlica
+					portraits = {
+						army = {
+							large = GFX_endfield_perlica_leader
+							small = GFX_endfield_perlica_small
+						}
+						civilian = {
+							large = GFX_endfield_perlica_leader
+							small = GFX_endfield_perlica_small
+						}
 					}
-					civilian = {
-						large = GFX_endfield_perlica_leader
-						small = GFX_endfield_perlica_small
+					corps_commander = {
+						traits = {
+							endfield_perlica_general_oversight_t1
+							endfield_perlica_general_crisis_t1
+							endfield_perlica_general_orbital_t1
+						}
+						skill = 2
+						attack_skill = 1
+						defense_skill = 1
+						planning_skill = 3
+						logistics_skill = 3
 					}
-				}
-				corps_commander = {
-					traits = {
-						endfield_perlica_general_oversight_t1
-						endfield_perlica_general_crisis_t1
-						endfield_perlica_general_orbital_t1
-					}
-					skill = 2
-					attack_skill = 1
-					defense_skill = 1
-					planning_skill = 3
-					logistics_skill = 3
 				}
 			}
 		}
-	}
-	random_character = {
-		limit = { has_trait = endfield_perlica_general_oversight_t1 }
-		set_character_flag = endfield_perlica
-		set_variable = { endfield_perlica_general_tier = 1 }
+		random_character = {
+			limit = { has_trait = endfield_perlica_general_oversight_t1 }
+			set_character_flag = endfield_perlica
+			set_variable = { endfield_perlica_general_tier = 1 }
+			set_variable = { endfield_char_owner = PREV }
+		}
 	}
 	set_country_flag = endfield_perlica_recruited
+	set_global_flag = endfield_globally_recruited_perlica
+	ENDFIELD_register_owner_country = yes
 }
 
 # 决议 2（50 PP）：只解锁“政府顾问”资格
 ENDFIELD_perlica_unlock_advisor = {
 	random_character = {
 		limit = { has_character_flag = endfield_perlica }
-		add_advisor_role = {
-			advisor = {
-				slot = political_advisor
-				cost = 100
-				idea_token = ENDFIELD_perlica_advisor
-				traits = { endfield_perlica_advisor_supervisor_t1 }
+		ENDFIELD_perlica_ensure_general_traits = yes
+		set_character_flag = endfield_advisor_unlocked_char
+		if = {
+			limit = { is_character_slot = political_advisor }
+			remove_advisor_role = { slot = political_advisor }
+		}
+		if = {
+			limit = { check_variable = { endfield_perlica_general_tier > 2 } }
+			add_advisor_role = {
+				advisor = {
+					slot = political_advisor
+					cost = 100
+					idea_token = ENDFIELD_perlica_advisor
+					traits = { endfield_perlica_advisor_supervisor_t5 }
+				}
+			}
+		}
+		else_if = {
+			limit = { check_variable = { endfield_perlica_general_tier > 1 } }
+			add_advisor_role = {
+				advisor = {
+					slot = political_advisor
+					cost = 100
+					idea_token = ENDFIELD_perlica_advisor
+					traits = { endfield_perlica_advisor_supervisor_t3 }
+				}
+			}
+		}
+		else = {
+			add_advisor_role = {
+				advisor = {
+					slot = political_advisor
+					cost = 100
+					idea_token = ENDFIELD_perlica_advisor
+					traits = { endfield_perlica_advisor_supervisor_t1 }
+				}
 			}
 		}
 	}
 	set_country_flag = endfield_perlica_advisor_unlocked
+	ENDFIELD_register_owner_country = yes
 }
 
-# 内战 / 被分走后的召回：把角色从任意国家转回决议国。
+# 内战 / 换 Tag 后的同步召回
 ENDFIELD_perlica_recall_character = {
-	every_country = {
-		every_character = {
-			limit = { has_character_flag = endfield_perlica }
-			set_nationality = ROOT
-		}
+	ENDFIELD_sync_player_state = yes
+	if = {
+		limit = { has_country_flag = endfield_recruit_gui_visible }
+		ENDFIELD_recruit_gui_refresh = yes
 	}
 }
 
-# 将领 / 元帅特质保险（character scope）
-# 1) 把 endfield_perlica_general_tier 记成达到过的最高档（不降档）
-# 2) 按该档位确保 3 个将领特质各只有对应档位
-# 3) 原版晋升创建元帅角色时如果清掉特质，由 on_army_leader_promoted 立即补回
 ENDFIELD_perlica_ensure_general_traits = {
 	if = {
 		limit = { has_character_flag = endfield_perlica }
@@ -177,7 +213,7 @@ ENDFIELD_perlica_advisor_daily = {
 	ENDFIELD_perlica_ensure_general_traits = yes
 
 	if = {
-		limit = { is_hired_as_advisor = yes ROOT = { has_idea = ENDFIELD_perlica_advisor } }
+		limit = { is_hired_as_advisor = yes PREV = { has_idea = ENDFIELD_perlica_advisor } }
 		set_character_flag = endfield_perlica_advisor_was_hired
 	}
 	else = {
@@ -258,7 +294,7 @@ ENDFIELD_perlica_advisor_daily = {
 ENDFIELD_perlica_advisor_restore_idea = {
 	if = {
 		limit = { has_character_flag = endfield_perlica_advisor_was_hired }
-		ROOT = {
+		PREV = {
 			if = {
 				limit = { NOT = { has_idea = ENDFIELD_perlica_advisor } }
 				add_ideas = ENDFIELD_perlica_advisor
